@@ -1,0 +1,17 @@
+.DS_Store
+architecture_v1.md
+architecture_v2.md
+.venv/
+*/__pycache__/
+*/*/__pycache__/
+run.command
+run.bat
+scripts/anonymise_example.py
+
+# ignore everything in data/, except the raw folder
+data/*
+!data/raw/
+
+# inside raw, ignore everything except one example file
+data/raw/*
+!data/raw/example.json
