@@ -3,6 +3,8 @@ import math
 import ROOT
 from array import array
 
+os.makedirs("results", exist_ok=True)
+
 lhcbFont = 132
  
 #  ------------------------------------------------------------------

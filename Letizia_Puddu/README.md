@@ -44,3 +44,4 @@ Run these from the same folder with `cern_env` active.
 The `src/scan_*.py` scripts compare selection thresholds using tabulated fit results. For example, run `python src/scan_with_cut.py`. To run the C++ version of the mass fit with its own selection, use `root -l -b -q src/fitmass.C`.
 
 **If ROOT reports that the C++ header `new` is missing**, open a fresh terminal in this folder and run `conda activate cern_env`. Check the interpreter with `python -c "import sys; print(sys.executable)"`. Its path should contain `cern_env`.
+

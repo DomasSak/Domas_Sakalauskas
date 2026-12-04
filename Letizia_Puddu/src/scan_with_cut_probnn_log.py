@@ -541,7 +541,7 @@ for j in range(4):
         leg_sig.AddEntry(g3s, "Significance 3S", "PL")
         leg_sig.Draw()
 
-        #c_sig.SaveAs(f"results/significance_PIDMU{j}_PT{pt}.pdf")
+        c_sig.SaveAs(f"results/significance_PIDMU{j}_PT{pt}.pdf")
 
         # signal yield plot
         c_n = ROOT.TCanvas(f"c_n_{j}_{i}", f"N Signal PIDMU>{j} PT>{pt}", 800, 600)
@@ -619,7 +619,7 @@ for j in range(4):
         leg_n.AddEntry(n3s, "N Signal 3S", "PL")
         leg_n.Draw()
 
-        #c_n.SaveAs(f"results/nsignal_PIDMU{j}_PT{pt}.pdf")
+        c_n.SaveAs(f"results/nsignal_PIDMU{j}_PT{pt}.pdf")
 
 # SUMMARY TABLES (with R(2S/1S) and R(3S/1S))
 
@@ -691,4 +691,4 @@ for j in range(4):
         for line in lines[1:]:
             latex.DrawLatex(0.02, y, line)
             y -= dy
-        #c_tab.SaveAs(f"results/table_PIDMU{j}_PT{pt}.pdf")
+        c_tab.SaveAs(f"results/table_PIDMU{j}_PT{pt}.pdf")

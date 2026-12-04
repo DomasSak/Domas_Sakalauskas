@@ -1,5 +1,8 @@
 #scan WITHOUT cut at nFTClusters<30000
 import ROOT
+import os 
+
+os.makedirs("results", exist_ok=True)
 
 mup_m_PIDMU = [0, 1, 2, 3, 4, 5]
 mup_m_PT = [700, 800, 900, 1000, 1100, 1200, 1300, 1400, 1500]

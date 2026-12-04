@@ -1,6 +1,8 @@
 import sys
-
+import os
 import ROOT
+
+os.makedirs("results", exist_ok=True)
 
 # mup_PT
 f_mup_PT_data = ROOT.TFile.Open("data/PbPb2025_upsilon_all_small.root")

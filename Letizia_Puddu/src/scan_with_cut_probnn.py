@@ -1,5 +1,7 @@
 #scan WITH cut at nFTClusters<30000 + probnnmu
 import ROOT
+import os
+os.makedirs("results", exist_ok=True)
 
 mup_m_PIDMU = [0, 1, 2, 3]
 mup_m_PT = [800, 900, 1000]
@@ -591,4 +593,4 @@ for j in range(4):
         leg_n.AddEntry(n3s, "N Signal 3S", "PL")
         leg_n.Draw()
 
-        #c_n.SaveAs(f"results/nsignal_lin_PIDMU{j}_PT{pt}.pdf")
+        c_n.SaveAs(f"results/nsignal_lin_PIDMU{j}_PT{pt}.pdf")
