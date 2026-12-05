@@ -18,4 +18,41 @@ DOI: [10.26133/NEA12](https://doi.org/10.26133/NEA12)
 
 **Columns used:** `pl_name`, `hostname`, `pl_orbsmax`, `pl_rade`, `pl_bmasse`, `pl_insol`, `st_teff`, `sy_dist`, `st_rad`, `pl_orbeccen`
 
+## How to run
+
+Clone the repository and move into the project folder:
+
+```
+git clone https://github.com/[your-username]/2026_FF_Student_Projects.git
+cd 2026_FF_Student_Projects/Rusne_Staisiunaite
+```
+
+Then create and activate a virtual environment:
+
+```
+python -m venv .venv
+# Windows PowerShell
+.\.venv\Scripts\Activate.ps1
+# macOS/Linux
+source .venv/bin/activate
+```
+
+Lastly, install the dependencies and run the analysis report:
+
+```
+python -m pip install -r requirements.txt
+python -m src.script
+```
+
+And generate the plots:
+
+```
+python -m src.plots
+```
+
+## Results
+
+
+
+
 
