@@ -66,7 +66,7 @@ How this correlates with what we know from the Fermi Paradox itself:
 
 * **The results support the "Rare Earth" hypothesis** – the number of truly habitable planets drops drastically to near zero, which suggests that intelligent life may simply be exceptionally rare;
 
-* **"The great silence" may be a speed-of-light delay** – even if intelligent civilizations do exist, our radio signals have not yet reached even the closest ones, and since there is no faster way to exchange in signals than by the speed of light, a two-way conversation with another civilization could take up almost 9 centuries, which makes it impractical.
+* **"The great silence" may be a speed-of-light delay** – even if intelligent civilizations do exist, our radio signals have not yet reached even the closest ones, and since there is no faster way to exchange in signals than at the speed of light, a two-way conversation with another civilization could take up almost 9 centuries, which makes it impractical.
 
 **Important note:** small rocky planets are much easier for telescopes to spot when they pass in front of small and dim red dwarfs than large and bright Sun-like stars, which means that the results partly reflect what the instruments can see best, and not necessarily what exists across the entire galaxy. Moreover, most small rocky candidates still lack direct eccentricity and mass measurements, meaning future telescopes could still eliminate some of these candidates once their orbits and atmospheres are measured.
 
