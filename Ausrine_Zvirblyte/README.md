@@ -14,5 +14,4 @@ input:
 - if you have one *.fasta file with multiple protein sequences place them in: data/aa_cat
 - folded AlphaFold3 structures should be manually placed in data/structures/<set_name>/<folders_with_different_proteins>
 
-
 Github repository was structured based on Miglės BacPhylo and <a href="https://slides.com/johanneskoester/snakemake-tutorial#/60" > Snakemakes provided slides </a>
