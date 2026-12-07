@@ -6,7 +6,7 @@ current version can take your protein sequences in *.fasta format and produce:
 - phylogenetic tree (using IQ-TREE2)\
 - json files with/without custom msa for AlphaFold3 web
 	- if you have a sequence set that you want to use as msa, place all the sequences in one *.fasta file and in data/af3_msa
-	- if dont have sequence set that you want to use as custom msa, the msa can be create from all the amino acid sequences placed in input
+	- if you dont have sequence set that you want to use as custom msa, the msa can be create from all the amino acid sequences placed in input
 - pick the best structure replicate produced by AlphaFold3 
 
 input:
