@@ -1,0 +1,7 @@
+,value
+dark_under_1_lux_pct,65.1
+dim_1_to_100_lux_pct,25.1
+bright_over_100_lux_pct,9.8
+median_lux,0.8
+max_lux,4928.3
+corr_log_lux_vs_temp,-0.17

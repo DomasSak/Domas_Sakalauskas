@@ -1,8 +1,9 @@
-# PC tools in tools/ (Python 3.9+; developed on Python 3.15 with the versions noted)
-pyserial          # 3.5   serial link to the board
-monitorcontrol    # 4.2.0 monitor brightness over DDC/CI
-hidapi            # 0.15.0 wireless mouse battery (optional)
-numpy             # 2.5.4
-pandas            # 3.1.1 weekly_report.py
-Pillow            # 13.0.0 prepare_media.py
-tzdata; sys_platform == "win32"   # time zone data for zoneinfo on Windows
+# PC tools in tools/ (Python 3.9+; pinned to the versions tested on Python 3.15)
+pyserial==3.5             # serial link to the board
+monitorcontrol==4.2.0     # monitor brightness over DDC/CI
+hidapi==0.15.0            # wireless mouse battery (optional)
+numpy==2.5.4              # numeric helpers
+pandas==3.1.1             # weekly_report.py
+Pillow==13.0.0            # prepare_media.py
+matplotlib>=3.9           # analysis figures
+tzdata==2026.6; sys_platform == "win32"   # time zone data for zoneinfo on Windows
