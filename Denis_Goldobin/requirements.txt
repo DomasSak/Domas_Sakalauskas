@@ -5,4 +5,5 @@ hidapi==0.15.0            # wireless mouse battery (optional)
 numpy==2.5.4              # numeric helpers
 pandas==3.1.1             # weekly_report.py
 Pillow==13.0.0            # prepare_media.py
+matplotlib>=3.9           # analysis figures
 tzdata==2026.6; sys_platform == "win32"   # time zone data for zoneinfo on Windows
