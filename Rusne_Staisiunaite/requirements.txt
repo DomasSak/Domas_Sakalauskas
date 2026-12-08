@@ -1,0 +1,6 @@
+#for loading the CSV
+pandas==3.1.2
+#for numerical functions
+numpy==2.5.5
+#for visualizations
+matplotlib==3.11.2

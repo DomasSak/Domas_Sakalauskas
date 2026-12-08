@@ -18,4 +18,55 @@ DOI: [10.26133/NEA12](https://doi.org/10.26133/NEA12)
 
 **Columns used:** `pl_name`, `hostname`, `pl_orbsmax`, `pl_rade`, `pl_bmasse`, `pl_insol`, `st_teff`, `sy_dist`, `st_rad`, `pl_orbeccen`
 
+## How to run
+
+Clone the repository and move into the project folder:
+
+```
+git clone https://github.com/[your-username]/2026_FF_Student_Projects.git
+cd 2026_FF_Student_Projects/Rusne_Staisiunaite
+```
+
+Then create and activate a virtual environment:
+
+```
+python -m venv .venv
+# Windows PowerShell
+.\.venv\Scripts\Activate.ps1
+# macOS/Linux
+source .venv/bin/activate
+```
+
+Lastly, install the dependencies and run the analysis report:
+
+```
+python -m pip install -r requirements.txt
+python -m src.script
+```
+
+And generate the plots:
+
+```
+python -m src.plots
+```
+
+## Results
+
+Several conclusions can be made from this data analysis project:
+
+1. **Planets are common, but the habitable ones are scarce** – out of all 6473 planets analysed, less than 1% of them pass all three physical checks (is in the habitable zone, terrestrial and has stable eccentricity);
+
+2. **Almost all rocky habitable zone candidates orbit cool, dim M-dwarfs (red dwarfs)** – true Sun-like (G-dwarf) systems are nearly absent;
+
+3. **Orbits are mostly circular or unmeasured** – none of the candidates were eliminated by extreme oval orbits and the few with measured orbits are nearly circular, although most of the candidates have unmeasured orbits;
+
+4. **Almost all candidates lie far from Earth's current ~120-year radio sphere** – the median one-way signal travel time is around 440 years, which leaves us with a delay of centuries.
+
+How this correlates with what we know from the Fermi Paradox itself:
+
+* **The results support the "Rare Earth" hypothesis** – the number of truly habitable planets drops drastically to near zero, which suggests that intelligent life may simply be exceptionally rare;
+
+* **"The great silence" may be a speed-of-light delay** – even if intelligent civilizations do exist, our radio signals have not yet reached even the closest ones, and since there is no faster way to exchange in signals than at the speed of light, a two-way conversation with another civilization could take up almost 9 centuries, which makes it impractical.
+
+**Important note:** small rocky planets are much easier for telescopes to spot when they pass in front of small and dim red dwarfs than large and bright Sun-like stars, which means that the results partly reflect what the instruments can see best, and not necessarily what exists across the entire galaxy. Moreover, most small rocky candidates still lack direct eccentricity and mass measurements, meaning future telescopes could still eliminate some of these candidates once their orbits and atmospheres are measured.
 
