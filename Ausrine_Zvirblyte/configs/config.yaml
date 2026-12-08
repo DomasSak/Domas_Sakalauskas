@@ -15,10 +15,17 @@ inputs: # at least one of the following must be set to true
     enabled: true
     separate: true #sequences are in separate files in data/aa_sep
     together: false #sequences are in one file in data/aa_cat
-    clean_aa_names: true #soon
-  structures: false #structures -- coming soon (i hope)
+    clean_aa_names: true
+  structures: true #structures -- coming soon (i hope)
 
 amino_acids:
+  alphafold_json:
+    enabled: true
+    model_seeds: [1]            #seed(s) written into each JSON job
+    copies: 3                   #number of copies of each chain
+    custom_msa: true
+    one_file_per_sequence: false #false = one JSON containing all sequences
+
   alignment:
     enabled: true
     mafft:
