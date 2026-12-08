@@ -8,7 +8,6 @@ DATEN = BASIS / "daten"        # gesammelte Preise und Hilfsdaten
 LOGS = BASIS / "logs"          # Protokolle der Läufe
 SEITEN = LOGS / "seiten"       # zuletzt gelesene Ergebnisseiten, zum Nachprüfen
 SCREENSHOTS = LOGS / "screenshots"
-WEBSEITE = BASIS / "webseite"  # erzeugte Website (skripte/webseite.py)
 
 PREISE = DATEN / "preise.csv"
 ABFRAGEN_LOG = DATEN / "abfragen_log.csv"

@@ -1,0 +1,3 @@
+# The scripts write CSV files with Windows line endings (CRLF), as Python's csv module does by default.
+# Check them out with CRLF on every system, so that `git status` stays clean after running the analysis.
+*.csv text eol=crlf
