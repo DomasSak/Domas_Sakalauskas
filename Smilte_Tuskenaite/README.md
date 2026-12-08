@@ -40,6 +40,8 @@ The page needs an internet connection only for the font. Everything else works o
 
 To add or change an animal photo: save it as `site/images/<species_id>.jpg`, add its credit to `site/images/CREDITS.md`, then run `python scripts/shrink_images.py`. This resizes every photo in place, so copy the `site/images` folder somewhere safe first. It is not part of `run_all.py` because it only needs to run when photos change.
 
+A 30-second screen recording of the website is in [video/website_demo.mp4](video/website_demo.mp4).
+
 ## Results
 
 ![CFF against body mass](results/cff_vs_mass.png)
