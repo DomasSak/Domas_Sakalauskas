@@ -1,0 +1,9 @@
+day,start_time,duration_s,co2_start_ppm,co2_min_ppm,co2_end_ppm,temp_start_c,temp_min_c,rh_start_pct,rh_min_pct,cue,cue_after_s,end_reason
+Fri,06:36:02,5426,1703,868,869,21.88,21.55,45.7,43.3,aired,1072,timeout
+Sat,00:01:43,268,1436,1292,1334,23.84,23.86,40.9,40.5,,,co2 rising
+Sat,02:16:34,367,1808,1220,1271,23.47,23.23,43.3,40.7,,,co2 rising
+Sat,12:23:34,1132,1710,971,1006,23.10,22.09,45.7,41.2,aired,965,co2 rising
+Sat,14:45:03,3313,1016,657,701,22.88,19.93,42.2,39.0,cold,969,co2 rising
+Sun,12:01:27,4122,2053,575,612,22.32,19.69,49.3,39.0,fresh,1507,co2 rising
+Sun,21:46:09,702,1737,696,777,22.83,21.05,43.6,35.6,,,co2 rising
+Sun,23:30:37,702,1374,825,856,23.54,23.14,40.2,36.1,aired,501,co2 rising
