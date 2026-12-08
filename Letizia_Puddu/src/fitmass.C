@@ -1,4 +1,5 @@
 #include "RooStats/SPlot.h"
+#include <thread>
 using namespace RooFit;
 
 void fitmass(){
@@ -77,8 +78,12 @@ void fitmass(){
 
   RooAddPdf model("model", "signal and background", RooArgSet(sign1,sign2,sign3, bkgn));
 
-  // fit opposite sign
-  model.fitTo(data, Strategy(1), NumCPU(20), Save(false));
+  int nCpu = std::max(1, static_cast<int>(std::thread::hardware_concurrency()));
+
+  model.fitTo(data,
+            RooFit::Strategy(1),
+            RooFit::NumCPU(nCpu),
+            RooFit::Save(false));
 
   TCanvas *can = new TCanvas("can","",1700,1300);
   RooPlot* plot_frame = x.frame(Bins(40));

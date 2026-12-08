@@ -1,10 +1,10 @@
 import ROOT
 
 # mup_PT
-f_mup_PT_data = ROOT.TFile.Open("PbPb2025_upsilon_all_small.root")
+f_mup_PT_data = ROOT.TFile.Open("data/PbPb2025_upsilon_all_small.root")
 tree_mup_PT_data = f_mup_PT_data.Get("tree")
 
-f_mup_PT_MC = ROOT.TFile.Open("PbPb2025_upsilon1s_veloopen_MC_small.root")
+f_mup_PT_MC = ROOT.TFile.Open("data/PbPb2025_upsilon1s_veloopen_MC_small.root")
 tree_mup_PT_MC = f_mup_PT_MC.Get("tree")
 
 c_mup_PT = ROOT.TCanvas("c_mup_PT", "mup_PT", 1000, 600)

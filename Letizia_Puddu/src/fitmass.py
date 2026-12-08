@@ -6,6 +6,9 @@
 import ROOT
 from ROOT import RooFit
 import math
+import os
+
+os.makedirs("results", exist_ok=True)
 
 f = ROOT.TFile.Open("data/PbPb2025_upsilon_all_small.root")  # ntuple path 
 oldtree = f.Get("tree")
@@ -98,7 +101,7 @@ bkgn = ROOT.RooExtendPdf("bkgn", "bkgn", bkg, Nbkg)
 model = ROOT.RooAddPdf("model", "signal and background", ROOT.RooArgList(sign1, sign2, sign3, bkgn))
 
 # fit opposite sign
-model.fitTo(data, RooFit.Strategy(1), RooFit.NumCPU(20), RooFit.Save(False))
+model.fitTo(data, RooFit.Strategy(1), RooFit.NumCPU(os.cpu_count() or 1), RooFit.Save(False))
 
 can = ROOT.TCanvas("can", "", 1700, 1300)
 plot_frame = x.frame(RooFit.Bins(40))
