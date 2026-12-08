@@ -1,0 +1,10 @@
+,value
+readings,7603
+median_interval_s,33.1
+interval_5_95_pct_s,32.0-35.3
+coverage_pct,97.1
+gaps_over_1_min,7
+gaps_over_5_min,2
+longest_gap_min,65.3
+readings_back_in_time,1
+rows_removed_by_cleaning,5

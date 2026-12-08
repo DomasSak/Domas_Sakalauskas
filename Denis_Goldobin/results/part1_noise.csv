@@ -1,0 +1,4 @@
+signal,unit,noise_robust_sd,smallest_step,datasheet_accuracy
+co2_ppm,ppm,1.483,1.0,±(30 ppm + 3 %)
+temp_c,°C,0.015,0.00999999999999801,±(0.4 °C + 0.023 x (T - 25 °C))
+rh_pct,%,0.0,0.09999999999999432,±3 %

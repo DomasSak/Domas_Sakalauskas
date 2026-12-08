@@ -20,11 +20,11 @@ One row per SCD30 measurement, every 30 s. Rows are as logged, with no cleaning;
 | rh_pct | % | SCD30 relative humidity, also corrected by the offset |
 | lux | lx | BH1750, uncorrected; the domed module reads low |
 
-## `airings_weekend.csv`: detected window airings
+## `airings_weekend.csv`: detected airings (window or door opened)
 
 One row per airing that started during the weekend.
 
-The board spots an opened window as a CO2 drop of 80 ppm or more within about 1.5 min, starting from 650 ppm or more (normal readings move less than 35 ppm/min). It counts the window as closed once CO2 has been rising for about 3 min (at least 3 ppm/min and 30 ppm above the minimum), so the end is about 2–3 min after the actual closing. A window left open for over 90 min ends as `timeout`.
+The board spots an airing as a CO2 drop of 80 ppm or more within about 1.5 min, starting from 650 ppm or more (normal readings move less than 35 ppm/min). It counts the airing as over once CO2 has been rising for about 3 min (at least 3 ppm/min and 30 ppm above the minimum), so the logged end comes a few minutes after the actual closing (a median of 5.6 min that weekend, see the main README). An airing longer than 90 min ends as `timeout`.
 
 | column | unit | notes |
 |---|---|---|
@@ -35,7 +35,7 @@ The board spots an opened window as a CO2 drop of 80 ppm or more within about 1.
 | temp_start_c, temp_min_c | °C | |
 | rh_start_pct, rh_min_pct | % | |
 | cue, cue_after_s | –, s | when the board judged the airing done, and why. `fresh`: CO2 ≤ 650. `cold`: 2 °C cooler. `aired`: CO2 no longer falling after 8 min. Empty if none. |
-| end_reason | | `co2 rising` (window closed) or `timeout` |
+| end_reason | | `co2 rising` (window or door closed) or `timeout` |
 
 The first drop is often a plume of outdoor air hitting the sensor, so `co2_min_ppm` can briefly be lower than the room average.
 
