@@ -1,0 +1,4 @@
+*.root
+/data/.download-*/
+.ipynb_checkpoints
+*Zone.Identifier

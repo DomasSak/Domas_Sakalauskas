@@ -1,5 +1,5 @@
 // Settings from /config.txt on the SD card (key = value lines, # comments).
-// See sd_card/config.txt for the template.
+// Template: copy sd_card/config.example.txt to the SD card as config.txt.
 #pragma once
 
 struct Config {

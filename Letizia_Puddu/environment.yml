@@ -1,0 +1,8 @@
+name: cern_env
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.14
+  - root=6.40.04
+  - gdown>=5.2,<6
