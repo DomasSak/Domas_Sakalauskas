@@ -1,10 +1,11 @@
-route_name,category,activity,distance_km,climb_m,descent_m,load_m,load_per_km,steep_pct,p95_grade_pct,calories_kcal,score
-Vingis_Park_Loop,Park / Forest,walk,5.3,96.0,91.5,123.4,23.3,10.6,14.0,260,68.9
-Hill_to_Hill,Hilly / Trail,walk,1.2,101.0,50.5,116.2,97.8,24.4,42.7,58,62.5
-Three_Crosses,Hilly / Trail,walk,0.6,77.0,6.0,78.8,126.9,11.3,40.0,30,55.6
-Gediminas_Hill,Hilly / Trail,walk,1.8,66.0,64.5,85.4,48.7,11.4,31.0,86,41.5
-Grand_Old_Town_Loop,Urban,walk,4.0,52.0,50.0,67.0,16.6,6.9,7.2,198,40.5
-Neris_Embankment,Riverside,walk,4.1,38.0,45.0,51.5,12.5,3.4,4.7,202,34.8
-University_and_Churches,Urban,walk,1.7,41.0,16.0,45.8,27.5,15.0,11.5,82,21.8
-Vilnia_River_Path,Riverside,walk,2.6,26.0,43.0,38.9,15.0,8.5,6.8,127,21.7
-Old_Town_Spine,Urban,walk,1.4,4.0,37.0,15.1,10.5,0.7,0.2,71,5.3
+route_name,category,activity,distance_km,climb_m,descent_m,load_m,load_per_km,max_grade_pct,steep_km,steep_pct,calories_kcal,score
+Vingis_Park_Loop,Park / Forest,walk,5.3,96.0,91.5,123.4,23.3,44.0,0.6,10.6,260,68.9
+Hill_to_Hill,Hilly / Trail,walk,1.2,101.0,50.5,116.2,97.8,90.0,0.3,24.4,58,66.6
+Sakuros_Tauras_Gediminas,Urban,walk,3.7,88.0,84.0,113.2,30.9,37.8,0.5,13.7,179,58.6
+Three_Crosses,Hilly / Trail,walk,0.6,77.0,6.0,78.8,126.9,170.0,0.1,11.3,30,58.5
+Gediminas_Hill,Hilly / Trail,walk,1.8,66.0,64.5,85.4,48.7,160.0,0.2,11.4,86,43.5
+Grand_Old_Town_Loop,Urban,walk,4.0,52.0,50.0,67.0,16.6,18.0,0.3,6.9,198,39.3
+Neris_Embankment,Riverside,walk,4.1,38.0,45.0,51.5,12.5,20.0,0.1,3.4,202,32.7
+University_and_Churches,Urban,walk,1.7,41.0,16.0,45.8,27.5,20.0,0.3,15.0,82,22.0
+Vilnia_River_Path,Riverside,walk,2.6,26.0,43.0,38.9,15.0,25.0,0.2,8.5,127,20.7
+Old_Town_Spine,Urban,walk,1.4,4.0,37.0,15.1,10.5,20.0,0.0,0.7,71,4.4
