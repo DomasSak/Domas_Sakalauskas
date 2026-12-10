@@ -1,4 +1,5 @@
 # Is your zodiac sign really your sign?
+[Watch the demo video](recording_of_the_project.mp4)
 
 ## Question
 How often does the astrological sign match the constellation the Sun is actually in?
@@ -9,7 +10,7 @@ No download needed. The positions are calculated with the `astropy` library
 `results/sun_by_day.csv`.
 
 ## How to run (Windows)
-Run these in a terminal opened in this folder:
+Run these in a terminal opened in this folder (requires Python 3.12 or newer):
 
     py -m pip install -r requirements.txt
     py chart.py
