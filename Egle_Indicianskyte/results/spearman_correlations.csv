@@ -1,7 +1,5 @@
-,distance_km,climb_m,load_per_km,steep_pct,calories_kcal,score
-distance_km,1.0,-0.13,-0.52,-0.42,1.0,0.05
-climb_m,-0.13,1.0,0.82,0.7,-0.13,0.97
-load_per_km,-0.52,0.82,1.0,0.87,-0.52,0.7
-steep_pct,-0.42,0.7,0.87,1.0,-0.42,0.53
-calories_kcal,1.0,-0.13,-0.52,-0.42,1.0,0.05
-score,0.05,0.97,0.7,0.53,0.05,1.0
+,Spearman ρ with score
+climb_m,0.98
+load_per_km,0.67
+steep_pct,0.54
+distance_km,0.14
