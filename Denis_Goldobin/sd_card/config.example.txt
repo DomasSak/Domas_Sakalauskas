@@ -1,0 +1,24 @@
+# Desk display settings. Copy this file to the root of the SD card as
+# config.txt, fill it in, then press RESET on the board.
+# Lines starting with # are ignored.
+
+# Your WiFi (2.4 GHz; the ESP32 can't use 5 GHz-only networks)
+wifi_ssid = YOUR_WIFI_NAME
+wifi_password = YOUR_WIFI_PASSWORD
+
+# Windguru spot: open your spot on windguru.cz, the number at the end of the
+# address is the id, e.g. https://www.windguru.cz/201 -> 201
+windguru_spot = 201
+# Forecast model: 3 = GFS (works for every spot). Others are listed on the
+# spot page; leave 3 if unsure.
+windguru_model = 3
+# Name shown next to the wind
+spot_name = Nida
+
+# Time zone (POSIX format). This one is Vilnius / Lithuania.
+timezone = EET-2EEST,M3.5.0/3,M10.5.0/4
+
+# Where the weather is (decimal degrees), for sunrise / sunset: the forecast
+# shows a moon instead of a sun at night. Default is Vilnius city centre.
+latitude = 54.69
+longitude = 25.28

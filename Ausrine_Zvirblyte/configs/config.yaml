@@ -1,0 +1,52 @@
+
+#your configurations
+
+input_dir: "data" 
+output_dir: "results" 
+
+global_resources:
+  default_threads: 8 #default threads for rules that use more then 1
+
+
+
+
+inputs: # at least one of the following must be set to true
+  amino_acids: 
+    enabled: true
+    separate: true #sequences are in separate files in data/aa_sep
+    together: false #sequences are in one file in data/aa_cat
+    clean_aa_names: true
+  structures: true #structures -- coming soon (i hope)
+
+amino_acids:
+  alphafold_json:
+    enabled: true
+    model_seeds: [1]            #seed(s) written into each JSON job
+    copies: 3                   #number of copies of each chain
+    custom_msa: true
+    one_file_per_sequence: false #false = one JSON containing all sequences
+
+  alignment:
+    enabled: true
+    mafft:
+      model: "ginsi"            #must be one of presets
+      presets:
+        auto:    "--auto"
+        linsi:   "--localpair --maxiterate 1000"
+        ginsi:   "--globalpair --maxiterate 1000"
+        einsi:   "--genafpair --maxiterate 1000"
+        fftns2:  "--retree 2 --maxiterate 0"
+        fftnsi:  "--retree 2 --maxiterate 2"
+        retree2: "--retree 2"
+      extra_args: ""
+      threads: null            #null = use global_resources.default_threads
+  
+    tree:
+      enabled: true
+      iqtree:
+        model: "MFP"              #MFP- ModelFinder Plus; can be fixed model e.g. LG+G4
+        bootstrap: 1000           #ultrafast bootstrap replicates (-B); 0 = disabled
+        alrt: 0                   #SH-aLRT replicates (-alrt); 0 = disabled
+        seed: 1                   #random seed (-seed) for reproducibility
+        extra_args: ""            #additional flags "--mset LG,WAG"
+        threads: null             #null = use global_resources.default_threads

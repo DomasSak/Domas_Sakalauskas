@@ -1,0 +1,271 @@
+import os
+import glob
+from snakemake.exceptions import WorkflowError
+from snakemake.logging import logger
+
+configfile: "configs/config.yaml"
+
+INPUT_DIR = config["input_dir"]
+OUTPUT_DIR = config["output_dir"]
+
+aa_config = config["inputs"]["amino_acids"]
+aln_config = config["amino_acids"]["alignment"]
+mafft_config = aln_config["mafft"]
+tree_config = aln_config["tree"]#config["amino_acids"]["tree"]
+iqtree_config = tree_config["iqtree"]
+af_config = config["amino_acids"]["alphafold_json"]
+
+run_aln = aa_config["enabled"] and aln_config["enabled"]
+run_tree = aa_config["enabled"] and tree_config["enabled"]
+run_af3 = aa_config["enabled"] and af_config["enabled"]
+run_struct = config["inputs"]["structures"]
+need_aa_fasta = run_aln or run_af3
+
+mafft_threads = mafft_config.get("threads") or config["global_resources"]["default_threads"]
+
+if run_tree and not run_aln:
+    raise WorkflowError("amino_acids.tree requires amino_acids.alignment to be enabled")
+
+def find_fasta(directory, required=True):
+    files = []
+    for ext in ("fasta", "fa", "faa"):
+        files.extend(glob.glob(f"{directory}/*.{ext}"))
+    if not files and required:
+        raise WorkflowError(f"No .fasta/.fa/.faa files found in '{directory}'")
+    return sorted(files)
+
+
+if need_aa_fasta:
+    if aa_config["separate"] == aa_config["together"]:
+        raise WorkflowError("Set exactly one of inputs.amino_acids.separate / together to true")
+
+    if mafft_config["model"] not in mafft_config["presets"]:
+        raise WorkflowError(f"Invalid mafft model: {mafft_config['model']}. Must be one of {mafft_config['presets']}")
+
+    # aa_fasta = one fasta file with all the unaligned input sequences
+    if aa_config["separate"]:
+        aa_fasta = f"{OUTPUT_DIR}/amino_acids/cat/combined.fasta"
+
+    else:
+        together_files = find_fasta(f"{INPUT_DIR}/aa_cat")
+        if len(together_files) != 1:
+            raise WorkflowError(
+                f"Expected one FASTA file in '{INPUT_DIR}/aa_cat', "
+                f"found {len(together_files)}"
+            )
+        aa_fasta = together_files[0]
+
+
+#where MSAs for the alphafold json files come from
+if run_af3:
+    """
+    af3_dir = f"{OUTPUT_DIR}/amino_acids/alphafold_json"
+    af3_msa_dir = f"{OUTPUT_DIR}/amino_acids/af3_msa"
+    af3_pool = []
+    af3_msa = None
+    """ 
+    af3_msa_dir = f"{OUTPUT_DIR}/af3/af3_msa"
+    af3_dir = (
+        f"{OUTPUT_DIR}/af3/af3_w_msa_json"
+        if af_config["custom_msa"]
+        else f"{OUTPUT_DIR}/af3/af3_json"
+    )
+    af3_pool = []
+    af3_msa = None
+
+    if af_config["custom_msa"]:
+        af3_pool = find_fasta(f"{INPUT_DIR}/af3_msa", required=False)
+        if af3_pool:
+            #sequences from data/af3_msa + input sequences, aligned with mafft
+            af3_msa = f"{af3_msa_dir}/aligned.fasta"
+        else:
+            if not run_aln:
+                raise WorkflowError(
+                    f"custom_msa is true but '{INPUT_DIR}/af3_msa' has no FASTA files, "
+                    "so the alignment of the input sequences is needed: "
+                    "enable amino_acids.alignment"
+                )
+            logger.warning(
+                f"WARNING: no FASTA files in '{INPUT_DIR}/af3_msa'; the MSAs for "
+                "AlphaFold 3 are made from the alignment of the input amino acid sequences."
+            )
+            af3_msa = f"{OUTPUT_DIR}/amino_acids/aligned.fasta"
+
+if run_struct:
+    struct_root = f"{INPUT_DIR}/structures"
+    if not os.path.isdir(struct_root):
+        raise WorkflowError(f"inputs.structures is true but '{struct_root}' does not exist")
+    #every folder in data/structures is one set of proteins
+    struct_sets = sorted(d for d in os.listdir(struct_root) if os.path.isdir(f"{struct_root}/{d}"))
+    if not struct_sets:
+        raise WorkflowError(f"No folders found in '{struct_root}'")
+
+
+all_t = []
+if run_aln:
+    all_t += [
+        f"{OUTPUT_DIR}/amino_acids/aligned.fasta",
+        f"{OUTPUT_DIR}/amino_acids/aln_stats.csv",
+    ]
+if run_tree:
+    all_t.append(f"{OUTPUT_DIR}/amino_acids/tree/aa_tree.treefile")
+if run_af3:
+    all_t.append(af3_dir)
+if run_struct:
+    for s in struct_sets:
+        all_t += [
+            f"{OUTPUT_DIR}/structures/{s}/best_structures",
+            f"{OUTPUT_DIR}/structures/{s}/best_struct_avg_plddt.txt",
+        ]
+
+rule all:
+    input:
+        all_t
+
+
+if need_aa_fasta:
+    if aa_config["separate"]:
+        rule concatenate_amino_acids:
+            input:
+                find_fasta(f"{INPUT_DIR}/aa_sep")
+            output:
+                aa_fasta
+            log:
+                f"{OUTPUT_DIR}/logs/concatenate_amino_acids.log"
+            shell:
+                "cat {input:q} > {output:q} 2> {log:q}"
+
+if run_aln:
+    rule align_aa:
+        input:
+            aa_fasta
+        output:
+            f"{OUTPUT_DIR}/amino_acids/aligned.fasta"
+        log:
+            f"{OUTPUT_DIR}/logs/align_aa.log"
+        params:
+            preset=mafft_config["presets"][mafft_config["model"]],
+            extra=mafft_config.get("extra_args", "")
+        threads:
+            mafft_threads
+        conda:
+            "envs/mafft.yaml"
+        shell:
+            "mafft {params.preset} {params.extra} --thread {threads} {input:q} > {output:q} 2> {log:q}"
+
+    rule calculate_aln_stats:
+        input:
+            rules.align_aa.output
+        output:
+            f"{OUTPUT_DIR}/amino_acids/aln_stats.csv"
+        log:
+            f"{OUTPUT_DIR}/logs/calculate_aln_stats.log"
+        params:
+            free_end_gaps = True
+        conda:
+            "envs/python.yaml"
+        script:
+            "scripts/aln_stats.py"
+
+if run_tree:
+    rule aa_tree:
+        input:
+            rules.align_aa.output[0]
+        output:
+            f"{OUTPUT_DIR}/amino_acids/tree/aa_tree.treefile"
+        log:
+            f"{OUTPUT_DIR}/logs/aa_tree.log"
+        params:
+            prefix=lambda wildcards, output: output[0].removesuffix(".treefile"),
+            model=iqtree_config["model"],
+            seed=iqtree_config["seed"],
+            bootstrap=(
+                f"-B {iqtree_config['bootstrap']}" if iqtree_config["bootstrap"] else ""
+            ),
+            alrt=f"-alrt {iqtree_config['alrt']}" if iqtree_config["alrt"] else "",
+            extra=iqtree_config.get("extra_args", "")
+        threads:
+            iqtree_config.get("threads") or config["global_resources"]["default_threads"]
+        conda:
+            "envs/iqtree.yaml"
+        shell:
+            "iqtree -s {input:q} --prefix {params.prefix:q} -m {params.model:q} "
+            "{params.bootstrap} {params.alrt} -seed {params.seed} "
+            "-T {threads} -redo {params.extra} > {log:q} 2>&1"
+
+if run_af3:
+    if af3_pool:
+        # custom_msa: sequences in data/af3_msa + the input sequences, aligned together
+        rule merge_af3_msa_input:
+            input:
+                sequences=aa_fasta,
+                pool=af3_pool
+            output:
+                f"{af3_msa_dir}/merged.fasta"
+            log:
+                f"{OUTPUT_DIR}/logs/merge_af3_msa_input.log"
+            conda:
+                "envs/python.yaml"
+            script:
+                "scripts/merge_af3_msa_input.py"
+
+        rule align_af3_msa:
+            input:
+                rules.merge_af3_msa_input.output[0]
+            output:
+                af3_msa
+            log:
+                f"{OUTPUT_DIR}/logs/align_af3_msa.log"
+            params:
+                preset=mafft_config["presets"][mafft_config["model"]],
+                extra=mafft_config.get("extra_args", "")
+            threads:
+                mafft_threads
+            conda:
+                "envs/mafft.yaml"
+            shell:
+                "mafft {params.preset} {params.extra} --thread {threads} {input:q} > {output:q} 2> {log:q}"
+
+    rule make_alphafold_json:
+        input:
+            sequences=aa_fasta,
+            msa=af3_msa if af_config["custom_msa"] else []
+        output:
+            directory(af3_dir)
+        log:
+            f"{OUTPUT_DIR}/logs/make_alphafold_json.log"
+        params:
+            model_seeds=af_config["model_seeds"],
+            copies=af_config["copies"],
+            custom_msa=af_config["custom_msa"],
+            one_file_per_sequence=af_config["one_file_per_sequence"],
+            max_jobs_per_file=30
+        conda:
+            "envs/python.yaml"
+        script:
+            "scripts/make_af3_json.py"
+
+
+if run_struct:
+    def replicate_files(wildcards):
+        files = sorted(glob.glob(f"{INPUT_DIR}/structures/{wildcards.struct_set}/*/*.cif"))
+        if not files:
+            raise WorkflowError(f"No .cif files found in '{INPUT_DIR}/structures/{wildcards.struct_set}/*/'")
+        return files
+
+    rule select_best_structures:
+        wildcard_constraints:
+            struct_set="[^/]+"
+        input:
+            replicate_files
+        output:
+            best_dir=directory(f"{OUTPUT_DIR}/structures/{{struct_set}}/best_structures"),
+            plddt=f"{OUTPUT_DIR}/structures/{{struct_set}}/best_struct_avg_plddt.txt"
+        log:
+            f"{OUTPUT_DIR}/logs/select_best_structures_{{struct_set}}.log"
+        params:
+            set_dir=lambda wildcards: f"{INPUT_DIR}/structures/{wildcards.struct_set}"
+        conda:
+            "envs/python.yaml"
+        script:
+            "scripts/select_best_structures.py"

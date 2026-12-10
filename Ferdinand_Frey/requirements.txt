@@ -1,0 +1,7 @@
+# Analysis (skripte/auswertung.py) only needs certifi (to fetch new ECB exchange rates).
+certifi>=2024.2
+# Figures (skripte/grafik_*.py)
+matplotlib>=3.8
+# Querying the sellers' websites (taeglich.py, skripte/<seller>.py); only tested on Windows with Google Chrome
+selenium>=4.20
+undetected-chromedriver>=3.5
