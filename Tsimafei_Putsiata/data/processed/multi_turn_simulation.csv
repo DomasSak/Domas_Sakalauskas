@@ -1,0 +1,2316 @@
+answer,solved,guesses_used,guesses_to_solve,guess_sequence,feedback_sequence
+aback,True,5,5,roate > slack > quack > whack > aback,--G-- > --GGG > --GGG > --GGG > GGGGG
+abase,True,4,4,roate > shale > usage > abase,--G-G > Y-G-G > -YG-G > GGGGG
+abate,True,4,4,roate > slate > begat > abate,--GGG > --GGG > YY-YY > GGGGG
+abbey,True,4,4,roate > laden > askew > abbey,--Y-Y > -Y-G- > G--G- > GGGGG
+abbot,True,3,3,roate > bloat > abbot,-YYY- > Y-YYG > GGGGG
+abhor,True,3,3,roate > manor > abhor,YYY-- > -Y-GG > GGGGG
+abide,True,3,3,roate > salue > abide,--Y-G > -Y--G > GGGGG
+abled,True,3,3,roate > laden > abled,--Y-Y > YYYG- > GGGGG
+abode,True,2,2,roate > abode,-YY-G > GGGGG
+abort,True,2,2,roate > abort,YYYY- > GGGGG
+about,True,3,3,roate > bloat > about,-YYY- > Y-GYG > GGGGG
+above,True,3,3,roate > abode > above,-YY-G > GGG-G > GGGGG
+abuse,True,3,3,roate > salue > abuse,--Y-G > YY-YG > GGGGG
+abyss,True,3,3,roate > layin > abyss,--Y-- > -YG-- > GGGGG
+acorn,True,4,4,roate > manor > groan > acorn,YYY-- > -YYYY > -YGYG > GGGGG
+acrid,True,4,4,roate > hairy > vicar > acrid,Y-Y-- > -YYY- > -YYYY > GGGGG
+actor,True,3,3,roate > abort > actor,YYYY- > G-YYY > GGGGG
+acute,True,3,3,roate > saute > acute,--YGG > -YGGG > GGGGG
+adage,True,5,5,roate > shale > knave > image > adage,--G-G > --G-G > --G-G > --GGG > GGGGG
+adapt,True,3,3,roate > slant > adapt,--GY- > --G-G > GGGGG
+adept,True,3,3,roate > steal > adept,--YYY > -YGY- > GGGGG
+admin,True,3,3,roate > layin > admin,--Y-- > -Y-GG > GGGGG
+admit,True,3,3,roate > tuina > admit,--YY- > Y-Y-Y > GGGGG
+adobe,True,3,3,roate > abode > adobe,-YY-G > GYGYG > GGGGG
+adopt,True,3,3,roate > bloat > adopt,-YYY- > --GYG > GGGGG
+adore,True,2,2,roate > adore,YYY-G > GGGGG
+adorn,True,5,5,roate > manor > groan > acorn > adorn,YYY-- > -YYYY > -YGYG > G-GGG > GGGGG
+adult,True,4,4,roate > tuina > dault > adult,--YY- > YY--Y > YYGGG > GGGGG
+affix,True,4,4,roate > layin > aphid > affix,--Y-- > -Y-G- > G--G- > GGGGG
+afire,True,3,3,roate > sarge > afire,Y-Y-G > -YY-G > GGGGG
+afoot,True,4,4,roate > bloat > adopt > afoot,-YYY- > --GYG > G-G-G > GGGGG
+afoul,True,3,3,roate > salon > afoul,-YY-- > -YYY- > GGGGG
+after,True,3,3,roate > later > after,Y-YYY > -YGGG > GGGGG
+again,True,3,3,roate > slack > again,--G-- > --G-- > GGGGG
+agape,True,5,5,roate > shale > knave > image > agape,--G-G > --G-G > --G-G > --GYG > GGGGG
+agate,True,4,4,roate > slate > begat > agate,--GGG > --GGG > -YYYY > GGGGG
+agent,True,4,4,roate > steal > adept > agent,--YYY > -YGY- > G-G-G > GGGGG
+agile,True,3,3,roate > salue > agile,--Y-G > -YY-G > GGGGG
+aging,True,4,4,roate > layin > aping > aging,--Y-- > -Y-YY > G-GGG > GGGGG
+aglow,True,3,3,roate > salon > aglow,-YY-- > -YGG- > GGGGG
+agony,True,3,3,roate > salon > agony,-YY-- > -Y-YY > GGGGG
+agora,True,5,5,roate > manor > broad > flora > agora,YYY-- > -Y-YY > -YGY- > --GGG > GGGGG
+agree,True,3,3,roate > sarge > agree,Y-Y-G > -YGYG > GGGGG
+ahead,True,4,4,roate > laden > decay > ahead,--Y-Y > -YYY- > YY-G- > GGGGG
+aider,True,3,3,roate > baler > aider,Y-Y-Y > -Y-GG > GGGGG
+aisle,True,3,3,roate > salue > aisle,--Y-G > YYY-G > GGGGG
+alarm,True,5,5,roate > darns > crawl > flair > alarm,Y-G-- > -YY-- > -YG-Y > -GG-Y > GGGGG
+album,True,4,4,roate > layin > ampul > album,--Y-- > YY--- > GY-GY > GGGGG
+alert,True,3,3,roate > later > alert,Y-YYY > YYYYY > GGGGG
+algae,True,4,4,roate > salue > agile > algae,--Y-G > -YY-G > GY-YG > GGGGG
+alibi,True,4,4,roate > layin > clavi > alibi,--Y-- > YY-Y- > -GY-G > GGGGG
+alien,True,3,3,roate > laden > alien,--Y-Y > YY-GG > GGGGG
+align,True,3,3,roate > layin > align,--Y-- > YY-YG > GGGGG
+alike,True,4,4,roate > salue > agile > alike,--Y-G > -YY-G > G-GYG > GGGGG
+alive,True,5,5,roate > salue > agile > alike > alive,--Y-G > -YY-G > G-GYG > GGG-G > GGGGG
+allay,True,4,4,roate > layin > amply > allay,--Y-- > YYY-- > G--YG > GGGGG
+alley,True,3,3,roate > laden > alley,--Y-Y > YY-G- > GGGGG
+allot,True,3,3,roate > bloat > allot,-YYY- > -GYYG > GGGGG
+allow,True,4,4,roate > salon > aglow > allow,-YY-- > -YGG- > G-GGG > GGGGG
+alloy,True,4,4,roate > salon > aglow > alloy,-YY-- > -YGG- > G-GG- > GGGGG
+aloft,True,3,3,roate > bloat > aloft,-YYY- > -GGYG > GGGGG
+alone,True,3,3,roate > abode > alone,-YY-G > G-G-G > GGGGG
+along,True,3,3,roate > salon > along,-YY-- > -YYYY > GGGGG
+aloof,True,3,3,roate > salon > aloof,-YY-- > -YYG- > GGGGG
+aloud,True,4,4,roate > salon > afoul > aloud,-YY-- > -YYY- > G-GGY > GGGGG
+alpha,True,4,4,roate > layin > ampul > alpha,--Y-- > YY--- > G-G-Y > GGGGG
+altar,True,4,4,roate > stray > trial > altar,Y-YY- > -YYG- > YY-GY > GGGGG
+alter,True,3,3,roate > later > alter,Y-YYY > YYGGG > GGGGG
+amass,True,4,4,roate > slack > quash > amass,--G-- > Y-G-- > --GG- > GGGGG
+amaze,True,5,5,roate > shale > knave > image > amaze,--G-G > --G-G > --G-G > -GG-G > GGGGG
+amber,True,3,3,roate > baler > amber,Y-Y-Y > YY-GG > GGGGG
+amble,True,5,5,roate > salue > agile > ample > amble,--Y-G > -YY-G > G--GG > GG-GG > GGGGG
+amend,True,3,3,roate > laden > amend,--Y-Y > -YYYY > GGGGG
+amiss,True,4,4,roate > layin > sigma > amiss,--Y-- > -Y-Y- > YY-YY > GGGGG
+amity,True,3,3,roate > pasty > amity,--YG- > -Y-GG > GGGGG
+among,True,4,4,roate > salon > agony > among,-YY-- > -Y-YY > GYGG- > GGGGG
+ample,True,4,4,roate > salue > agile > ample,--Y-G > -YY-G > G--GG > GGGGG
+amply,True,3,3,roate > layin > amply,--Y-- > YYY-- > GGGGG
+amuse,True,4,4,roate > salue > abuse > amuse,--Y-G > YY-YG > G-GGG > GGGGG
+angel,True,3,3,roate > laden > angel,--Y-Y > YY-GY > GGGGG
+anger,True,4,4,roate > baler > aider > anger,Y-Y-Y > -Y-GG > G--GG > GGGGG
+angle,True,4,4,roate > salue > agile > angle,--Y-G > -YY-G > GY-GG > GGGGG
+angry,True,3,3,roate > hairy > angry,Y-Y-- > -Y-GG > GGGGG
+angst,True,3,3,roate > tuina > angst,--YY- > Y--YY > GGGGG
+anime,True,4,4,roate > salue > abide > anime,--Y-G > -Y--G > G-G-G > GGGGG
+ankle,True,5,5,roate > salue > agile > ample > ankle,--Y-G > -YY-G > G--GG > G--GG > GGGGG
+annex,True,3,3,roate > laden > annex,--Y-Y > -Y-GY > GGGGG
+annoy,True,3,3,roate > salon > annoy,-YY-- > -Y-GY > GGGGG
+annul,True,3,3,roate > layin > annul,--Y-- > YY--Y > GGGGG
+anode,True,3,3,roate > abode > anode,-YY-G > G-GGG > GGGGG
+antic,True,3,3,roate > tuina > antic,--YY- > Y-YYY > GGGGG
+anvil,True,3,3,roate > layin > anvil,--Y-- > YY-GY > GGGGG
+aorta,True,2,2,roate > aorta,YGYG- > GGGGG
+apart,True,5,5,roate > tiars > chart > quart > apart,Y-GY- > Y-GG- > --GGG > --GGG > GGGGG
+aphid,True,3,3,roate > layin > aphid,--Y-- > -Y-G- > GGGGG
+aping,True,3,3,roate > layin > aping,--Y-- > -Y-YY > GGGGG
+apnea,True,4,4,roate > laden > annex > apnea,--Y-Y > -Y-GY > G-GG- > GGGGG
+apple,True,5,5,roate > salue > agile > ample > apple,--Y-G > -YY-G > G--GG > G-GGG > GGGGG
+apply,True,4,4,roate > layin > amply > apply,--Y-- > YYY-- > G-GGG > GGGGG
+apron,True,3,3,roate > manor > apron,YYY-- > -YYGY > GGGGG
+aptly,True,4,4,roate > tuina > patch > aptly,--YY- > Y---Y > YYG-- > GGGGG
+arbor,True,4,4,roate > manor > abhor > arbor,YYY-- > -Y-GG > GY-GG > GGGGG
+ardor,True,4,4,roate > manor > abhor > ardor,YYY-- > -Y-GG > G--GG > GGGGG
+arena,True,4,4,roate > baler > creak > arena,Y-Y-Y > -Y-YY > -GGY- > GGGGG
+argue,True,3,3,roate > sarge > argue,Y-Y-G > -YYYG > GGGGG
+arise,True,3,3,roate > sarge > arise,Y-Y-G > YYY-G > GGGGG
+armor,True,3,3,roate > manor > armor,YYY-- > YY-GG > GGGGG
+aroma,True,3,3,roate > manor > aroma,YYY-- > YY-YY > GGGGG
+arose,True,3,3,roate > adore > arose,YYY-G > G-GYG > GGGGG
+array,True,4,4,roate > hairy > spray > array,Y-Y-- > -Y-YG > --GGG > GGGGG
+arrow,True,3,3,roate > manor > arrow,YYY-- > -Y-GY > GGGGG
+arson,True,4,4,roate > manor > apron > arson,YYY-- > -YYGY > G-YGG > GGGGG
+artsy,True,3,3,roate > stray > artsy,Y-YY- > YYYYG > GGGGG
+ascot,True,3,3,roate > bloat > ascot,-YYY- > --YYG > GGGGG
+ashen,True,3,3,roate > laden > ashen,--Y-Y > -Y-GG > GGGGG
+aside,True,3,3,roate > salue > aside,--Y-G > YY--G > GGGGG
+askew,True,3,3,roate > laden > askew,--Y-Y > -Y-G- > GGGGG
+assay,True,3,3,roate > layin > assay,--Y-- > -YY-- > GGGGG
+asset,True,3,3,roate > steal > asset,--YYY > YYYY- > GGGGG
+atoll,True,3,3,roate > bloat > atoll,-YYY- > -YGYY > GGGGG
+atone,True,2,2,roate > atone,-YYYG > GGGGG
+attic,True,4,4,roate > tuina > admit > attic,--YY- > Y-Y-Y > G--GY > GGGGG
+audio,True,3,3,roate > salon > audio,-YY-- > -Y-Y- > GGGGG
+audit,True,3,3,roate > tuina > audit,--YY- > YGY-Y > GGGGG
+augur,True,4,4,roate > hairy > sugar > augur,Y-Y-- > -Y-Y- > -GGYG > GGGGG
+aunty,True,4,4,roate > pasty > amity > aunty,--YG- > -Y-GG > G--GG > GGGGG
+avail,True,4,4,roate > slack > quail > avail,--G-- > -YG-- > --GGG > GGGGG
+avert,True,4,4,roate > later > great > avert,Y-YYY > -YYYY > -YGYG > GGGGG
+avian,True,3,3,roate > layin > avian,--Y-- > -Y-YG > GGGGG
+avoid,True,4,4,roate > salon > audio > avoid,-YY-- > -Y-Y- > G-YGY > GGGGG
+await,True,4,4,roate > slant > adapt > await,--GY- > --G-G > G-G-G > GGGGG
+awake,True,5,5,roate > shale > knave > quake > awake,--G-G > --G-G > Y-G-G > --GGG > GGGGG
+award,True,5,5,roate > darns > guard > chard > award,Y-G-- > YYY-- > --GGG > --GGG > GGGGG
+aware,True,4,4,roate > grace > lears > aware,Y-G-G > -YG-G > -YGG- > GGGGG
+awash,True,5,5,roate > slack > quash > gnash > awash,--G-- > Y-G-- > --GGG > --GGG > GGGGG
+awful,True,4,4,roate > layin > ampul > awful,--Y-- > YY--- > G--GG > GGGGG
+awoke,True,4,4,roate > abode > alone > awoke,-YY-G > G-G-G > G-G-G > GGGGG
+axial,True,4,4,roate > layin > clavi > axial,--Y-- > YY-Y- > -YY-Y > GGGGG
+axiom,True,3,3,roate > salon > axiom,-YY-- > -Y-G- > GGGGG
+axion,True,3,3,roate > salon > axion,-YY-- > -Y-GG > GGGGG
+azure,True,4,4,roate > sarge > afire > azure,Y-Y-G > -YY-G > G--GG > GGGGG
+bacon,True,3,3,roate > salon > bacon,-YY-- > -G-GG > GGGGG
+badge,True,4,4,roate > salue > mange > badge,--Y-G > -G--G > -G-GG > GGGGG
+badly,True,4,4,roate > layin > sadly > badly,--Y-- > YGY-- > -GGGG > GGGGG
+bagel,True,3,3,roate > laden > bagel,--Y-Y > YG-G- > GGGGG
+baggy,True,4,4,roate > layin > cadgy > baggy,--Y-- > -GY-- > -G-GG > GGGGG
+baker,True,3,3,roate > baler > baker,Y-Y-Y > GG-GG > GGGGG
+baler,True,2,2,roate > baler,Y-Y-Y > GGGGG
+balmy,True,4,4,roate > layin > sadly > balmy,--Y-- > YGY-- > -G-YG > GGGGG
+banal,True,4,4,roate > layin > clans > banal,--Y-- > YG--Y > -YYY- > GGGGG
+banjo,True,3,3,roate > salon > banjo,-YY-- > -G-YY > GGGGG
+barge,True,3,3,roate > sarge > barge,Y-Y-G > -GGGG > GGGGG
+baron,True,3,3,roate > manor > baron,YYY-- > -GYGY > GGGGG
+basal,True,4,4,roate > layin > calks > basal,--Y-- > YG--- > -GY-Y > GGGGG
+basic,True,4,4,roate > layin > camis > basic,--Y-- > -G-G- > YG-GY > GGGGG
+basil,True,4,4,roate > layin > cavil > basil,--Y-- > YG-G- > -G-GG > GGGGG
+basin,True,3,3,roate > layin > basin,--Y-- > -G-GG > GGGGG
+basis,True,4,4,roate > layin > camis > basis,--Y-- > -G-G- > -G-GG > GGGGG
+baste,True,3,3,roate > saute > baste,--YGG > YG-GG > GGGGG
+batch,True,4,4,roate > tuina > patch > batch,--YY- > Y---Y > -GGGG > GGGGG
+bathe,True,2,2,roate > bathe,--YYG > GGGGG
+baton,True,3,3,roate > bloat > baton,-YYY- > G-YYY > GGGGG
+batty,True,3,3,roate > pasty > batty,--YG- > -G-GG > GGGGG
+bawdy,True,4,4,roate > layin > cadgy > bawdy,--Y-- > -GY-- > -GY-G > GGGGG
+bayou,True,3,3,roate > salon > bayou,-YY-- > -G-G- > GGGGG
+beach,True,3,3,roate > hayle > beach,--G-Y > YY--Y > GGGGG
+beady,True,3,3,roate > hayle > beady,--G-Y > -YY-Y > GGGGG
+beard,True,3,3,roate > learn > beard,Y-G-Y > -GGG- > GGGGG
+beast,True,3,3,roate > least > beast,--GYY > -GGGG > GGGGG
+beech,True,4,4,roate > lined > hecks > beech,----Y > ---Y- > YGY-- > GGGGG
+beefy,True,4,4,roate > lined > hecks > beefy,----Y > ---Y- > -G--- > GGGGG
+befit,True,4,4,roate > islet > edict > befit,---YY > Y--YG > Y-Y-G > GGGGG
+began,True,3,3,roate > laden > began,--Y-Y > -Y-YG > GGGGG
+begat,True,3,3,roate > steal > begat,--YYY > -YYG- > GGGGG
+beget,True,4,4,roate > islet > unmet > beget,---YY > ---GG > ---GG > GGGGG
+begin,True,4,4,roate > lined > being > begin,----Y > -YYY- > GGYYY > GGGGG
+begun,True,3,3,roate > lined > begun,----Y > --YY- > GGGGG
+being,True,3,3,roate > lined > being,----Y > -YYY- > GGGGG
+belch,True,4,4,roate > lined > welsh > belch,----Y > Y--Y- > -GG-G > GGGGG
+belie,True,4,4,roate > ligne > slide > belie,----G > YY--G > -YY-G > GGGGG
+belle,True,5,5,roate > ligne > flume > ycled > belle,----G > Y---G > -Y--G > --GY- > GGGGG
+belly,True,4,4,roate > lined > welsh > belly,----Y > Y--Y- > -GG-- > GGGGG
+below,True,3,3,roate > olden > below,-Y--Y > YY-Y- > GGGGG
+bench,True,3,3,roate > lined > bench,----Y > --GY- > GGGGG
+beret,True,4,4,roate > inter > egret > beret,Y--YY > --YGY > Y-GGG > GGGGG
+berry,True,5,5,roate > sider > mercy > jerky > berry,Y---Y > ---YY > -GG-G > -GG-G > GGGGG
+berth,True,2,2,roate > berth,Y--GY > GGGGG
+beset,True,4,4,roate > islet > unset > beset,---YY > -Y-GG > --GGG > GGGGG
+betel,True,3,3,roate > islet > betel,---YY > --YGY > GGGGG
+bevel,True,4,4,roate > lined > plebs > bevel,----Y > Y--G- > -YYY- > GGGGG
+bezel,True,5,5,roate > lined > plebs > bevel > bezel,----Y > Y--G- > -YYY- > GG-GG > GGGGG
+bible,True,3,3,roate > ligne > bible,----G > YG--G > GGGGG
+bicep,True,3,3,roate > lined > bicep,----Y > -G-G- > GGGGG
+biddy,True,4,4,roate > sulci > dingy > biddy,----- > ----Y > YG--G > GGGGG
+bigot,True,4,4,roate > spout > ingot > bigot,-Y-Y- > --Y-G > Y-GGG > GGGGG
+bilge,True,3,3,roate > ligne > bilge,----G > YGY-G > GGGGG
+billy,True,4,4,roate > sulci > filmy > billy,----- > --G-Y > -GG-G > GGGGG
+binge,True,3,3,roate > ligne > binge,----G > -GYYG > GGGGG
+bingo,True,3,3,roate > lions > bingo,-Y--- > -GYY- > GGGGG
+biome,True,3,3,roate > enols > biome,-Y--G > Y-G-- > GGGGG
+birch,True,3,3,roate > cursi > birch,Y---- > Y-G-Y > GGGGG
+birth,True,2,2,roate > birth,Y--G- > GGGGG
+bison,True,3,3,roate > lions > bison,-Y--- > -GYYY > GGGGG
+bitty,True,5,5,roate > unity > sixty > wifty > bitty,---G- > --YGG > -G-GG > -G-GG > GGGGG
+black,True,3,3,roate > slack > black,--G-- > -GGGG > GGGGG
+blade,True,3,3,roate > shale > blade,--G-G > --GYG > GGGGG
+blame,True,4,4,roate > shale > blade > blame,--G-G > --GYG > GGG-G > GGGGG
+bland,True,4,4,roate > slack > plaid > bland,--G-- > -GG-- > -GG-G > GGGGG
+blank,True,3,3,roate > slack > blank,--G-- > -GG-G > GGGGG
+blare,True,4,4,roate > grace > lears > blare,Y-G-G > -YG-G > YYGG- > GGGGG
+blast,True,3,3,roate > slant > blast,--GY- > YGG-G > GGGGG
+blaze,True,5,5,roate > shale > blade > blame > blaze,--G-G > --GYG > GGG-G > GGG-G > GGGGG
+bleak,True,4,4,roate > laden > fecal > bleak,--Y-Y > YY-Y- > -Y-GY > GGGGG
+bleat,True,3,3,roate > steal > bleat,--YYY > -YGGY > GGGGG
+bleed,True,4,4,roate > lined > clued > bleed,----Y > Y--GG > -G-GG > GGGGG
+bleep,True,4,4,roate > lined > plebs > bleep,----Y > Y--G- > YGGY- > GGGGG
+blend,True,3,3,roate > lined > blend,----Y > Y-YYG > GGGGG
+bless,True,4,4,roate > lined > welsh > bless,----Y > Y--Y- > -YYG- > GGGGG
+blimp,True,4,4,roate > sulci > lindy > blimp,----- > --Y-Y > YY--- > GGGGG
+blind,True,4,4,roate > sulci > lindy > blind,----- > --Y-Y > YYYY- > GGGGG
+blink,True,4,4,roate > sulci > lindy > blink,----- > --Y-Y > YYY-- > GGGGG
+bliss,True,3,3,roate > sulci > bliss,----- > Y-Y-Y > GGGGG
+blitz,True,3,3,roate > unity > blitz,---G- > --GG- > GGGGG
+bloat,True,2,2,roate > bloat,-YYY- > GGGGG
+block,True,3,3,roate > lions > block,-Y--- > Y-G-- > GGGGG
+bloke,True,4,4,roate > enols > glove > bloke,-Y--G > Y-GY- > -GG-G > GGGGG
+blond,True,3,3,roate > lions > blond,-Y--- > Y-GG- > GGGGG
+blood,True,4,4,roate > lions > block > blood,-Y--- > Y-G-- > GGG-- > GGGGG
+bloom,True,5,5,roate > lions > block > blood > bloom,-Y--- > Y-G-- > GGG-- > GGGG- > GGGGG
+blown,True,3,3,roate > lions > blown,-Y--- > Y-GY- > GGGGG
+bluer,True,3,3,roate > sider > bluer,Y---Y > ---GG > GGGGG
+bluff,True,4,4,roate > sulci > flunk > bluff,----- > -YY-- > YGG-- > GGGGG
+blunt,True,3,3,roate > suint > blunt,---Y- > -Y-GG > GGGGG
+blurb,True,4,4,roate > cursi > wrung > blurb,Y---- > -YY-- > -YG-- > GGGGG
+blurt,True,3,3,roate > spurt > blurt,Y--Y- > --GGG > GGGGG
+blush,True,3,3,roate > sulci > blush,----- > YYY-- > GGGGG
+board,True,2,2,roate > board,YGG-- > GGGGG
+boast,True,2,2,roate > boast,-GGY- > GGGGG
+bobby,True,5,5,roate > oundy > globy > hobby > bobby,-G--- > Y---G > --YGG > -GGGG > GGGGG
+boney,True,3,3,roate > onely > boney,-G--Y > YYY-G > GGGGG
+bongo,True,4,4,roate > oundy > sonic > bongo,-G--- > Y-G-- > -GG-- > GGGGG
+bonus,True,3,3,roate > oundy > bonus,-G--- > YYG-- > GGGGG
+booby,True,4,4,roate > oundy > globy > booby,-G--- > Y---G > --GGG > GGGGG
+boost,True,4,4,roate > tonic > boult > boost,-G-Y- > YG--- > GG--G > GGGGG
+booth,True,4,4,roate > youth > month > booth,-G-G- > -G-GG > -G-GG > GGGGG
+booty,True,4,4,roate > youth > lofty > booty,-G-G- > YG-G- > -G-GG > GGGGG
+booze,True,5,5,roate > louse > movie > bodge > booze,-G--G > -G--G > -G--G > GG--G > GGGGG
+boozy,True,4,4,roate > oundy > globy > boozy,-G--- > Y---G > --GYG > GGGGG
+borax,True,3,3,roate > molar > borax,YGY-- > -G-GY > GGGGG
+borne,True,4,4,roate > forge > horse > borne,YG--G > -GG-G > -GG-G > GGGGG
+bosom,True,4,4,roate > oundy > logic > bosom,-G--- > Y---- > -G--- > GGGGG
+bossy,True,4,4,roate > oundy > globy > bossy,-G--- > Y---G > --YYG > GGGGG
+botch,True,3,3,roate > tonic > botch,-G-Y- > YG--Y > GGGGG
+bough,True,4,4,roate > oundy > cough > bough,-G--- > YY--- > -GGGG > GGGGG
+boule,True,3,3,roate > louse > boule,-G--G > YGG-G > GGGGG
+bound,True,3,3,roate > oundy > bound,-G--- > YYYY- > GGGGG
+bowel,True,4,4,roate > onely > dowel > bowel,-G--Y > Y-YY- > -GGGG > GGGGG
+boxer,True,5,5,roate > sower > cover > joker > boxer,YG--Y > -G-GG > -G-GG > -G-GG > GGGGG
+brace,True,3,3,roate > grace > brace,Y-G-G > -GGGG > GGGGG
+braid,True,4,4,roate > darns > guard > braid,Y-G-- > YYY-- > --GYG > GGGGG
+brain,True,3,3,roate > darns > brain,Y-G-- > -YYY- > GGGGG
+brake,True,3,3,roate > grace > brake,Y-G-G > -GG-G > GGGGG
+brand,True,3,3,roate > darns > brand,Y-G-- > YYYG- > GGGGG
+brash,True,4,4,roate > darns > sharp > brash,Y-G-- > -YY-Y > YYGY- > GGGGG
+brass,True,4,4,roate > darns > brags > brass,Y-G-- > -YY-G > GGG-G > GGGGG
+brave,True,4,4,roate > grace > brake > brave,Y-G-G > -GG-G > GGG-G > GGGGG
+bravo,True,2,2,roate > bravo,YYG-- > GGGGG
+brawl,True,4,4,roate > darns > crawl > brawl,Y-G-- > -YY-- > -GGGG > GGGGG
+brawn,True,4,4,roate > darns > brain > brawn,Y-G-- > -YYY- > GGG-G > GGGGG
+bread,True,3,3,roate > baler > bread,Y-Y-Y > GY-YY > GGGGG
+break,True,4,4,roate > baler > bread > break,Y-Y-Y > GY-YY > GGGG- > GGGGG
+breed,True,3,3,roate > sider > breed,Y---Y > --YGY > GGGGG
+briar,True,4,4,roate > hairy > barfi > briar,Y-Y-- > -YGY- > GYY-Y > GGGGG
+bribe,True,5,5,roate > prise > brine > bride > bribe,Y---G > -GG-G > GGG-G > GGG-G > GGGGG
+brick,True,3,3,roate > cursi > brick,Y---- > Y-Y-Y > GGGGG
+bride,True,4,4,roate > prise > brine > bride,Y---G > -GG-G > GGG-G > GGGGG
+brief,True,3,3,roate > sider > brief,Y---Y > -Y-GY > GGGGG
+brine,True,3,3,roate > prise > brine,Y---G > -GG-G > GGGGG
+bring,True,3,3,roate > cursi > bring,Y---- > --Y-Y > GGGGG
+brink,True,4,4,roate > cursi > bring > brink,Y---- > --Y-Y > GGGG- > GGGGG
+briny,True,5,5,roate > cursi > bring > brink > briny,Y---- > --Y-Y > GGGG- > GGGG- > GGGGG
+brisk,True,3,3,roate > cursi > brisk,Y---- > --YGY > GGGGG
+broad,True,3,3,roate > manor > broad,YYY-- > -Y-YY > GGGGG
+broil,True,3,3,roate > orcin > broil,YY--- > YG-G- > GGGGG
+broke,True,4,4,roate > prose > drone > broke,YY--G > -GG-G > -GG-G > GGGGG
+brood,True,4,4,roate > orcin > proud > brood,YY--- > YG--- > -GG-G > GGGGG
+brook,True,5,5,roate > orcin > proud > brogs > brook,YY--- > YG--- > -GG-- > GGG-- > GGGGG
+broom,True,6,6,roate > orcin > proud > brogs > brook > broom,YY--- > YG--- > -GG-- > GGG-- > GGGG- > GGGGG
+broth,True,2,2,roate > broth,YY-G- > GGGGG
+brown,True,3,3,roate > orcin > brown,YY--- > YG--G > GGGGG
+brunt,True,3,3,roate > spurt > brunt,Y--Y- > --GYG > GGGGG
+brush,True,3,3,roate > cursi > brush,Y---- > -YYG- > GGGGG
+brute,True,3,3,roate > write > brute,Y--GG > -G-GG > GGGGG
+buddy,True,4,4,roate > sulci > dumpy > buddy,----- > -G--- > YG--G > GGGGG
+budge,True,3,3,roate > ligne > budge,----G > --Y-G > GGGGG
+buggy,True,5,5,roate > sulci > dumpy > funky > buggy,----- > -G--- > -G--G > -G--G > GGGGG
+bugle,True,3,3,roate > ligne > bugle,----G > Y-G-G > GGGGG
+build,True,3,3,roate > sulci > build,----- > -GY-Y > GGGGG
+built,True,3,3,roate > suint > built,---Y- > -GG-G > GGGGG
+bulge,True,3,3,roate > ligne > bulge,----G > Y-Y-G > GGGGG
+bulky,True,3,3,roate > sulci > bulky,----- > -GG-- > GGGGG
+bully,True,4,4,roate > sulci > bulky > bully,----- > -GG-- > GGG-G > GGGGG
+bunch,True,3,3,roate > sulci > bunch,----- > -G-G- > GGGGG
+bunny,True,5,5,roate > sulci > dumpy > funky > bunny,----- > -G--- > -G--G > -GG-G > GGGGG
+burly,True,3,3,roate > cursi > burly,Y---- > -GG-- > GGGGG
+burnt,True,3,3,roate > spurt > burnt,Y--Y- > --YYG > GGGGG
+burst,True,3,3,roate > spurt > burst,Y--Y- > Y-YYG > GGGGG
+bused,True,3,3,roate > lined > bused,----Y > ---GG > GGGGG
+bushy,True,4,4,roate > sulci > husky > bushy,----- > YG--- > YGG-G > GGGGG
+butch,True,3,3,roate > suint > butch,---Y- > -G--Y > GGGGG
+butte,True,3,3,roate > suite > butte,---GG > -G-GG > GGGGG
+buxom,True,4,4,roate > lions > gumbo > buxom,-Y--- > --Y-- > -GYYY > GGGGG
+buyer,True,4,4,roate > sider > bluer > buyer,Y---Y > ---GG > G-YGG > GGGGG
+bylaw,True,4,4,roate > layin > amply > bylaw,--Y-- > YYY-- > Y--YY > GGGGG
+cabal,True,4,4,roate > layin > calks > cabal,--Y-- > YG--- > GGY-- > GGGGG
+cabby,True,4,4,roate > layin > cadgy > cabby,--Y-- > -GY-- > GG--G > GGGGG
+cabin,True,4,4,roate > layin > basin > cabin,--Y-- > -G-GG > YG-GG > GGGGG
+cable,True,3,3,roate > salue > cable,--Y-G > -GY-G > GGGGG
+cacao,True,4,4,roate > salon > macho > cacao,-YY-- > -G-Y- > -GG-G > GGGGG
+cache,True,6,6,roate > salue > mange > waive > pacey > cache,--Y-G > -G--G > -G--G > -G--G > -GGY- > GGGGG
+cacti,True,4,4,roate > pasty > faith > cacti,--YG- > -G-G- > -GYG- > GGGGG
+caddy,True,4,4,roate > layin > cadgy > caddy,--Y-- > -GY-- > GGG-G > GGGGG
+cadet,True,4,4,roate > steal > enact > cadet,--YYY > -YYY- > Y-YYG > GGGGG
+cagey,True,3,3,roate > laden > cagey,--Y-Y > -G-G- > GGGGG
+cairn,True,3,3,roate > hairy > cairn,Y-Y-- > -GGG- > GGGGG
+camel,True,4,4,roate > laden > bagel > camel,--Y-Y > YG-G- > -G-GG > GGGGG
+cameo,True,3,3,roate > ocean > cameo,-YY-Y > YYYY- > GGGGG
+canal,True,4,4,roate > layin > clans > canal,--Y-- > YG--Y > GYYY- > GGGGG
+candy,True,3,3,roate > layin > candy,--Y-- > -GY-Y > GGGGG
+canny,True,4,4,roate > layin > candy > canny,--Y-- > -GY-Y > GGG-G > GGGGG
+canoe,True,3,3,roate > abode > canoe,-YY-G > Y-Y-G > GGGGG
+canon,True,4,4,roate > salon > bacon > canon,-YY-- > -G-GG > -GYGG > GGGGG
+caper,True,4,4,roate > baler > gaper > caper,Y-Y-Y > -G-GG > -GGGG > GGGGG
+caput,True,4,4,roate > tuina > dault > caput,--YY- > YY--Y > -GY-G > GGGGG
+carat,True,3,3,roate > stray > carat,Y-YY- > -YGG- > GGGGG
+cargo,True,3,3,roate > manor > cargo,YYY-- > -G-YY > GGGGG
+carol,True,3,3,roate > manor > carol,YYY-- > -G-GY > GGGGG
+carry,True,4,4,roate > hairy > crapy > carry,Y-Y-- > -G-GG > GYY-G > GGGGG
+carve,True,3,3,roate > sarge > carve,Y-Y-G > -GG-G > GGGGG
+caste,True,4,4,roate > saute > baste > caste,--YGG > YG-GG > -GGGG > GGGGG
+catch,False,6,,roate > tuina > patch > batch > latch > match,--YY- > Y---Y > -GGGG > -GGGG > -GGGG > -GGGG
+cater,True,3,3,roate > later > cater,Y-YYY > -GGGG > GGGGG
+catty,True,4,4,roate > pasty > batty > catty,--YG- > -G-GG > -GGGG > GGGGG
+caulk,True,4,4,roate > layin > calks > caulk,--Y-- > YG--- > GGYY- > GGGGG
+cause,True,3,3,roate > salue > cause,--Y-G > YG-YG > GGGGG
+cavil,True,3,3,roate > layin > cavil,--Y-- > YG-G- > GGGGG
+cease,True,5,5,roate > shale > usage > abase > cease,--G-G > Y-G-G > -YG-G > --GGG > GGGGG
+cedar,True,4,4,roate > baler > shear > cedar,Y-Y-Y > -Y-YG > --YGG > GGGGG
+cello,True,5,5,roate > olden > below > loche > cello,-Y--Y > YY-Y- > -GGY- > YYY-Y > GGGGG
+chafe,True,3,3,roate > shale > chafe,--G-G > -GG-G > GGGGG
+chaff,True,5,5,roate > slack > chain > champ > chaff,--G-- > --GY- > GGG-- > GGG-- > GGGGG
+chain,True,3,3,roate > slack > chain,--G-- > --GY- > GGGGG
+chair,True,4,4,roate > darns > crawl > chair,Y-G-- > -YY-- > GYG-- > GGGGG
+chalk,True,3,3,roate > slack > chalk,--G-- > -YGYG > GGGGG
+champ,True,4,4,roate > slack > chain > champ,--G-- > --GY- > GGG-- > GGGGG
+chant,True,3,3,roate > slant > chant,--GY- > --GGG > GGGGG
+chaos,True,2,2,roate > chaos,-YG-- > GGGGG
+chard,True,4,4,roate > darns > guard > chard,Y-G-- > YYY-- > --GGG > GGGGG
+charm,True,5,5,roate > darns > crawl > chair > charm,Y-G-- > -YY-- > GYG-- > GGG-Y > GGGGG
+chart,True,3,3,roate > tiars > chart,Y-GY- > Y-GG- > GGGGG
+chase,True,3,3,roate > shale > chase,--G-G > YGG-G > GGGGG
+chasm,True,3,3,roate > slack > chasm,--G-- > Y-GY- > GGGGG
+cheap,True,4,4,roate > laden > speak > cheap,--Y-Y > -Y-Y- > -YGG- > GGGGG
+cheat,True,4,4,roate > steal > wheat > cheat,--YYY > -YGG- > -GGGG > GGGGG
+check,True,4,4,roate > lined > hecks > check,----Y > ---Y- > YYYY- > GGGGG
+cheek,True,4,4,roate > lined > pechs > cheek,----Y > ---G- > -YYY- > GGGGG
+cheer,True,5,5,roate > sider > bluer > ferny > cheer,Y---Y > ---GG > ---GG > -YY-- > GGGGG
+chess,True,4,4,roate > lined > hecks > chess,----Y > ---Y- > YYY-G > GGGGG
+chest,True,4,4,roate > islet > suent > chest,---YY > -Y-YG > Y-G-G > GGGGG
+chick,True,4,4,roate > sulci > winch > chick,----- > ---GY > -Y-GY > GGGGG
+chide,True,4,4,roate > ligne > spice > chide,----G > -Y--G > --GYG > GGGGG
+chief,True,3,3,roate > lined > chief,----Y > -Y-G- > GGGGG
+child,True,4,4,roate > sulci > linch > child,----- > --YYY > YY-YY > GGGGG
+chili,True,3,3,roate > sulci > chili,----- > --YYG > GGGGG
+chill,True,5,5,roate > sulci > linch > child > chill,----- > --YYY > YY-YY > GGGG- > GGGGG
+chime,True,5,5,roate > ligne > spice > chide > chime,----G > -Y--G > --GYG > GGG-G > GGGGG
+china,True,4,4,roate > layin > aping > china,--Y-- > -Y-YY > Y-GG- > GGGGG
+chirp,True,4,4,roate > cursi > crimp > chirp,Y---- > G-Y-Y > GYG-G > GGGGG
+chock,True,4,4,roate > lions > chowk > chock,-Y--- > --G-- > GGG-G > GGGGG
+choir,True,3,3,roate > orcin > choir,YY--- > YYYG- > GGGGG
+choke,True,4,4,roate > enols > biome > choke,-Y--G > Y-G-- > --G-G > GGGGG
+chord,True,3,3,roate > orcin > chord,YY--- > YYY-- > GGGGG
+chore,True,3,3,roate > prose > chore,YY--G > -YG-G > GGGGG
+chose,True,4,4,roate > enols > shope > chose,-Y--G > Y-G-Y > YGG-G > GGGGG
+chuck,True,3,3,roate > sulci > chuck,----- > -Y-G- > GGGGG
+chump,True,3,3,roate > sulci > chump,----- > -Y-Y- > GGGGG
+chunk,True,4,4,roate > sulci > chump > chunk,----- > -Y-Y- > GGG-- > GGGGG
+churn,True,4,4,roate > cursi > crumb > churn,Y---- > GYY-- > GYG-- > GGGGG
+chute,True,3,3,roate > suite > chute,---GG > -Y-GG > GGGGG
+cider,True,3,3,roate > sider > cider,Y---Y > -GGGG > GGGGG
+cigar,True,4,4,roate > hairy > vicar > cigar,Y-Y-- > -YYY- > -GYGG > GGGGG
+cinch,True,6,6,roate > sulci > winch > finch > pinch > cinch,----- > ---GY > -GGGG > -GGGG > -GGGG > GGGGG
+circa,True,4,4,roate > hairy > vicar > circa,Y-Y-- > -YYY- > -GYYY > GGGGG
+civic,True,4,4,roate > sulci > mincy > civic,----- > ---YY > -G-Y- > GGGGG
+civil,True,4,4,roate > sulci > linch > civil,----- > --YYY > YG-Y- > GGGGG
+clack,True,5,5,roate > slack > black > flack > clack,--G-- > -GGGG > -GGGG > -GGGG > GGGGG
+claim,True,3,3,roate > slack > claim,--G-- > -GGY- > GGGGG
+clamp,True,4,4,roate > slack > claim > clamp,--G-- > -GGY- > GGG-Y > GGGGG
+clang,True,4,4,roate > slack > claim > clang,--G-- > -GGY- > GGG-- > GGGGG
+clank,True,3,3,roate > slack > clank,--G-- > -GGYG > GGGGG
+clash,True,3,3,roate > slack > clash,--G-- > YGGY- > GGGGG
+clasp,True,4,4,roate > slack > clash > clasp,--G-- > YGGY- > GGGG- > GGGGG
+class,True,5,5,roate > slack > clash > clasp > class,--G-- > YGGY- > GGGG- > GGGG- > GGGGG
+clean,True,3,3,roate > laden > clean,--Y-Y > YY-YG > GGGGG
+clear,True,3,3,roate > baler > clear,Y-Y-Y > -YYYG > GGGGG
+cleat,True,4,4,roate > steal > bleat > cleat,--YYY > -YGGY > -GGGG > GGGGG
+cleft,True,3,3,roate > islet > cleft,---YY > --YYG > GGGGG
+clerk,True,4,4,roate > sider > mercy > clerk,Y---Y > ---YY > -YYY- > GGGGG
+click,True,4,4,roate > sulci > flick > click,----- > --YGY > -GGGG > GGGGG
+cliff,True,5,5,roate > sulci > linch > climb > cliff,----- > --YYY > YY-Y- > GGG-- > GGGGG
+climb,True,4,4,roate > sulci > linch > climb,----- > --YYY > YY-Y- > GGGGG
+cling,True,4,4,roate > sulci > linch > cling,----- > --YYY > YYYY- > GGGGG
+clink,True,5,5,roate > sulci > linch > cling > clink,----- > --YYY > YYYY- > GGGG- > GGGGG
+cloak,True,4,4,roate > salon > afoul > cloak,-YY-- > -YYY- > Y-G-Y > GGGGG
+clock,True,5,5,roate > lions > block > flock > clock,-Y--- > Y-G-- > -GGGG > -GGGG > GGGGG
+clone,True,3,3,roate > enols > clone,-Y--G > YYGY- > GGGGG
+close,True,3,3,roate > enols > close,-Y--G > Y-GYY > GGGGG
+cloth,True,3,3,roate > south > cloth,-Y-G- > -Y-GG > GGGGG
+cloud,True,4,4,roate > lions > block > cloud,-Y--- > Y-G-- > -GGY- > GGGGG
+clout,True,3,3,roate > spout > clout,-Y-Y- > --GGG > GGGGG
+clove,True,4,4,roate > enols > glove > clove,-Y--G > Y-GY- > -GGGG > GGGGG
+clown,True,4,4,roate > lions > blown > clown,-Y--- > Y-GY- > -GGGG > GGGGG
+cluck,True,4,4,roate > sulci > pluck > cluck,----- > -YYG- > -GGGG > GGGGG
+clued,True,3,3,roate > lined > clued,----Y > Y--GG > GGGGG
+clump,True,3,3,roate > sulci > clump,----- > -YYY- > GGGGG
+clung,True,4,4,roate > sulci > clump > clung,----- > -YYY- > GGG-- > GGGGG
+coach,True,3,3,roate > loamy > coach,-GG-- > -GG-- > GGGGG
+coast,True,3,3,roate > boast > coast,-GGY- > -GGGG > GGGGG
+cobra,True,3,3,roate > molar > cobra,YGY-- > -G-YY > GGGGG
+cocoa,True,3,3,roate > comal > cocoa,-GY-- > GG-Y- > GGGGG
+colon,True,4,4,roate > oundy > login > colon,-G--- > Y-Y-- > YG--G > GGGGG
+color,True,4,4,roate > drony > morph > color,YG--- > -YY-- > -GY-- > GGGGG
+comet,True,3,3,roate > motel > comet,-G-YY > YGYG- > GGGGG
+comfy,True,4,4,roate > oundy > globy > comfy,-G--- > Y---G > --Y-G > GGGGG
+comic,True,4,4,roate > oundy > logic > comic,-G--- > Y---- > -G-GG > GGGGG
+comma,True,3,3,roate > comal > comma,-GY-- > GGGY- > GGGGG
+conch,True,4,4,roate > oundy > sonic > conch,-G--- > Y-G-- > -GG-Y > GGGGG
+condo,True,3,3,roate > oundy > condo,-G--- > Y-GG- > GGGGG
+conic,True,4,4,roate > oundy > sonic > conic,-G--- > Y-G-- > -GGGG > GGGGG
+copse,True,4,4,roate > louse > poise > copse,-G--G > -G-GG > YG-GG > GGGGG
+coral,True,3,3,roate > molar > coral,YGY-- > -GYGY > GGGGG
+corer,True,4,4,roate > sower > cover > corer,YG--Y > -G-GG > GG-GG > GGGGG
+corny,True,3,3,roate > drony > corny,YG--- > -YYGG > GGGGG
+couch,True,4,4,roate > oundy > cough > couch,-G--- > YY--- > GGG-G > GGGGG
+cough,True,3,3,roate > oundy > cough,-G--- > YY--- > GGGGG
+could,True,3,3,roate > oundy > could,-G--- > YY-Y- > GGGGG
+count,True,3,3,roate > tonic > count,-G-Y- > YGY-Y > GGGGG
+coupe,True,3,3,roate > louse > coupe,-G--G > -GG-G > GGGGG
+court,True,3,3,roate > torus > court,YG-Y- > YGYY- > GGGGG
+coven,True,4,4,roate > onely > woven > coven,-G--Y > YYY-- > -GGGG > GGGGG
+cover,True,3,3,roate > sower > cover,YG--Y > -G-GG > GGGGG
+covet,True,3,3,roate > motel > covet,-G-YY > -GYG- > GGGGG
+covey,True,3,3,roate > onely > covey,-G--Y > Y-Y-G > GGGGG
+cower,True,3,3,roate > sower > cower,YG--Y > -GGGG > GGGGG
+coyly,True,6,6,roate > oundy > globy > jowly > folly > coyly,-G--- > Y---G > -YY-G > -G-GG > -G-GG > GGGGG
+crack,True,6,6,roate > darns > crawl > cramp > crazy > crack,Y-G-- > -YY-- > GGG-- > GGG-- > GGG-- > GGGGG
+craft,True,4,4,roate > tiars > graft > craft,Y-GY- > Y-GY- > -GGGG > GGGGG
+cramp,True,4,4,roate > darns > crawl > cramp,Y-G-- > -YY-- > GGG-- > GGGGG
+crane,True,3,3,roate > grace > crane,Y-G-G > -GGYG > GGGGG
+crank,True,3,3,roate > darns > crank,Y-G-- > -YYG- > GGGGG
+crash,True,5,5,roate > darns > sharp > brash > crash,Y-G-- > -YY-Y > YYGY- > -GGGG > GGGGG
+crass,True,4,4,roate > darns > brags > crass,Y-G-- > -YY-G > -GG-G > GGGGG
+crate,True,2,2,roate > crate,Y-GGG > GGGGG
+crave,True,4,4,roate > grace > crane > crave,Y-G-G > -GGYG > GGG-G > GGGGG
+crawl,True,3,3,roate > darns > crawl,Y-G-- > -YY-- > GGGGG
+craze,True,5,5,roate > grace > crane > crave > craze,Y-G-G > -GGYG > GGG-G > GGG-G > GGGGG
+crazy,True,5,5,roate > darns > crawl > cramp > crazy,Y-G-- > -YY-- > GGG-- > GGG-- > GGGGG
+creak,True,3,3,roate > baler > creak,Y-Y-Y > -Y-YY > GGGGG
+cream,True,4,4,roate > baler > creak > cream,Y-Y-Y > -Y-YY > GGGG- > GGGGG
+credo,True,3,3,roate > coder > credo,YY--Y > GYYYY > GGGGG
+creed,True,4,4,roate > sider > breed > creed,Y---Y > --YGY > -GGGG > GGGGG
+creek,True,4,4,roate > sider > cruel > creek,Y---Y > ---GY > GG-G- > GGGGG
+creep,True,5,5,roate > sider > cruel > creek > creep,Y---Y > ---GY > GG-G- > GGGG- > GGGGG
+creme,True,4,4,roate > prise > crude > creme,Y---G > -G--G > GG--G > GGGGG
+crepe,True,3,3,roate > prise > crepe,Y---G > YG--G > GGGGG
+crept,True,3,3,roate > inter > crept,Y--YY > --YYY > GGGGG
+cress,True,5,5,roate > sider > fresh > creps > cress,Y---Y > Y--YY > -GGG- > GGG-G > GGGGG
+crest,True,4,4,roate > inter > crept > crest,Y--YY > --YYY > GGG-G > GGGGG
+crick,True,4,4,roate > cursi > crimp > crick,Y---- > G-Y-Y > GGG-- > GGGGG
+cried,True,3,3,roate > sider > cried,Y---Y > -YYGY > GGGGG
+crier,True,4,4,roate > sider > flier > crier,Y---Y > -Y-GG > --GGG > GGGGG
+crime,True,4,4,roate > prise > brine > crime,Y---G > -GG-G > -GG-G > GGGGG
+crimp,True,3,3,roate > cursi > crimp,Y---- > G-Y-Y > GGGGG
+crisp,True,3,3,roate > cursi > crisp,Y---- > G-YGY > GGGGG
+croak,True,4,4,roate > manor > broad > croak,YYY-- > -Y-YY > -GGG- > GGGGG
+crock,True,4,4,roate > orcin > frock > crock,YY--- > YGY-- > -GGGG > GGGGG
+crone,True,4,4,roate > prose > drone > crone,YY--G > -GG-G > -GGGG > GGGGG
+crony,True,3,3,roate > orcin > crony,YY--- > YGY-Y > GGGGG
+crook,True,4,4,roate > orcin > frock > crook,YY--- > YGY-- > -GGYG > GGGGG
+cross,True,6,6,roate > orcin > frock > croup > crowd > cross,YY--- > YGY-- > -GGY- > GGG-- > GGG-- > GGGGG
+croup,True,4,4,roate > orcin > frock > croup,YY--- > YGY-- > -GGY- > GGGGG
+crowd,True,5,5,roate > orcin > frock > croup > crowd,YY--- > YGY-- > -GGY- > GGG-- > GGGGG
+crown,True,3,3,roate > orcin > crown,YY--- > YGY-G > GGGGG
+crude,True,3,3,roate > prise > crude,Y---G > -G--G > GGGGG
+cruel,True,3,3,roate > sider > cruel,Y---Y > ---GY > GGGGG
+crumb,True,3,3,roate > cursi > crumb,Y---- > GYY-- > GGGGG
+crump,True,4,4,roate > cursi > crumb > crump,Y---- > GYY-- > GGGG- > GGGGG
+crush,True,3,3,roate > cursi > crush,Y---- > GYYG- > GGGGG
+crust,True,3,3,roate > spurt > crust,Y--Y- > Y-GYG > GGGGG
+crypt,True,3,3,roate > spurt > crypt,Y--Y- > -Y-YG > GGGGG
+cubic,True,4,4,roate > sulci > pubic > cubic,----- > -G-YY > -GGGG > GGGGG
+cumin,True,4,4,roate > sulci > pubic > cumin,----- > -G-YY > -G-GY > GGGGG
+curio,True,4,4,roate > orcin > choir > curio,YY--- > YYYG- > G-YGY > GGGGG
+curly,True,3,3,roate > cursi > curly,Y---- > GGG-- > GGGGG
+curry,True,5,5,roate > cursi > curly > curvy > curry,Y---- > GGG-- > GGG-G > GGG-G > GGGGG
+curse,True,3,3,roate > prise > curse,Y---G > -Y-GG > GGGGG
+curve,True,4,4,roate > prise > verge > curve,Y---G > -Y--G > Y-G-G > GGGGG
+curvy,True,4,4,roate > cursi > curly > curvy,Y---- > GGG-- > GGG-G > GGGGG
+cutie,True,3,3,roate > tuile > cutie,---YG > YGY-G > GGGGG
+cyber,True,4,4,roate > sider > bluer > cyber,Y---Y > ---GG > Y--GG > GGGGG
+cycle,True,5,5,roate > ligne > flume > ycled > cycle,----G > Y---G > -Y--G > YYYY- > GGGGG
+cynic,True,4,4,roate > sulci > mincy > cynic,----- > ---YY > -YGYY > GGGGG
+daddy,True,5,5,roate > layin > cadgy > paddy > daddy,--Y-- > -GY-- > -GG-G > -GGGG > GGGGG
+daily,True,3,3,roate > layin > daily,--Y-- > YGYY- > GGGGG
+dairy,True,3,3,roate > hairy > dairy,Y-Y-- > -GGGG > GGGGG
+daisy,True,3,3,roate > layin > daisy,--Y-- > -GYY- > GGGGG
+dally,True,4,4,roate > layin > sadly > dally,--Y-- > YGY-- > -GYGG > GGGGG
+dance,True,4,4,roate > salue > mange > dance,--Y-G > -G--G > -GG-G > GGGGG
+dandy,True,6,6,roate > layin > candy > handy > sandy > dandy,--Y-- > -GY-Y > -GGGG > -GGGG > -GGGG > GGGGG
+datum,True,4,4,roate > tuina > dault > datum,--YY- > YY--Y > GGY-Y > GGGGG
+daunt,True,3,3,roate > tuina > daunt,--YY- > YY-GY > GGGGG
+dealt,True,3,3,roate > least > dealt,--GYY > YGG-G > GGGGG
+death,True,2,2,roate > death,--GGY > GGGGG
+debar,True,3,3,roate > baler > debar,Y-Y-Y > YY-YG > GGGGG
+debit,True,4,4,roate > islet > edict > debit,---YY > Y--YG > YYY-G > GGGGG
+debug,True,4,4,roate > lined > sedgy > debug,----Y > ---YY > -GYY- > GGGGG
+debut,True,3,3,roate > islet > debut,---YY > ---YG > GGGGG
+decal,True,3,3,roate > laden > decal,--Y-Y > YYYY- > GGGGG
+decay,True,3,3,roate > laden > decay,--Y-Y > -YYY- > GGGGG
+decor,True,3,3,roate > coder > decor,YY--Y > YYYYG > GGGGG
+decoy,True,3,3,roate > olden > decoy,-Y--Y > Y-YY- > GGGGG
+decry,True,4,4,roate > sider > derby > decry,Y---Y > --YYY > GGY-G > GGGGG
+defer,True,3,3,roate > sider > defer,Y---Y > --YGG > GGGGG
+deign,True,3,3,roate > lined > deign,----Y > -YYYY > GGGGG
+deity,True,4,4,roate > pesty > hefty > deity,---GY > -G-GG > -G-GG > GGGGG
+delay,True,4,4,roate > laden > decal > delay,--Y-Y > YYYY- > GG-GY > GGGGG
+delta,True,2,2,roate > delta,--YGY > GGGGG
+delve,True,5,5,roate > ligne > flume > ycled > delve,----G > Y---G > -Y--G > --GYY > GGGGG
+demon,True,3,3,roate > olden > demon,-Y--Y > Y-YYG > GGGGG
+demur,True,3,3,roate > sider > demur,Y---Y > --YYG > GGGGG
+denim,True,3,3,roate > lined > denim,----Y > -YGYY > GGGGG
+dense,True,4,4,roate > ligne > dunce > dense,----G > ---YG > G-G-G > GGGGG
+depot,True,3,3,roate > detox > depot,-Y-YY > GGYG- > GGGGG
+depth,True,3,3,roate > pesty > depth,---GY > YG-G- > GGGGG
+derby,True,3,3,roate > sider > derby,Y---Y > --YYY > GGGGG
+deter,True,5,5,roate > inter > muter > drest > deter,Y--YY > --GGG > --GGG > GYY-Y > GGGGG
+detox,True,2,2,roate > detox,-Y-YY > GGGGG
+deuce,True,4,4,roate > ligne > fumed > deuce,----G > ----G > -Y-YY > GGGGG
+devil,True,3,3,roate > lined > devil,----Y > YY-YY > GGGGG
+diary,True,4,4,roate > darns > drawl > diary,Y-G-- > GYY-- > GYG-- > GGGGG
+dicey,True,3,3,roate > lined > dicey,----Y > -G-GY > GGGGG
+digit,True,4,4,roate > suint > light > digit,---Y- > --Y-G > -GG-G > GGGGG
+dilly,True,5,5,roate > sulci > filmy > billy > dilly,----- > --G-Y > -GG-G > -GGGG > GGGGG
+dimly,True,4,4,roate > sulci > lindy > dimly,----- > --Y-Y > YG-YG > GGGGG
+diner,True,3,3,roate > sider > diner,Y---Y > -GYGG > GGGGG
+dingo,True,4,4,roate > lions > bingo > dingo,-Y--- > -GYY- > -GGGG > GGGGG
+dingy,True,3,3,roate > sulci > dingy,----- > ----Y > GGGGG
+diode,True,4,4,roate > enols > biome > diode,-Y--G > Y-G-- > -GG-G > GGGGG
+dirge,True,3,3,roate > prise > dirge,Y---G > -YY-G > GGGGG
+dirty,True,3,3,roate > birth > dirty,Y--G- > -GGG- > GGGGG
+disco,True,3,3,roate > lions > disco,-Y--- > -GY-Y > GGGGG
+ditch,True,4,4,roate > suint > pitch > ditch,---Y- > --Y-Y > -GGGG > GGGGG
+ditto,True,4,4,roate > south > pinto > ditto,-Y-G- > -Y-G- > -G-GG > GGGGG
+ditty,True,6,6,roate > unity > sixty > wifty > bitty > ditty,---G- > --YGG > -G-GG > -G-GG > -GGGG > GGGGG
+diver,True,4,4,roate > sider > diner > diver,Y---Y > -GYGG > GG-GG > GGGGG
+dizzy,True,4,4,roate > sulci > dingy > dizzy,----- > ----Y > GG--G > GGGGG
+dodge,True,5,5,roate > louse > movie > bodge > dodge,-G--G > -G--G > -G--G > -GGGG > GGGGG
+dodgy,True,4,4,roate > oundy > godly > dodgy,-G--- > Y--YG > YGG-G > GGGGG
+dogma,True,3,3,roate > comal > dogma,-GY-- > -GYY- > GGGGG
+doing,True,3,3,roate > oundy > doing,-G--- > Y-YY- > GGGGG
+dolly,True,4,4,roate > oundy > godly > dolly,-G--- > Y--YG > -GYGG > GGGGG
+donor,True,3,3,roate > drony > donor,YG--- > GYYY- > GGGGG
+donut,True,3,3,roate > tonic > donut,-G-Y- > YGG-- > GGGGG
+dopey,True,4,4,roate > onely > covey > dopey,-G--Y > Y-Y-G > -G-GG > GGGGG
+doubt,True,4,4,roate > tonic > boult > doubt,-G-Y- > YG--- > YGG-G > GGGGG
+dough,True,4,4,roate > oundy > could > dough,-G--- > YY-Y- > -GG-Y > GGGGG
+dowdy,True,4,4,roate > oundy > howdy > dowdy,-G--- > Y--GG > -GGGG > GGGGG
+dowel,True,3,3,roate > onely > dowel,-G--Y > Y-YY- > GGGGG
+downy,True,3,3,roate > oundy > downy,-G--- > Y-YYG > GGGGG
+dowry,True,3,3,roate > drony > dowry,YG--- > GYY-G > GGGGG
+dozen,True,4,4,roate > onely > woven > dozen,-G--Y > YYY-- > -G-GG > GGGGG
+draft,True,5,5,roate > tiars > graft > craft > draft,Y-GY- > Y-GY- > -GGGG > -GGGG > GGGGG
+drain,True,3,3,roate > darns > drain,Y-G-- > GYYY- > GGGGG
+drake,True,4,4,roate > grace > brake > drake,Y-G-G > -GG-G > -GGGG > GGGGG
+drama,True,4,4,roate > darns > drawl > drama,Y-G-- > GYY-- > GGG-- > GGGGG
+drank,True,3,3,roate > darns > drank,Y-G-- > GYYG- > GGGGG
+drape,True,4,4,roate > grace > brake > drape,Y-G-G > -GG-G > -GG-G > GGGGG
+drawl,True,3,3,roate > darns > drawl,Y-G-- > GYY-- > GGGGG
+drawn,True,4,4,roate > darns > drain > drawn,Y-G-- > GYYY- > GGG-G > GGGGG
+dread,True,5,5,roate > baler > creak > dream > dread,Y-Y-Y > -Y-YY > -GGG- > GGGG- > GGGGG
+dream,True,4,4,roate > baler > creak > dream,Y-Y-Y > -Y-YY > -GGG- > GGGGG
+dress,True,3,3,roate > sider > dress,Y---Y > Y-YYY > GGGGG
+dried,True,6,6,roate > sider > cried > fried > pried > dried,Y---Y > -YYGY > -GGGG > -GGGG > -GGGG > GGGGG
+drier,True,4,4,roate > sider > idler > drier,Y---Y > -YYGG > YY-GG > GGGGG
+drift,True,3,3,roate > spurt > drift,Y--Y- > ---YG > GGGGG
+drill,True,5,5,roate > cursi > bring > drily > drill,Y---- > --Y-Y > -GG-- > GGGG- > GGGGG
+drink,True,4,4,roate > cursi > bring > drink,Y---- > --Y-Y > -GGG- > GGGGG
+drive,True,5,5,roate > prise > brine > crime > drive,Y---G > -GG-G > -GG-G > -GG-G > GGGGG
+droit,True,4,4,roate > stour > front > droit,YY-Y- > -YG-Y > -GG-G > GGGGG
+droll,True,5,5,roate > orcin > proud > lords > droll,YY--- > YG--- > -GG-Y > YYYY- > GGGGG
+drone,True,3,3,roate > prose > drone,YY--G > -GG-G > GGGGG
+drool,True,6,6,roate > orcin > proud > lords > droll > drool,YY--- > YG--- > -GG-Y > YYYY- > GGG-G > GGGGG
+droop,True,4,4,roate > orcin > proud > droop,YY--- > YG--- > YGG-Y > GGGGG
+dross,True,5,5,roate > orcin > proud > lords > dross,YY--- > YG--- > -GG-Y > -YYYG > GGGGG
+drove,True,4,4,roate > prose > drone > drove,YY--G > -GG-G > GGG-G > GGGGG
+drown,True,4,4,roate > orcin > brown > drown,YY--- > YG--G > -GGGG > GGGGG
+druid,True,3,3,roate > cursi > druid,Y---- > -YY-Y > GGGGG
+drunk,True,4,4,roate > cursi > wrung > drunk,Y---- > -YY-- > -GGG- > GGGGG
+dryer,True,4,4,roate > sider > defer > dryer,Y---Y > --YGG > G--GG > GGGGG
+dryly,True,3,3,roate > cursi > dryly,Y---- > --Y-- > GGGGG
+duchy,True,3,3,roate > sulci > duchy,----- > -G-Y- > GGGGG
+dully,True,5,5,roate > sulci > bulky > gulpy > dully,----- > -GG-- > -GG-G > -GG-G > GGGGG
+dummy,True,4,4,roate > sulci > dumpy > dummy,----- > -G--- > GGG-G > GGGGG
+dumpy,True,3,3,roate > sulci > dumpy,----- > -G--- > GGGGG
+dunce,True,3,3,roate > ligne > dunce,----G > ---YG > GGGGG
+dusky,True,4,4,roate > sulci > husky > dusky,----- > YG--- > -GGGG > GGGGG
+dusty,True,3,3,roate > unity > dusty,---G- > Y--GG > GGGGG
+dutch,True,4,4,roate > suint > butch > dutch,---Y- > -G--Y > -GGGG > GGGGG
+duvet,True,4,4,roate > islet > unmet > duvet,---YY > ---GG > Y--GG > GGGGG
+dwarf,True,4,4,roate > darns > drawl > dwarf,Y-G-- > GYY-- > GYGY- > GGGGG
+dwell,True,3,3,roate > lined > dwell,----Y > Y--YY > GGGGG
+dwelt,True,4,4,roate > islet > cleft > dwelt,---YY > --YYG > -YG-G > GGGGG
+dying,True,4,4,roate > sulci > dingy > dying,----- > ----Y > GYYYY > GGGGG
+eager,True,5,5,roate > baler > gaper > wager > eager,Y-Y-Y > -G-GG > YG-GG > -GGGG > GGGGG
+eagle,True,6,6,roate > salue > cable > maple > galed > eagle,--Y-G > -GY-G > -G-GG > -G-GG > YGYY- > GGGGG
+early,True,3,3,roate > baler > early,Y-Y-Y > -GYYY > GGGGG
+earth,True,2,2,roate > earth,Y-YGY > GGGGG
+easel,True,6,6,roate > laden > bagel > camel > hazel > easel,--Y-Y > YG-G- > -G-GG > -G-GG > -G-GG > GGGGG
+eaten,True,4,4,roate > steal > enact > eaten,--YYY > -YYY- > GYY-Y > GGGGG
+eater,True,6,6,roate > later > cater > hater > water > eater,Y-YYY > -GGGG > -GGGG > -GGGG > -GGGG > GGGGG
+ebony,True,4,4,roate > olden > envoy > ebony,-Y--Y > Y--YY > GY-YG > GGGGG
+eclat,True,3,3,roate > steal > eclat,--YYY > -YYGY > GGGGG
+edict,True,3,3,roate > islet > edict,---YY > Y--YG > GGGGG
+edify,True,3,3,roate > lined > edify,----Y > -Y-YY > GGGGG
+eerie,True,4,4,roate > prise > dirge > eerie,Y---G > -YY-G > -YG-G > GGGGG
+egret,True,3,3,roate > inter > egret,Y--YY > --YGY > GGGGG
+eight,True,4,4,roate > islet > edict > eight,---YY > Y--YG > G-Y-G > GGGGG
+eject,True,5,5,roate > islet > debut > fecht > eject,---YY > ---YG > -Y--G > -YY-G > GGGGG
+eking,True,4,4,roate > lined > being > eking,----Y > -YYY- > -YGGG > GGGGG
+elate,True,4,4,roate > slate > plate > elate,--GGG > -GGGG > -GGGG > GGGGG
+elbow,True,3,3,roate > olden > elbow,-Y--Y > YG-Y- > GGGGG
+elder,True,4,4,roate > sider > under > elder,Y---Y > --GGG > --GGG > GGGGG
+elect,True,4,4,roate > islet > cleft > elect,---YY > --YYG > YGG-G > GGGGG
+elegy,True,5,5,roate > lined > welsh > fleck > elegy,----Y > Y--Y- > -YY-- > -GG-- > GGGGG
+elfin,True,3,3,roate > lined > elfin,----Y > YYYY- > GGGGG
+elide,True,4,4,roate > ligne > slide > elide,----G > YY--G > -GGGG > GGGGG
+elite,True,4,4,roate > suite > white > elite,---GG > --GGG > --GGG > GGGGG
+elope,True,3,3,roate > enols > elope,-Y--G > G-GY- > GGGGG
+elude,True,4,4,roate > ligne > flume > elude,----G > Y---G > -GG-G > GGGGG
+email,True,3,3,roate > hayle > email,--G-Y > -Y-YY > GGGGG
+embed,True,4,4,roate > lined > bused > embed,----Y > ---GG > Y--GG > GGGGG
+ember,True,5,5,roate > sider > bluer > cyber > ember,Y---Y > ---GG > Y--GG > --GGG > GGGGG
+emcee,True,4,4,roate > ligne > fumed > emcee,----G > ----G > --YG- > GGGGG
+empty,True,3,3,roate > pesty > empty,---GY > YY-GG > GGGGG
+enact,True,3,3,roate > least > enact,--GYY > -YG-G > GGGGG
+endow,True,3,3,roate > olden > endow,-Y--Y > Y-GYY > GGGGG
+enema,True,4,4,roate > laden > hyena > enema,--Y-Y > -Y-YY > --GYG > GGGGG
+enemy,True,4,4,roate > lined > begun > enemy,----Y > --YY- > -Y--Y > GGGGG
+enjoy,True,4,4,roate > olden > envoy > enjoy,-Y--Y > Y--YY > GG-GG > GGGGG
+ennui,True,3,3,roate > lined > ennui,----Y > -YGY- > GGGGG
+ensue,True,4,4,roate > ligne > dunce > ensue,----G > ---YG > -YY-G > GGGGG
+enter,True,3,3,roate > inter > enter,Y--YY > -GGGG > GGGGG
+entry,True,3,3,roate > inter > entry,Y--YY > -GGYY > GGGGG
+envoy,True,3,3,roate > olden > envoy,-Y--Y > Y--YY > GGGGG
+epoch,True,3,3,roate > olden > epoch,-Y--Y > Y--Y- > GGGGG
+epoxy,True,4,4,roate > olden > epoch > epoxy,-Y--Y > Y--Y- > GGG-- > GGGGG
+equal,True,4,4,roate > laden > fecal > equal,--Y-Y > YY-Y- > -Y-GG > GGGGG
+equip,True,4,4,roate > lined > sheik > equip,----Y > -Y-Y- > --YG- > GGGGG
+erase,True,6,6,roate > grace > brake > drape > frame > erase,Y-G-G > -GG-G > -GG-G > -GG-G > -GG-G > GGGGG
+erect,True,4,4,roate > inter > crept > erect,Y--YY > --YYY > YGG-G > GGGGG
+erode,True,4,4,roate > prose > drone > erode,YY--G > -GG-G > YGG-G > GGGGG
+error,True,3,3,roate > coder > error,YY--Y > -Y-YG > GGGGG
+erupt,True,4,4,roate > inter > crept > erupt,Y--YY > --YYY > -GYGG > GGGGG
+essay,True,4,4,roate > laden > speak > essay,--Y-Y > -Y-Y- > Y-YG- > GGGGG
+ester,True,5,5,roate > inter > muter > drest > ester,Y--YY > --GGG > --GGG > -YYYY > GGGGG
+ether,True,5,5,roate > inter > tuber > tehrs > ether,Y--YY > --YGG > Y--GG > YYGY- > GGGGG
+ethic,True,4,4,roate > islet > fetid > ethic,---YY > Y--YY > -YYG- > GGGGG
+ethos,True,3,3,roate > detox > ethos,-Y-YY > -YYG- > GGGGG
+etude,True,3,3,roate > tuile > etude,---YG > YY--G > GGGGG
+evade,True,4,4,roate > shale > knave > evade,--G-G > --G-G > --GYG > GGGGG
+event,True,5,5,roate > islet > debut > fecht > event,---YY > ---YG > -Y--G > -Y--G > GGGGG
+every,True,5,5,roate > sider > mercy > query > every,Y---Y > ---YY > -YY-G > --GGG > GGGGG
+evict,True,4,4,roate > islet > edict > evict,---YY > Y--YG > G-GGG > GGGGG
+evoke,True,3,3,roate > enols > evoke,-Y--G > G-G-- > GGGGG
+exact,True,4,4,roate > least > enact > exact,--GYY > -YG-G > G-GGG > GGGGG
+exalt,True,3,3,roate > least > exalt,--GYY > YYG-G > GGGGG
+excel,True,4,4,roate > lined > plebs > excel,----Y > Y--G- > -YY-- > GGGGG
+exert,True,4,4,roate > inter > crept > exert,Y--YY > --YYY > -YG-G > GGGGG
+exile,True,5,5,roate > ligne > slide > while > exile,----G > YY--G > -YG-G > --GGG > GGGGG
+exist,True,3,3,roate > islet > exist,---YY > YY-YG > GGGGG
+expel,True,4,4,roate > lined > plebs > expel,----Y > Y--G- > YYY-- > GGGGG
+extol,True,3,3,roate > detox > extol,-Y-YY > -YGGY > GGGGG
+extra,True,3,3,roate > later > extra,Y-YYY > -YGYY > GGGGG
+exult,True,4,4,roate > islet > cleft > exult,---YY > --YYG > -YY-G > GGGGG
+eying,True,5,5,roate > lined > being > eking > eying,----Y > -YYY- > -YGGG > G-GGG > GGGGG
+fable,True,4,4,roate > salue > cable > fable,--Y-G > -GY-G > -GGGG > GGGGG
+facet,True,5,5,roate > steal > enact > cadet > facet,--YYY > -YYY- > Y-YYG > YG-GG > GGGGG
+faint,True,3,3,roate > tuina > faint,--YY- > Y-GGY > GGGGG
+fairy,True,4,4,roate > hairy > dairy > fairy,Y-Y-- > -GGGG > -GGGG > GGGGG
+faith,True,3,3,roate > pasty > faith,--YG- > -G-G- > GGGGG
+false,True,3,3,roate > salue > false,--Y-G > YGG-G > GGGGG
+fancy,True,4,4,roate > layin > candy > fancy,--Y-- > -GY-Y > YGG-G > GGGGG
+fanny,True,6,6,roate > layin > candy > mangy > pansy > fanny,--Y-- > -GY-Y > -GG-G > -GG-G > -GG-G > GGGGG
+farce,True,4,4,roate > sarge > carve > farce,Y-Y-G > -GG-G > YGG-G > GGGGG
+fatal,True,4,4,roate > tuina > patch > fatal,--YY- > Y---Y > -GG-- > GGGGG
+fatty,True,5,5,roate > pasty > batty > catty > fatty,--YG- > -G-GG > -GGGG > -GGGG > GGGGG
+fault,True,4,4,roate > tuina > dault > fault,--YY- > YY--Y > -GGGG > GGGGG
+fauna,True,4,4,roate > layin > fauns > fauna,--Y-- > -G--Y > GGGG- > GGGGG
+favor,True,4,4,roate > manor > valor > favor,YYY-- > -G-GG > YG-GG > GGGGG
+feast,True,4,4,roate > least > beast > feast,--GYY > -GGGG > -GGGG > GGGGG
+fecal,True,3,3,roate > laden > fecal,--Y-Y > YY-Y- > GGGGG
+feign,True,4,4,roate > lined > being > feign,----Y > -YYY- > -GGYY > GGGGG
+fella,True,4,4,roate > laden > fecal > fella,--Y-Y > YY-Y- > GG-YY > GGGGG
+felon,True,4,4,roate > olden > melon > felon,-Y--Y > YY-YG > -GGGG > GGGGG
+femme,True,4,4,roate > ligne > fumed > femme,----G > ----G > G-GY- > GGGGG
+femur,True,3,3,roate > sider > femur,Y---Y > ---YG > GGGGG
+fence,True,4,4,roate > ligne > dunce > fence,----G > ---YG > --GGG > GGGGG
+feral,True,3,3,roate > baler > feral,Y-Y-Y > -YYYY > GGGGG
+ferry,True,6,6,roate > sider > mercy > jerky > berry > ferry,Y---Y > ---YY > -GG-G > -GG-G > -GGGG > GGGGG
+fetal,True,3,3,roate > steal > fetal,--YYY > -YYGG > GGGGG
+fetch,True,3,3,roate > islet > fetch,---YY > ---YY > GGGGG
+fetid,True,3,3,roate > islet > fetid,---YY > Y--YY > GGGGG
+fetus,True,3,3,roate > islet > fetus,---YY > -Y-YY > GGGGG
+fever,True,5,5,roate > sider > bluer > ferny > fever,Y---Y > ---GG > ---GG > GGY-- > GGGGG
+fewer,True,6,6,roate > sider > bluer > ferny > fever > fewer,Y---Y > ---GG > ---GG > GGY-- > GG-GG > GGGGG
+fiber,True,4,4,roate > sider > finer > fiber,Y---Y > -G-GG > GG-GG > GGGGG
+fibre,True,4,4,roate > prise > dirge > fibre,Y---G > -YY-G > -GY-G > GGGGG
+ficus,True,3,3,roate > sulci > ficus,----- > YY-YY > GGGGG
+field,True,3,3,roate > lined > field,----Y > YG-YG > GGGGG
+fiend,True,3,3,roate > lined > fiend,----Y > -GYYG > GGGGG
+fiery,True,3,3,roate > sider > fiery,Y---Y > -G-YY > GGGGG
+fifth,True,4,4,roate > unity > filth > fifth,---G- > --YG- > GG-GG > GGGGG
+fifty,True,5,5,roate > unity > sixty > wifty > fifty,---G- > --YGG > -G-GG > -GGGG > GGGGG
+fight,True,4,4,roate > suint > light > fight,---Y- > --Y-G > -GGGG > GGGGG
+filer,True,5,5,roate > sider > finer > fiber > filer,Y---Y > -G-GG > GG-GG > GG-GG > GGGGG
+filet,True,3,3,roate > islet > filet,---YY > Y-GGG > GGGGG
+filly,True,4,4,roate > sulci > filmy > filly,----- > --G-Y > GGG-G > GGGGG
+filmy,True,3,3,roate > sulci > filmy,----- > --G-Y > GGGGG
+filth,True,3,3,roate > unity > filth,---G- > --YG- > GGGGG
+final,True,3,3,roate > layin > final,--Y-- > YY-YY > GGGGG
+finch,True,4,4,roate > sulci > winch > finch,----- > ---GY > -GGGG > GGGGG
+finer,True,3,3,roate > sider > finer,Y---Y > -G-GG > GGGGG
+first,True,4,4,roate > spurt > wrist > first,Y--Y- > Y--YG > -YYGG > GGGGG
+fishy,True,4,4,roate > sulci > wispy > fishy,----- > Y---Y > -GG-G > GGGGG
+fixer,True,6,6,roate > sider > finer > fiber > filer > fixer,Y---Y > -G-GG > GG-GG > GG-GG > GG-GG > GGGGG
+fizzy,True,5,5,roate > sulci > dingy > wimpy > fizzy,----- > ----Y > -G--G > -G--G > GGGGG
+fjord,True,4,4,roate > orcin > flour > fjord,YY--- > YY--- > G-G-Y > GGGGG
+flack,True,4,4,roate > slack > black > flack,--G-- > -GGGG > -GGGG > GGGGG
+flail,True,4,4,roate > slack > plaid > flail,--G-- > -GG-- > -GGG- > GGGGG
+flair,True,4,4,roate > darns > crawl > flair,Y-G-- > -YY-- > -YG-Y > GGGGG
+flake,True,4,4,roate > shale > blade > flake,--G-G > --GYG > -GG-G > GGGGG
+flaky,True,3,3,roate > slack > flaky,--G-- > -GG-Y > GGGGG
+flame,True,5,5,roate > shale > blade > flake > flame,--G-G > --GYG > -GG-G > GGG-G > GGGGG
+flank,True,4,4,roate > slack > blank > flank,--G-- > -GG-G > -GGGG > GGGGG
+flare,True,5,5,roate > grace > lears > blare > flare,Y-G-G > -YG-G > YYGG- > -GGGG > GGGGG
+flash,True,3,3,roate > slack > flash,--G-- > YGG-- > GGGGG
+flask,True,3,3,roate > slack > flask,--G-- > YGG-G > GGGGG
+fleck,True,4,4,roate > lined > welsh > fleck,----Y > Y--Y- > -YY-- > GGGGG
+fleet,True,3,3,roate > islet > fleet,---YY > --YGG > GGGGG
+flesh,True,4,4,roate > lined > welsh > flesh,----Y > Y--Y- > -YYGG > GGGGG
+flick,True,3,3,roate > sulci > flick,----- > --YGY > GGGGG
+flier,True,3,3,roate > sider > flier,Y---Y > -Y-GG > GGGGG
+fling,True,5,5,roate > sulci > lindy > blink > fling,----- > --Y-Y > YYY-- > -GGG- > GGGGG
+flint,True,3,3,roate > suint > flint,---Y- > --GGG > GGGGG
+flirt,True,3,3,roate > spurt > flirt,Y--Y- > ---GG > GGGGG
+float,True,3,3,roate > bloat > float,-YYY- > -GGGG > GGGGG
+flock,True,4,4,roate > lions > block > flock,-Y--- > Y-G-- > -GGGG > GGGGG
+flood,True,4,4,roate > lions > block > flood,-Y--- > Y-G-- > -GG-- > GGGGG
+floor,True,4,4,roate > orcin > flour > floor,YY--- > YY--- > GGG-G > GGGGG
+flora,True,4,4,roate > manor > broad > flora,YYY-- > -Y-YY > -YGY- > GGGGG
+floss,True,4,4,roate > lions > flogs > floss,-Y--- > Y-G-G > GGG-G > GGGGG
+flour,True,3,3,roate > orcin > flour,YY--- > YY--- > GGGGG
+flout,True,4,4,roate > spout > clout > flout,-Y-Y- > --GGG > -GGGG > GGGGG
+flown,True,5,5,roate > lions > blown > clown > flown,-Y--- > Y-GY- > -GGGG > -GGGG > GGGGG
+fluff,True,4,4,roate > sulci > flunk > fluff,----- > -YY-- > GGG-- > GGGGG
+fluid,True,3,3,roate > sulci > fluid,----- > -YY-Y > GGGGG
+fluke,True,4,4,roate > ligne > flume > fluke,----G > Y---G > GGG-G > GGGGG
+flume,True,3,3,roate > ligne > flume,----G > Y---G > GGGGG
+flung,True,4,4,roate > sulci > flunk > flung,----- > -YY-- > GGGG- > GGGGG
+flunk,True,3,3,roate > sulci > flunk,----- > -YY-- > GGGGG
+flush,True,4,4,roate > sulci > blush > flush,----- > YYY-- > -GGGG > GGGGG
+flute,True,4,4,roate > suite > chute > flute,---GG > -Y-GG > --GGG > GGGGG
+flyer,True,4,4,roate > sider > bluer > flyer,Y---Y > ---GG > -G-GG > GGGGG
+foamy,True,3,3,roate > loamy > foamy,-GG-- > -GGGG > GGGGG
+focal,True,3,3,roate > comal > focal,-GY-- > YG-GG > GGGGG
+focus,True,4,4,roate > oundy > cough > focus,-G--- > YY--- > YGY-- > GGGGG
+foggy,True,4,4,roate > oundy > globy > foggy,-G--- > Y---G > Y-Y-G > GGGGG
+foist,True,3,3,roate > tonic > foist,-G-Y- > YG-Y- > GGGGG
+folio,True,4,4,roate > oundy > logic > folio,-G--- > Y---- > YG-G- > GGGGG
+folly,True,5,5,roate > oundy > globy > jowly > folly,-G--- > Y---G > -YY-G > -G-GG > GGGGG
+foray,True,4,4,roate > molar > borax > foray,YGY-- > -G-GY > -GGG- > GGGGG
+force,True,3,3,roate > forge > force,YG--G > GGG-G > GGGGG
+forge,True,2,2,roate > forge,YG--G > GGGGG
+forgo,True,4,4,roate > drony > morph > forgo,YG--- > -YY-- > -GG-- > GGGGG
+forte,True,2,2,roate > forte,YG-GG > GGGGG
+forth,True,2,2,roate > forth,YG-G- > GGGGG
+forty,True,3,3,roate > forth > forty,YG-G- > GGGG- > GGGGG
+forum,True,4,4,roate > drony > morph > forum,YG--- > -YY-- > YGG-- > GGGGG
+found,True,4,4,roate > oundy > bound > found,-G--- > YYYY- > -GGGG > GGGGG
+foyer,True,6,6,roate > sower > cover > joker > boxer > foyer,YG--Y > -G-GG > -G-GG > -G-GG > -G-GG > GGGGG
+frail,True,4,4,roate > darns > crawl > frail,Y-G-- > -YY-- > -GG-G > GGGGG
+frame,True,5,5,roate > grace > brake > drape > frame,Y-G-G > -GG-G > -GG-G > -GG-G > GGGGG
+frank,True,4,4,roate > darns > crank > frank,Y-G-- > -YYG- > -GGGG > GGGGG
+fraud,True,4,4,roate > darns > guard > fraud,Y-G-- > YYY-- > -YGYG > GGGGG
+freak,True,4,4,roate > baler > creak > freak,Y-Y-Y > -Y-YY > -GGGG > GGGGG
+freed,True,5,5,roate > sider > breed > creed > freed,Y---Y > --YGY > -GGGG > -GGGG > GGGGG
+freer,True,5,5,roate > sider > bluer > ferny > freer,Y---Y > ---GG > ---GG > GYY-- > GGGGG
+fresh,True,3,3,roate > sider > fresh,Y---Y > Y--YY > GGGGG
+friar,True,4,4,roate > hairy > barfi > friar,Y-Y-- > -YGY- > -YYYY > GGGGG
+fried,True,4,4,roate > sider > cried > fried,Y---Y > -YYGY > -GGGG > GGGGG
+frill,True,5,5,roate > cursi > bring > drily > frill,Y---- > --Y-Y > -GG-- > -GGG- > GGGGG
+frisk,True,4,4,roate > cursi > brisk > frisk,Y---- > --YGY > -GGGG > GGGGG
+fritz,True,3,3,roate > birth > fritz,Y--G- > -YYG- > GGGGG
+frock,True,3,3,roate > orcin > frock,YY--- > YGY-- > GGGGG
+frond,True,4,4,roate > orcin > prong > frond,YY--- > YG--Y > -GGG- > GGGGG
+front,True,3,3,roate > stour > front,YY-Y- > -YG-Y > GGGGG
+frost,True,3,3,roate > stour > frost,YY-Y- > YYG-Y > GGGGG
+froth,True,3,3,roate > broth > froth,YY-G- > -GGGG > GGGGG
+frown,True,5,5,roate > orcin > brown > drown > frown,YY--- > YG--G > -GGGG > -GGGG > GGGGG
+froze,True,5,5,roate > prose > drone > broke > froze,YY--G > -GG-G > -GG-G > -GG-G > GGGGG
+fruit,True,4,4,roate > spurt > brunt > fruit,Y--Y- > --GYG > -GG-G > GGGGG
+fudge,True,4,4,roate > ligne > budge > fudge,----G > --Y-G > -GGGG > GGGGG
+fugue,True,3,3,roate > ligne > fugue,----G > --G-G > GGGGG
+fully,True,6,6,roate > sulci > bulky > gulpy > dully > fully,----- > -GG-- > -GG-G > -GG-G > -GGGG > GGGGG
+fungi,True,3,3,roate > sulci > fungi,----- > -G--G > GGGGG
+funky,True,4,4,roate > sulci > dumpy > funky,----- > -G--- > -G--G > GGGGG
+funny,True,5,5,roate > sulci > dumpy > funky > funny,----- > -G--- > -G--G > GGG-G > GGGGG
+furor,True,4,4,roate > orcin > flour > furor,YY--- > YY--- > G-YYG > GGGGG
+furry,True,5,5,roate > cursi > burly > murky > furry,Y---- > -GG-- > -GG-G > -GG-G > GGGGG
+fussy,True,4,4,roate > sulci > husky > fussy,----- > YG--- > -GG-G > GGGGG
+fuzzy,True,5,5,roate > sulci > dumpy > funky > fuzzy,----- > -G--- > -G--G > GG--G > GGGGG
+gaffe,True,4,4,roate > salue > mange > gaffe,--Y-G > -G--G > -G-YG > GGGGG
+gaily,True,4,4,roate > layin > daily > gaily,--Y-- > YGYY- > -GGGG > GGGGG
+gamer,True,4,4,roate > baler > gaper > gamer,Y-Y-Y > -G-GG > GG-GG > GGGGG
+gamma,True,4,4,roate > layin > madge > gamma,--Y-- > -G--- > YG-Y- > GGGGG
+gamut,True,5,5,roate > tuina > dault > caput > gamut,--YY- > YY--Y > -GY-G > -G-GG > GGGGG
+gassy,True,5,5,roate > layin > cadgy > gawky > gassy,--Y-- > -GY-- > -G-YG > GG--G > GGGGG
+gaudy,True,4,4,roate > layin > cadgy > gaudy,--Y-- > -GY-- > -GYYG > GGGGG
+gauge,True,4,4,roate > salue > gauze > gauge,--Y-G > -G-YG > GGG-G > GGGGG
+gaunt,True,4,4,roate > tuina > daunt > gaunt,--YY- > YY-GY > -GGGG > GGGGG
+gauze,True,3,3,roate > salue > gauze,--Y-G > -G-YG > GGGGG
+gavel,True,4,4,roate > laden > bagel > gavel,--Y-Y > YG-G- > -GYGG > GGGGG
+gawky,True,4,4,roate > layin > cadgy > gawky,--Y-- > -GY-- > -G-YG > GGGGG
+gayer,True,5,5,roate > baler > gaper > gamer > gayer,Y-Y-Y > -G-GG > GG-GG > GG-GG > GGGGG
+gayly,True,3,3,roate > layin > gayly,--Y-- > YGG-- > GGGGG
+gazer,True,6,6,roate > baler > gaper > gamer > gayer > gazer,Y-Y-Y > -G-GG > GG-GG > GG-GG > GG-GG > GGGGG
+gecko,True,4,4,roate > olden > epoch > gecko,-Y--Y > Y--Y- > Y-YY- > GGGGG
+geeky,True,4,4,roate > lined > hecks > geeky,----Y > ---Y- > -G-G- > GGGGG
+geese,True,4,4,roate > ligne > budge > geese,----G > --Y-G > ---YG > GGGGG
+genie,True,3,3,roate > ligne > genie,----G > -YYYG > GGGGG
+genre,True,4,4,roate > prise > verge > genre,Y---G > -Y--G > -GYYG > GGGGG
+ghost,True,3,3,roate > spout > ghost,-Y-Y- > Y-G-G > GGGGG
+ghoul,True,4,4,roate > lions > block > ghoul,-Y--- > Y-G-- > -YG-- > GGGGG
+giant,True,4,4,roate > slant > chant > giant,--GY- > --GGG > --GGG > GGGGG
+giddy,True,4,4,roate > sulci > dingy > giddy,----- > ----Y > YG-YG > GGGGG
+gipsy,True,4,4,roate > sulci > wispy > gipsy,----- > Y---Y > -GYYG > GGGGG
+girly,True,3,3,roate > cursi > girly,Y---- > --G-Y > GGGGG
+girth,True,3,3,roate > birth > girth,Y--G- > -GGGG > GGGGG
+given,True,3,3,roate > lined > given,----Y > -GYG- > GGGGG
+giver,True,5,5,roate > sider > finer > viper > giver,Y---Y > -G-GG > -G-GG > YG-GG > GGGGG
+glade,True,4,4,roate > shale > blade > glade,--G-G > --GYG > -GGGG > GGGGG
+gland,True,5,5,roate > slack > plaid > bland > gland,--G-- > -GG-- > -GG-G > -GGGG > GGGGG
+glare,True,3,3,roate > grace > glare,Y-G-G > GYG-G > GGGGG
+glass,True,4,4,roate > slack > flash > glass,--G-- > YGG-- > -GGG- > GGGGG
+glaze,True,6,6,roate > shale > blade > flake > place > glaze,--G-G > --GYG > -GG-G > -GG-G > -GG-G > GGGGG
+gleam,True,5,5,roate > laden > fecal > bleak > gleam,--Y-Y > YY-Y- > -Y-GY > -GGG- > GGGGG
+glean,True,4,4,roate > laden > clean > glean,--Y-Y > YY-YG > -GGGG > GGGGG
+glide,True,3,3,roate > ligne > glide,----G > YYY-G > GGGGG
+glint,True,4,4,roate > suint > flint > glint,---Y- > --GGG > -GGGG > GGGGG
+gloat,True,4,4,roate > bloat > float > gloat,-YYY- > -GGGG > -GGGG > GGGGG
+globe,True,4,4,roate > enols > glove > globe,-Y--G > Y-GY- > GGG-G > GGGGG
+gloom,True,5,5,roate > lions > block > flood > gloom,-Y--- > Y-G-- > -GG-- > -GGG- > GGGGG
+glory,True,4,4,roate > orcin > flour > glory,YY--- > YY--- > -GG-Y > GGGGG
+gloss,True,4,4,roate > lions > flogs > gloss,-Y--- > Y-G-G > -GGYG > GGGGG
+glove,True,3,3,roate > enols > glove,-Y--G > Y-GY- > GGGGG
+glyph,True,3,3,roate > sulci > glyph,----- > --Y-- > GGGGG
+gnash,True,4,4,roate > slack > quash > gnash,--G-- > Y-G-- > --GGG > GGGGG
+gnome,True,3,3,roate > enols > gnome,-Y--G > YGG-- > GGGGG
+godly,True,3,3,roate > oundy > godly,-G--- > Y--YG > GGGGG
+going,True,4,4,roate > oundy > login > going,-G--- > Y-Y-- > -GYYY > GGGGG
+golem,True,4,4,roate > onely > dowel > golem,-G--Y > Y-YY- > -G-GY > GGGGG
+golly,True,4,4,roate > oundy > globy > golly,-G--- > Y---G > GYY-G > GGGGG
+gonad,True,3,3,roate > comal > gonad,-GY-- > -G-G- > GGGGG
+goner,False,6,,roate > sower > cover > joker > boxer > foyer,YG--Y > -G-GG > -G-GG > -G-GG > -G-GG > -G-GG
+goody,True,5,5,roate > oundy > howdy > moldy > goody,-G--- > Y--GG > -G-GG > -G-GG > GGGGG
+gooey,True,5,5,roate > onely > covey > dopey > gooey,-G--Y > Y-Y-G > -G-GG > -G-GG > GGGGG
+goofy,True,4,4,roate > oundy > globy > goofy,-G--- > Y---G > G-G-G > GGGGG
+goose,True,5,5,roate > louse > poise > nomes > goose,-G--G > -G-GG > -G-GG > -G-YY > GGGGG
+gorge,True,3,3,roate > forge > gorge,YG--G > -GGGG > GGGGG
+gouge,True,4,4,roate > louse > coupe > gouge,-G--G > -GG-G > -GG-G > GGGGG
+gourd,True,3,3,roate > drony > gourd,YG--- > YYY-- > GGGGG
+grace,True,2,2,roate > grace,Y-G-G > GGGGG
+grade,True,3,3,roate > grace > grade,Y-G-G > GGG-G > GGGGG
+graft,True,3,3,roate > tiars > graft,Y-GY- > Y-GY- > GGGGG
+grail,True,5,5,roate > darns > crawl > frail > grail,Y-G-- > -YY-- > -GG-G > -GGGG > GGGGG
+grain,True,4,4,roate > darns > brain > grain,Y-G-- > -YYY- > -GGGG > GGGGG
+grand,True,4,4,roate > darns > brand > grand,Y-G-- > YYYG- > -GGGG > GGGGG
+grant,True,4,4,roate > tiars > graft > grant,Y-GY- > Y-GY- > GGG-G > GGGGG
+grape,True,4,4,roate > grace > grade > grape,Y-G-G > GGG-G > GGG-G > GGGGG
+graph,True,4,4,roate > darns > crawl > graph,Y-G-- > -YY-- > -GG-- > GGGGG
+grasp,True,4,4,roate > darns > sharp > grasp,Y-G-- > -YY-Y > Y-GYG > GGGGG
+grass,True,4,4,roate > darns > brags > grass,Y-G-- > -YY-G > -GGYG > GGGGG
+grate,True,3,3,roate > crate > grate,Y-GGG > -GGGG > GGGGG
+grave,True,5,5,roate > grace > grade > grape > grave,Y-G-G > GGG-G > GGG-G > GGG-G > GGGGG
+gravy,True,5,5,roate > darns > crawl > graph > gravy,Y-G-- > -YY-- > -GG-- > GGG-- > GGGGG
+graze,True,6,6,roate > grace > grade > grape > grave > graze,Y-G-G > GGG-G > GGG-G > GGG-G > GGG-G > GGGGG
+great,True,3,3,roate > later > great,Y-YYY > -YYYY > GGGGG
+greed,True,6,6,roate > sider > breed > creed > freed > greed,Y---Y > --YGY > -GGGG > -GGGG > -GGGG > GGGGG
+green,True,4,4,roate > sider > cruel > green,Y---Y > ---GY > -G-G- > GGGGG
+greet,True,4,4,roate > inter > egret > greet,Y--YY > --YGY > YYYGG > GGGGG
+grief,True,4,4,roate > sider > brief > grief,Y---Y > -Y-GY > -GGGG > GGGGG
+grill,True,5,5,roate > cursi > bring > grimy > grill,Y---- > --Y-Y > -GG-Y > GGG-- > GGGGG
+grime,True,5,5,roate > prise > brine > crime > grime,Y---G > -GG-G > -GG-G > -GGGG > GGGGG
+grimy,True,4,4,roate > cursi > bring > grimy,Y---- > --Y-Y > -GG-Y > GGGGG
+grind,True,4,4,roate > cursi > bring > grind,Y---- > --Y-Y > -GGGY > GGGGG
+gripe,True,3,3,roate > prise > gripe,Y---G > YGG-G > GGGGG
+groan,True,3,3,roate > manor > groan,YYY-- > -YYYY > GGGGG
+groin,True,3,3,roate > orcin > groin,YY--- > YG-GG > GGGGG
+groom,True,6,6,roate > orcin > proud > brogs > growl > groom,YY--- > YG--- > -GG-- > -GGY- > GGG-- > GGGGG
+grope,True,3,3,roate > prose > grope,YY--G > YGG-G > GGGGG
+gross,True,5,5,roate > orcin > proud > brogs > gross,YY--- > YG--- > -GG-- > -GGYG > GGGGG
+group,True,4,4,roate > orcin > proud > group,YY--- > YG--- > YGGG- > GGGGG
+grout,True,3,3,roate > stour > grout,YY-Y- > -YGGY > GGGGG
+grove,True,6,6,roate > prose > drone > broke > froze > grove,YY--G > -GG-G > -GG-G > -GG-G > -GG-G > GGGGG
+growl,True,5,5,roate > orcin > proud > brogs > growl,YY--- > YG--- > -GG-- > -GGY- > GGGGG
+grown,True,6,6,roate > orcin > brown > drown > frown > grown,YY--- > YG--G > -GGGG > -GGGG > -GGGG > GGGGG
+gruel,True,4,4,roate > sider > cruel > gruel,Y---Y > ---GY > -GGGG > GGGGG
+gruff,True,4,4,roate > cursi > wrung > gruff,Y---- > -YY-- > -GG-Y > GGGGG
+grunt,True,4,4,roate > spurt > brunt > grunt,Y--Y- > --GYG > -GGGG > GGGGG
+guard,True,3,3,roate > darns > guard,Y-G-- > YYY-- > GGGGG
+guava,True,4,4,roate > slack > again > guava,--G-- > --G-- > YYG-- > GGGGG
+guess,True,4,4,roate > lined > hecks > guess,----Y > ---Y- > -Y--G > GGGGG
+guest,True,4,4,roate > islet > suent > guest,---YY > -Y-YG > YGG-G > GGGGG
+guide,True,3,3,roate > ligne > guide,----G > -YY-G > GGGGG
+guild,True,4,4,roate > sulci > build > guild,----- > -GY-Y > -GGGG > GGGGG
+guile,True,4,4,roate > ligne > glide > guile,----G > YYY-G > GYG-G > GGGGG
+guilt,True,4,4,roate > suint > built > guilt,---Y- > -GG-G > -GGGG > GGGGG
+guise,True,4,4,roate > ligne > guide > guise,----G > -YY-G > GGG-G > GGGGG
+gulch,True,3,3,roate > sulci > gulch,----- > -GGG- > GGGGG
+gully,True,5,5,roate > sulci > bulky > gulpy > gully,----- > -GG-- > -GG-G > GGG-G > GGGGG
+gumbo,True,3,3,roate > lions > gumbo,-Y--- > --Y-- > GGGGG
+gummy,True,4,4,roate > sulci > dumpy > gummy,----- > -G--- > -GG-G > GGGGG
+guppy,True,4,4,roate > sulci > dumpy > guppy,----- > -G--- > -G-GG > GGGGG
+gusto,True,3,3,roate > south > gusto,-Y-G- > YYYG- > GGGGG
+gusty,True,4,4,roate > unity > dusty > gusty,---G- > Y--GG > -GGGG > GGGGG
+gypsy,True,3,3,roate > sulci > gypsy,----- > Y---- > GGGGG
+habit,True,4,4,roate > tuina > admit > habit,--YY- > Y-Y-Y > Y--GG > GGGGG
+hairy,True,2,2,roate > hairy,Y-Y-- > GGGGG
+halve,True,3,3,roate > salue > halve,--Y-G > -GG-G > GGGGG
+handy,True,4,4,roate > layin > candy > handy,--Y-- > -GY-Y > -GGGG > GGGGG
+happy,True,5,5,roate > layin > cadgy > sappy > happy,--Y-- > -GY-- > -G--G > -GGGG > GGGGG
+hardy,True,3,3,roate > hairy > hardy,Y-Y-- > GG-YG > GGGGG
+harem,True,3,3,roate > baler > harem,Y-Y-Y > -G-GY > GGGGG
+harpy,True,4,4,roate > hairy > hardy > harpy,Y-Y-- > GG-YG > GGG-G > GGGGG
+harry,True,3,3,roate > hairy > harry,Y-Y-- > GG-GG > GGGGG
+harsh,True,3,3,roate > hairy > harsh,Y-Y-- > GG-Y- > GGGGG
+haste,True,5,5,roate > saute > baste > caste > haste,--YGG > YG-GG > -GGGG > -GGGG > GGGGG
+hasty,True,3,3,roate > pasty > hasty,--YG- > -GGGG > GGGGG
+hatch,False,6,,roate > tuina > patch > batch > latch > match,--YY- > Y---Y > -GGGG > -GGGG > -GGGG > -GGGG
+hater,True,4,4,roate > later > cater > hater,Y-YYY > -GGGG > -GGGG > GGGGG
+haunt,True,5,5,roate > tuina > daunt > gaunt > haunt,--YY- > YY-GY > -GGGG > -GGGG > GGGGG
+haute,True,3,3,roate > saute > haute,--YGG > -GGGG > GGGGG
+haven,True,3,3,roate > laden > haven,--Y-Y > -G-GG > GGGGG
+havoc,True,4,4,roate > salon > bayou > havoc,-YY-- > -G-G- > -G-G- > GGGGG
+hazel,True,5,5,roate > laden > bagel > camel > hazel,--Y-Y > YG-G- > -G-GG > -G-GG > GGGGG
+heady,True,3,3,roate > hayle > heady,--G-Y > GYY-Y > GGGGG
+heard,True,4,4,roate > learn > beard > heard,Y-G-Y > -GGG- > -GGGG > GGGGG
+heart,True,2,2,roate > heart,Y-GYY > GGGGG
+heath,True,3,3,roate > death > heath,--GGY > -GGGG > GGGGG
+heave,True,3,3,roate > shale > heave,--G-G > -YG-G > GGGGG
+heavy,True,4,4,roate > hayle > heady > heavy,--G-Y > GYY-Y > GGG-G > GGGGG
+hedge,True,4,4,roate > ligne > budge > hedge,----G > --Y-G > --GGG > GGGGG
+hefty,True,3,3,roate > pesty > hefty,---GY > -G-GG > GGGGG
+heist,True,4,4,roate > islet > exist > heist,---YY > YY-YG > Y-GGG > GGGGG
+helix,True,3,3,roate > lined > helix,----Y > YY-Y- > GGGGG
+hello,True,5,5,roate > olden > below > loche > hello,-Y--Y > YY-Y- > -GGY- > YY-YY > GGGGG
+hence,True,5,5,roate > ligne > dunce > fence > hence,----G > ---YG > --GGG > -GGGG > GGGGG
+heron,True,3,3,roate > coder > heron,YY--Y > -Y-YY > GGGGG
+hilly,True,6,6,roate > sulci > filmy > billy > dilly > hilly,----- > --G-Y > -GG-G > -GGGG > -GGGG > GGGGG
+hinge,True,4,4,roate > ligne > binge > hinge,----G > -GYYG > -GGGG > GGGGG
+hippo,True,3,3,roate > lions > hippo,-Y--- > -GY-- > GGGGG
+hippy,True,5,5,roate > sulci > dingy > wimpy > hippy,----- > ----Y > -G--G > -G-GG > GGGGG
+hitch,True,6,6,roate > suint > pitch > ditch > witch > hitch,---Y- > --Y-Y > -GGGG > -GGGG > -GGGG > GGGGG
+hoard,True,3,3,roate > board > hoard,YGG-- > -GGGG > GGGGG
+hobby,True,4,4,roate > oundy > globy > hobby,-G--- > Y---G > --YGG > GGGGG
+hoist,True,4,4,roate > tonic > foist > hoist,-G-Y- > YG-Y- > -GGGG > GGGGG
+holly,True,6,6,roate > oundy > globy > jowly > folly > holly,-G--- > Y---G > -YY-G > -G-GG > -GGGG > GGGGG
+homer,False,6,,roate > sower > cover > joker > boxer > foyer,YG--Y > -G-GG > -G-GG > -G-GG > -G-GG > -G-GG
+honey,True,4,4,roate > onely > boney > honey,-G--Y > YYY-G > -GGGG > GGGGG
+honor,True,4,4,roate > drony > mourn > honor,YG--- > -YYY- > -G-YY > GGGGG
+horde,True,4,4,roate > forge > horse > horde,YG--G > -GG-G > GGG-G > GGGGG
+horny,True,4,4,roate > drony > corny > horny,YG--- > -YYGG > -GGGG > GGGGG
+horse,True,3,3,roate > forge > horse,YG--G > -GG-G > GGGGG
+hotel,True,3,3,roate > motel > hotel,-G-YY > -GGGG > GGGGG
+hotly,True,4,4,roate > tonic > boult > hotly,-G-Y- > YG--- > -G-GY > GGGGG
+hound,True,5,5,roate > oundy > bound > found > hound,-G--- > YYYY- > -GGGG > -GGGG > GGGGG
+house,True,3,3,roate > louse > house,-G--G > -GGGG > GGGGG
+hovel,True,4,4,roate > onely > dowel > hovel,-G--Y > Y-YY- > -G-GG > GGGGG
+hover,True,4,4,roate > sower > cover > hover,YG--Y > -G-GG > -GGGG > GGGGG
+howdy,True,3,3,roate > oundy > howdy,-G--- > Y--GG > GGGGG
+human,True,3,3,roate > layin > human,--Y-- > -Y--G > GGGGG
+humid,True,3,3,roate > sulci > humid,----- > -G--Y > GGGGG
+humor,True,4,4,roate > orcin > flour > humor,YY--- > YY--- > --YYG > GGGGG
+humph,True,4,4,roate > sulci > dumpy > humph,----- > -G--- > -GGG- > GGGGG
+humus,True,4,4,roate > sulci > husky > humus,----- > YG--- > GGY-- > GGGGG
+hunch,True,6,6,roate > sulci > bunch > munch > punch > hunch,----- > -G-G- > -GGGG > -GGGG > -GGGG > GGGGG
+hunky,True,5,5,roate > sulci > dumpy > funky > hunky,----- > -G--- > -G--G > -GGGG > GGGGG
+hurry,True,6,6,roate > cursi > burly > murky > furry > hurry,Y---- > -GG-- > -GG-G > -GG-G > -GGGG > GGGGG
+husky,True,3,3,roate > sulci > husky,----- > YG--- > GGGGG
+hussy,True,4,4,roate > sulci > husky > hussy,----- > YG--- > GGG-G > GGGGG
+hutch,True,5,5,roate > suint > butch > dutch > hutch,---Y- > -G--Y > -GGGG > -GGGG > GGGGG
+hydro,True,4,4,roate > orcin > flour > hydro,YY--- > YY--- > --Y-Y > GGGGG
+hyena,True,3,3,roate > laden > hyena,--Y-Y > -Y-YY > GGGGG
+hymen,True,4,4,roate > lined > mensh > hymen,----Y > --YG- > YYY-Y > GGGGG
+hyper,True,5,5,roate > sider > bluer > ferny > hyper,Y---Y > ---GG > ---GG > -YY-Y > GGGGG
+icily,True,5,5,roate > sulci > linch > climb > icily,----- > --YYY > YY-Y- > YYG-- > GGGGG
+icing,True,4,4,roate > sulci > mincy > icing,----- > ---YY > -YYY- > GGGGG
+ideal,True,4,4,roate > laden > decal > ideal,--Y-Y > YYYY- > YY-GG > GGGGG
+idiom,True,4,4,roate > lions > opium > idiom,-Y--- > -YY-- > Y-G-G > GGGGG
+idiot,True,4,4,roate > spout > ingot > idiot,-Y-Y- > --Y-G > G--GG > GGGGG
+idler,True,3,3,roate > sider > idler,Y---Y > -YYGG > GGGGG
+idyll,True,4,4,roate > sulci > lindy > idyll,----- > --Y-Y > YY-YY > GGGGG
+igloo,True,3,3,roate > lions > igloo,-Y--- > YYY-- > GGGGG
+iliac,True,4,4,roate > layin > clavi > iliac,--Y-- > YY-Y- > YGY-Y > GGGGG
+image,True,4,4,roate > shale > knave > image,--G-G > --G-G > --G-G > GGGGG
+imbue,True,4,4,roate > ligne > spice > imbue,----G > -Y--G > --Y-G > GGGGG
+impel,True,3,3,roate > lined > impel,----Y > YY-G- > GGGGG
+imply,True,4,4,roate > sulci > lindy > imply,----- > --Y-Y > YY--G > GGGGG
+inane,True,4,4,roate > shale > knave > inane,--G-G > --G-G > -GG-G > GGGGG
+inbox,True,3,3,roate > lions > inbox,-Y--- > -YYY- > GGGGG
+incur,True,3,3,roate > cursi > incur,Y---- > YYY-Y > GGGGG
+index,True,3,3,roate > lined > index,----Y > -YYGY > GGGGG
+inept,True,3,3,roate > islet > inept,---YY > G--YG > GGGGG
+inert,True,3,3,roate > inter > inert,Y--YY > GGYYY > GGGGG
+infer,True,4,4,roate > sider > flier > infer,Y---Y > -Y-GG > Y-YGG > GGGGG
+ingot,True,3,3,roate > spout > ingot,-Y-Y- > --Y-G > GGGGG
+inlay,True,3,3,roate > layin > inlay,--Y-- > YYYYY > GGGGG
+inlet,True,3,3,roate > islet > inlet,---YY > G-GGG > GGGGG
+inner,True,4,4,roate > sider > flier > inner,Y---Y > -Y-GG > --YGG > GGGGG
+input,True,4,4,roate > suint > unfit > input,---Y- > -YYYG > YG-YG > GGGGG
+inter,True,2,2,roate > inter,Y--YY > GGGGG
+intro,True,4,4,roate > stour > throb > intro,YY-Y- > -YY-Y > Y-YY- > GGGGG
+ionic,True,5,5,roate > oundy > sonic > conic > ionic,-G--- > Y-G-- > -GGGG > -GGGG > GGGGG
+irate,True,4,4,roate > crate > grate > irate,Y-GGG > -GGGG > -GGGG > GGGGG
+irony,True,3,3,roate > orcin > irony,YY--- > YG-YY > GGGGG
+islet,True,2,2,roate > islet,---YY > GGGGG
+issue,True,4,4,roate > ligne > spice > issue,----G > -Y--G > Y-Y-G > GGGGG
+itchy,True,4,4,roate > suint > pitch > itchy,---Y- > --Y-Y > -YYYY > GGGGG
+ivory,True,4,4,roate > orcin > vigor > ivory,YY--- > YY-Y- > YY-YY > GGGGG
+jaunt,True,6,6,roate > tuina > daunt > gaunt > haunt > jaunt,--YY- > YY-GY > -GGGG > -GGGG > -GGGG > GGGGG
+jazzy,True,5,5,roate > layin > cadgy > sappy > jazzy,--Y-- > -GY-- > -G--G > -G--G > GGGGG
+jelly,True,5,5,roate > lined > welsh > belly > jelly,----Y > Y--Y- > -GG-- > -GGGG > GGGGG
+jerky,True,4,4,roate > sider > mercy > jerky,Y---Y > ---YY > -GG-G > GGGGG
+jetty,True,5,5,roate > pesty > hefty > deity > jetty,---GY > -G-GG > -G-GG > -G-GG > GGGGG
+jewel,True,5,5,roate > lined > plebs > excel > jewel,----Y > Y--G- > -YY-- > Y--GG > GGGGG
+jiffy,True,6,6,roate > sulci > dingy > wimpy > fizzy > jiffy,----- > ----Y > -G--G > -G--G > YG--G > GGGGG
+joint,True,3,3,roate > tonic > joint,-G-Y- > YGYY- > GGGGG
+joist,True,5,5,roate > tonic > foist > hoist > joist,-G-Y- > YG-Y- > -GGGG > -GGGG > GGGGG
+joker,True,4,4,roate > sower > cover > joker,YG--Y > -G-GG > -G-GG > GGGGG
+jolly,True,5,5,roate > oundy > globy > jowly > jolly,-G--- > Y---G > -YY-G > GG-GG > GGGGG
+joust,True,4,4,roate > tonic > boult > joust,-G-Y- > YG--- > -GG-G > GGGGG
+judge,True,5,5,roate > ligne > budge > fudge > judge,----G > --Y-G > -GGGG > -GGGG > GGGGG
+juice,True,4,4,roate > ligne > spice > juice,----G > -Y--G > --GGG > GGGGG
+juicy,True,3,3,roate > sulci > juicy,----- > -G-GY > GGGGG
+jumbo,True,4,4,roate > lions > gumbo > jumbo,-Y--- > --Y-- > -GGGG > GGGGG
+jumpy,True,4,4,roate > sulci > dumpy > jumpy,----- > -G--- > -GGGG > GGGGG
+junta,True,3,3,roate > pasty > junta,--YG- > -Y-G- > GGGGG
+junto,True,3,3,roate > south > junto,-Y-G- > -YYG- > GGGGG
+juror,True,5,5,roate > orcin > flour > humor > juror,YY--- > YY--- > --YYG > -G-GG > GGGGG
+kappa,True,4,4,roate > layin > madge > kappa,--Y-- > -G--- > -G--- > GGGGG
+karma,True,3,3,roate > hairy > karma,Y-Y-- > -G-Y- > GGGGG
+kayak,True,3,3,roate > layin > kayak,--Y-- > -GG-- > GGGGG
+kebab,True,4,4,roate > laden > speak > kebab,--Y-Y > -Y-Y- > --YGY > GGGGG
+khaki,True,3,3,roate > slack > khaki,--G-- > --G-Y > GGGGG
+kinky,True,5,5,roate > sulci > dingy > pinky > kinky,----- > ----Y > -GG-G > -GGGG > GGGGG
+kiosk,True,3,3,roate > lions > kiosk,-Y--- > -GG-Y > GGGGG
+kitty,False,6,,roate > unity > sixty > wifty > bitty > ditty,---G- > --YGG > -G-GG > -G-GG > -GGGG > -GGGG
+knack,True,6,6,roate > slack > quack > whack > aback > knack,--G-- > --GGG > --GGG > --GGG > --GGG > GGGGG
+knave,True,3,3,roate > shale > knave,--G-G > --G-G > GGGGG
+knead,True,4,4,roate > laden > amend > knead,--Y-Y > -YYYY > Y-GYG > GGGGG
+kneed,True,4,4,roate > lined > unfed > kneed,----Y > --YGG > -G-GG > GGGGG
+kneel,True,3,3,roate > lined > kneel,----Y > Y-YG- > GGGGG
+knelt,True,5,5,roate > islet > cleft > dwelt > knelt,---YY > --YYG > -YG-G > --GGG > GGGGG
+knife,True,4,4,roate > ligne > snide > knife,----G > -Y-YG > -GG-G > GGGGG
+knock,True,3,3,roate > lions > knock,-Y--- > --GY- > GGGGG
+knoll,True,4,4,roate > lions > blown > knoll,-Y--- > Y-GY- > -YG-Y > GGGGG
+known,True,4,4,roate > lions > knock > known,-Y--- > --GY- > GGG-- > GGGGG
+koala,True,3,3,roate > loamy > koala,-GG-- > YGG-- > GGGGG
+krill,True,6,6,roate > cursi > bring > drily > frill > krill,Y---- > --Y-Y > -GG-- > -GGG- > -GGGG > GGGGG
+label,True,3,3,roate > laden > label,--Y-Y > GG-G- > GGGGG
+labor,True,4,4,roate > manor > valor > labor,YYY-- > -G-GG > -GYGG > GGGGG
+laden,True,2,2,roate > laden,--Y-Y > GGGGG
+ladle,True,6,6,roate > salue > cable > maple > galed > ladle,--Y-G > -GY-G > -G-GG > -G-GG > -GYYY > GGGGG
+lager,True,3,3,roate > baler > lager,Y-Y-Y > -GYGG > GGGGG
+lance,True,4,4,roate > salue > cable > lance,--Y-G > -GY-G > YG-YG > GGGGG
+lanky,True,3,3,roate > layin > lanky,--Y-- > GGY-Y > GGGGG
+lapel,True,4,4,roate > laden > label > lapel,--Y-Y > GG-G- > GG-GG > GGGGG
+lapse,True,3,3,roate > salue > lapse,--Y-G > YGY-G > GGGGG
+large,True,4,4,roate > sarge > barge > large,Y-Y-G > -GGGG > -GGGG > GGGGG
+larva,True,4,4,roate > hairy > karma > larva,Y-Y-- > -G-Y- > -GG-G > GGGGG
+lasso,True,3,3,roate > salon > lasso,-YY-- > YGYY- > GGGGG
+latch,True,5,5,roate > tuina > patch > batch > latch,--YY- > Y---Y > -GGGG > -GGGG > GGGGG
+later,True,2,2,roate > later,Y-YYY > GGGGG
+lathe,True,3,3,roate > bathe > lathe,--YYG > -GGGG > GGGGG
+latte,True,3,3,roate > saute > latte,--YGG > -G-GG > GGGGG
+laugh,True,3,3,roate > layin > laugh,--Y-- > GG--- > GGGGG
+layer,True,4,4,roate > baler > lager > layer,Y-Y-Y > -GYGG > GG-GG > GGGGG
+leach,True,3,3,roate > hayle > leach,--G-Y > YY-YY > GGGGG
+leafy,True,3,3,roate > hayle > leafy,--G-Y > -YYYY > GGGGG
+leaky,True,4,4,roate > hayle > leafy > leaky,--G-Y > -YYYY > GGG-G > GGGGG
+leant,True,3,3,roate > least > leant,--GYY > GGG-G > GGGGG
+leapt,True,4,4,roate > least > leant > leapt,--GYY > GGG-G > GGG-G > GGGGG
+learn,True,2,2,roate > learn,Y-G-Y > GGGGG
+lease,True,3,3,roate > shale > lease,--G-G > Y-GYG > GGGGG
+leash,True,4,4,roate > hayle > leach > leash,--G-Y > YY-YY > GGG-G > GGGGG
+least,True,2,2,roate > least,--GYY > GGGGG
+leave,True,4,4,roate > shale > blade > leave,--G-G > --GYG > -YG-G > GGGGG
+ledge,True,3,3,roate > ligne > ledge,----G > G-Y-G > GGGGG
+leech,True,4,4,roate > lined > chyle > leech,----Y > G--Y- > YY-YY > GGGGG
+leery,True,4,4,roate > sider > mercy > leery,Y---Y > ---YY > -GY-G > GGGGG
+lefty,True,4,4,roate > pesty > hefty > lefty,---GY > -G-GG > -GGGG > GGGGG
+legal,True,3,3,roate > laden > legal,--Y-Y > GY-Y- > GGGGG
+leggy,True,4,4,roate > lined > chyle > leggy,----Y > G--Y- > --YYY > GGGGG
+lemon,True,4,4,roate > olden > melon > lemon,-Y--Y > YY-YG > YGYGG > GGGGG
+lemur,True,4,4,roate > sider > femur > lemur,Y---Y > ---YG > -GGGG > GGGGG
+leper,True,4,4,roate > sider > bluer > leper,Y---Y > ---GG > -Y-GG > GGGGG
+level,True,3,3,roate > lined > level,----Y > G--G- > GGGGG
+lever,True,5,5,roate > sider > bluer > leper > lever,Y---Y > ---GG > -Y-GG > GG-GG > GGGGG
+libel,True,3,3,roate > lined > libel,----Y > GG-G- > GGGGG
+liege,True,3,3,roate > ligne > liege,----G > GGY-G > GGGGG
+light,True,3,3,roate > suint > light,---Y- > --Y-G > GGGGG
+liken,True,3,3,roate > lined > liken,----Y > GGYG- > GGGGG
+lilac,True,3,3,roate > layin > lilac,--Y-- > GY-Y- > GGGGG
+limbo,True,3,3,roate > lions > limbo,-Y--- > GGY-- > GGGGG
+limit,True,4,4,roate > suint > light > limit,---Y- > --Y-G > GG--G > GGGGG
+linen,True,3,3,roate > lined > linen,----Y > GGGG- > GGGGG
+liner,True,4,4,roate > sider > finer > liner,Y---Y > -G-GG > -GGGG > GGGGG
+lingo,True,3,3,roate > lions > lingo,-Y--- > GGYY- > GGGGG
+lipid,True,4,4,roate > sulci > lindy > lipid,----- > --Y-Y > GG-Y- > GGGGG
+lithe,True,3,3,roate > tuile > lithe,---YG > Y-YYG > GGGGG
+liver,True,6,6,roate > sider > finer > viper > giver > liver,Y---Y > -G-GG > -G-GG > YG-GG > -GGGG > GGGGG
+livid,True,5,5,roate > sulci > lindy > lipid > livid,----- > --Y-Y > GG-Y- > GG-GG > GGGGG
+llama,True,4,4,roate > slack > plaid > llama,--G-- > -GG-- > -GG-- > GGGGG
+loamy,True,2,2,roate > loamy,-GG-- > GGGGG
+loath,True,2,2,roate > loath,-GGG- > GGGGG
+lobby,True,4,4,roate > oundy > globy > lobby,-G--- > Y---G > -YYGG > GGGGG
+local,True,5,5,roate > comal > focal > vocal > local,-GY-- > YG-GG > -GGGG > -GGGG > GGGGG
+locus,True,5,5,roate > oundy > cough > focus > locus,-G--- > YY--- > YGY-- > -GGGG > GGGGG
+lodge,True,3,3,roate > louse > lodge,-G--G > GG--G > GGGGG
+lofty,True,3,3,roate > youth > lofty,-G-G- > YG-G- > GGGGG
+logic,True,3,3,roate > oundy > logic,-G--- > Y---- > GGGGG
+login,True,3,3,roate > oundy > login,-G--- > Y-Y-- > GGGGG
+loopy,True,4,4,roate > oundy > globy > loopy,-G--- > Y---G > -YG-G > GGGGG
+loose,True,3,3,roate > louse > loose,-G--G > GG-GG > GGGGG
+lorry,True,4,4,roate > drony > lowry > lorry,YG--- > -YY-G > GG-GG > GGGGG
+loser,True,3,3,roate > sower > loser,YG--Y > YG-GG > GGGGG
+louse,True,2,2,roate > louse,-G--G > GGGGG
+lousy,True,3,3,roate > oundy > lousy,-G--- > YY--G > GGGGG
+lover,True,5,5,roate > sower > cover > hover > lover,YG--Y > -G-GG > -GGGG > -GGGG > GGGGG
+lower,True,4,4,roate > sower > cower > lower,YG--Y > -GGGG > -GGGG > GGGGG
+lowly,True,5,5,roate > oundy > globy > jowly > lowly,-G--- > Y---G > -YY-G > -GGGG > GGGGG
+loyal,True,4,4,roate > comal > zonal > loyal,-GY-- > -G-GG > -G-GG > GGGGG
+lucid,True,3,3,roate > sulci > lucid,----- > -GYYY > GGGGG
+lucky,True,3,3,roate > sulci > lucky,----- > -GYY- > GGGGG
+lumen,True,3,3,roate > lined > lumen,----Y > G-YG- > GGGGG
+lumpy,True,3,3,roate > sulci > lumpy,----- > -GY-- > GGGGG
+lunar,True,4,4,roate > hairy > sugar > lunar,Y-Y-- > -Y-Y- > -G-GG > GGGGG
+lunch,True,3,3,roate > sulci > lunch,----- > -GYG- > GGGGG
+lunge,True,3,3,roate > ligne > lunge,----G > G-YYG > GGGGG
+lupus,True,3,3,roate > sulci > lupus,----- > YGY-- > GGGGG
+lurch,True,3,3,roate > cursi > lurch,Y---- > YGG-- > GGGGG
+lurid,True,3,3,roate > cursi > lurid,Y---- > -GG-Y > GGGGG
+lusty,True,5,5,roate > unity > dusty > gusty > lusty,---G- > Y--GG > -GGGG > -GGGG > GGGGG
+lying,True,4,4,roate > sulci > lindy > lying,----- > --Y-Y > GYY-Y > GGGGG
+lymph,True,4,4,roate > sulci > glyph > lymph,----- > --Y-- > -YYGG > GGGGG
+lynch,True,3,3,roate > sulci > lynch,----- > --YG- > GGGGG
+lyric,True,4,4,roate > cursi > birch > lyric,Y---- > Y-G-Y > -YGY- > GGGGG
+macaw,True,4,4,roate > layin > madge > macaw,--Y-- > -G--- > GG--- > GGGGG
+macho,True,3,3,roate > salon > macho,-YY-- > -G-Y- > GGGGG
+macro,True,3,3,roate > manor > macro,YYY-- > GG-YY > GGGGG
+madam,True,4,4,roate > layin > madge > madam,--Y-- > -G--- > GGG-- > GGGGG
+madly,True,5,5,roate > layin > sadly > badly > madly,--Y-- > YGY-- > -GGGG > -GGGG > GGGGG
+mafia,True,4,4,roate > layin > camis > mafia,--Y-- > -G-G- > -GYG- > GGGGG
+magic,True,4,4,roate > layin > camis > magic,--Y-- > -G-G- > YGYG- > GGGGG
+magma,True,4,4,roate > layin > madge > magma,--Y-- > -G--- > GG-Y- > GGGGG
+maize,True,4,4,roate > salue > mange > maize,--Y-G > -G--G > GG--G > GGGGG
+major,True,3,3,roate > manor > major,YYY-- > GG-GG > GGGGG
+maker,True,5,5,roate > baler > gaper > safer > maker,Y-Y-Y > -G-GG > -G-GG > -G-GG > GGGGG
+mambo,True,4,4,roate > salon > macho > mambo,-YY-- > -G-Y- > GG--G > GGGGG
+mamma,True,5,5,roate > layin > madge > macaw > mamma,--Y-- > -G--- > GG--- > GG-Y- > GGGGG
+mammy,True,6,6,roate > layin > cadgy > sappy > jazzy > mammy,--Y-- > -GY-- > -G--G > -G--G > -G--G > GGGGG
+manga,True,4,4,roate > layin > fauns > manga,--Y-- > -G--Y > -G-Y- > GGGGG
+mange,True,3,3,roate > salue > mange,--Y-G > -G--G > GGGGG
+mango,True,4,4,roate > salon > banjo > mango,-YY-- > -G-YY > -GG-G > GGGGG
+mangy,True,4,4,roate > layin > candy > mangy,--Y-- > -GY-Y > -GG-G > GGGGG
+mania,True,4,4,roate > layin > manic > mania,--Y-- > -G-GY > GGGG- > GGGGG
+manic,True,3,3,roate > layin > manic,--Y-- > -G-GY > GGGGG
+manly,True,3,3,roate > layin > manly,--Y-- > YGY-Y > GGGGG
+manor,True,2,2,roate > manor,YYY-- > GGGGG
+maple,True,4,4,roate > salue > cable > maple,--Y-G > -GY-G > -G-GG > GGGGG
+march,True,3,3,roate > hairy > march,Y-Y-- > YG-Y- > GGGGG
+marry,True,4,4,roate > hairy > crapy > marry,Y-Y-- > -G-GG > -YY-G > GGGGG
+marsh,True,4,4,roate > hairy > march > marsh,Y-Y-- > YG-Y- > GGG-G > GGGGG
+mason,True,3,3,roate > salon > mason,-YY-- > YG-GG > GGGGG
+masse,True,3,3,roate > salue > masse,--Y-G > YG--G > GGGGG
+match,True,6,6,roate > tuina > patch > batch > latch > match,--YY- > Y---Y > -GGGG > -GGGG > -GGGG > GGGGG
+matey,True,4,4,roate > steal > enact > matey,--YYY > -YYY- > Y-Y-Y > GGGGG
+mauve,True,4,4,roate > salue > gauze > mauve,--Y-G > -G-YG > -GG-G > GGGGG
+maxim,True,5,5,roate > layin > camis > mafia > maxim,--Y-- > -G-G- > -GYG- > GG-G- > GGGGG
+maybe,True,5,5,roate > salue > mange > maize > maybe,--Y-G > -G--G > GG--G > GG--G > GGGGG
+mayor,True,4,4,roate > manor > major > mayor,YYY-- > GG-GG > GG-GG > GGGGG
+mealy,True,3,3,roate > hayle > mealy,--G-Y > -YYGY > GGGGG
+meant,True,3,3,roate > least > meant,--GYY > -GG-G > GGGGG
+meaty,True,3,3,roate > death > meaty,--GGY > -GGG- > GGGGG
+mecca,True,4,4,roate > laden > speak > mecca,--Y-Y > -Y-Y- > --YY- > GGGGG
+medal,True,3,3,roate > laden > medal,--Y-Y > YYGY- > GGGGG
+media,True,3,3,roate > laden > media,--Y-Y > -YGY- > GGGGG
+medic,True,4,4,roate > lined > edify > medic,----Y > -Y-YY > YYY-- > GGGGG
+melee,True,4,4,roate > ligne > flume > melee,----G > Y---G > -Y-YG > GGGGG
+melon,True,3,3,roate > olden > melon,-Y--Y > YY-YG > GGGGG
+mercy,True,3,3,roate > sider > mercy,Y---Y > ---YY > GGGGG
+merge,True,4,4,roate > prise > verge > merge,Y---G > -Y--G > -GGGG > GGGGG
+merit,True,3,3,roate > inter > merit,Y--YY > Y-YYY > GGGGG
+merry,True,4,4,roate > sider > mercy > merry,Y---Y > ---YY > GGG-G > GGGGG
+metal,True,4,4,roate > steal > fetal > metal,--YYY > -YYGG > -GGGG > GGGGG
+meter,True,4,4,roate > inter > muter > meter,Y--YY > --GGG > G-GGG > GGGGG
+metro,True,3,3,roate > outer > metro,YY-YY > Y-GYY > GGGGG
+micro,True,3,3,roate > orcin > micro,YY--- > YYGY- > GGGGG
+midge,True,3,3,roate > ligne > midge,----G > -GY-G > GGGGG
+midst,True,3,3,roate > suint > midst,---Y- > Y-Y-G > GGGGG
+might,True,5,5,roate > suint > light > fight > might,---Y- > --Y-G > -GGGG > -GGGG > GGGGG
+milky,True,4,4,roate > sulci > filmy > milky,----- > --G-Y > -GGYG > GGGGG
+mimic,True,4,4,roate > sulci > mincy > mimic,----- > ---YY > GG-Y- > GGGGG
+mince,True,3,3,roate > ligne > mince,----G > -G-YG > GGGGG
+miner,True,5,5,roate > sider > finer > liner > miner,Y---Y > -G-GG > -GGGG > -GGGG > GGGGG
+minim,True,4,4,roate > sulci > dingy > minim,----- > ----Y > -GG-- > GGGGG
+minor,True,3,3,roate > orcin > minor,YY--- > YY-YY > GGGGG
+minty,True,3,3,roate > unity > minty,---G- > -YYGG > GGGGG
+minus,True,3,3,roate > sulci > minus,----- > YY--Y > GGGGG
+mirth,True,4,4,roate > birth > girth > mirth,Y--G- > -GGGG > -GGGG > GGGGG
+miser,True,3,3,roate > sider > miser,Y---Y > YG-GG > GGGGG
+missy,True,5,5,roate > sulci > wispy > fishy > missy,----- > Y---Y > -GG-G > -GG-G > GGGGG
+mocha,True,3,3,roate > comal > mocha,-GY-- > YGYY- > GGGGG
+modal,True,3,3,roate > comal > modal,-GY-- > -GYGG > GGGGG
+model,True,4,4,roate > onely > dowel > model,-G--Y > Y-YY- > YG-GG > GGGGG
+modem,True,3,3,roate > onely > modem,-G--Y > Y-Y-- > GGGGG
+mogul,True,4,4,roate > oundy > cough > mogul,-G--- > YY--- > -GYY- > GGGGG
+moist,True,6,6,roate > tonic > foist > hoist > joist > moist,-G-Y- > YG-Y- > -GGGG > -GGGG > -GGGG > GGGGG
+molar,True,2,2,roate > molar,YGY-- > GGGGG
+moldy,True,4,4,roate > oundy > howdy > moldy,-G--- > Y--GG > -G-GG > GGGGG
+money,True,5,5,roate > onely > boney > honey > money,-G--Y > YYY-G > -GGGG > -GGGG > GGGGG
+month,True,3,3,roate > youth > month,-G-G- > -G-GG > GGGGG
+moody,True,5,5,roate > oundy > howdy > moldy > moody,-G--- > Y--GG > -G-GG > GG-GG > GGGGG
+moose,True,5,5,roate > louse > poise > nomes > moose,-G--G > -G-GG > -G-GG > -GYYY > GGGGG
+moral,True,3,3,roate > molar > moral,YGY-- > GGYGY > GGGGG
+moron,True,4,4,roate > drony > mourn > moron,YG--- > -YYY- > GG-YG > GGGGG
+morph,True,3,3,roate > drony > morph,YG--- > -YY-- > GGGGG
+mossy,True,5,5,roate > oundy > globy > comfy > mossy,-G--- > Y---G > --Y-G > -GY-G > GGGGG
+motel,True,2,2,roate > motel,-G-YY > GGGGG
+motif,True,4,4,roate > tonic > vomit > motif,-G-Y- > YG-G- > -GYGY > GGGGG
+motor,True,3,3,roate > torus > motor,YG-Y- > YGY-- > GGGGG
+motto,True,3,3,roate > youth > motto,-G-G- > -G-G- > GGGGG
+moult,True,4,4,roate > tonic > boult > moult,-G-Y- > YG--- > -GGGG > GGGGG
+mound,True,6,6,roate > oundy > bound > found > hound > mound,-G--- > YYYY- > -GGGG > -GGGG > -GGGG > GGGGG
+mount,True,3,3,roate > tonic > mount,-G-Y- > YGY-- > GGGGG
+mourn,True,3,3,roate > drony > mourn,YG--- > -YYY- > GGGGG
+mouse,True,4,4,roate > louse > house > mouse,-G--G > -GGGG > -GGGG > GGGGG
+mouth,True,3,3,roate > youth > mouth,-G-G- > -GGGG > GGGGG
+mover,True,6,6,roate > sower > cover > hover > lover > mover,YG--Y > -G-GG > -GGGG > -GGGG > -GGGG > GGGGG
+movie,True,3,3,roate > louse > movie,-G--G > -G--G > GGGGG
+mower,True,5,5,roate > sower > cower > lower > mower,YG--Y > -GGGG > -GGGG > -GGGG > GGGGG
+mucky,True,4,4,roate > sulci > duchy > mucky,----- > -G-Y- > -GG-G > GGGGG
+mucus,True,3,3,roate > sulci > mucus,----- > YG-Y- > GGGGG
+muddy,True,4,4,roate > sulci > dumpy > muddy,----- > -G--- > YGY-G > GGGGG
+mulch,True,4,4,roate > sulci > gulch > mulch,----- > -GGG- > -GGGG > GGGGG
+mummy,True,5,5,roate > sulci > dumpy > gummy > mummy,----- > -G--- > -GG-G > -GGGG > GGGGG
+munch,True,4,4,roate > sulci > bunch > munch,----- > -G-G- > -GGGG > GGGGG
+mural,True,4,4,roate > hairy > sugar > mural,Y-Y-- > -Y-Y- > -G-GY > GGGGG
+murky,True,4,4,roate > cursi > burly > murky,Y---- > -GG-- > -GG-G > GGGGG
+mushy,True,5,5,roate > sulci > husky > bushy > mushy,----- > YG--- > YGG-G > -GGGG > GGGGG
+music,True,3,3,roate > sulci > music,----- > YG-YY > GGGGG
+musky,True,5,5,roate > sulci > husky > dusky > musky,----- > YG--- > -GGGG > -GGGG > GGGGG
+musty,True,6,6,roate > unity > dusty > gusty > lusty > musty,---G- > Y--GG > -GGGG > -GGGG > -GGGG > GGGGG
+myrrh,True,3,3,roate > cursi > myrrh,Y---- > --G-- > GGGGG
+nadir,True,3,3,roate > hairy > nadir,Y-Y-- > -GYY- > GGGGG
+naive,True,4,4,roate > salue > mange > naive,--Y-G > -G--G > -GY-G > GGGGG
+nanny,False,6,,roate > layin > candy > mangy > pansy > fanny,--Y-- > -GY-Y > -GG-G > -GG-G > -GG-G > -GGGG
+nasal,True,4,4,roate > layin > clans > nasal,--Y-- > YG--Y > -YYYY > GGGGG
+nasty,True,4,4,roate > pasty > hasty > nasty,--YG- > -GGGG > -GGGG > GGGGG
+natal,True,4,4,roate > tuina > angst > natal,--YY- > Y--YY > YY--Y > GGGGG
+naval,True,5,5,roate > layin > clans > banal > naval,--Y-- > YG--Y > -YYY- > -GYGG > GGGGG
+navel,True,3,3,roate > laden > navel,--Y-Y > YG-GY > GGGGG
+needy,True,3,3,roate > lined > needy,----Y > --YYY > GGGGG
+neigh,True,5,5,roate > lined > being > feign > neigh,----Y > -YYY- > -GGYY > -GGGY > GGGGG
+nerdy,True,4,4,roate > sider > derby > nerdy,Y---Y > --YYY > YGG-G > GGGGG
+nerve,True,4,4,roate > prise > verge > nerve,Y---G > -Y--G > YGG-G > GGGGG
+never,True,5,5,roate > sider > bluer > ferny > never,Y---Y > ---GG > ---GG > -GYY- > GGGGG
+newer,True,6,6,roate > sider > bluer > ferny > never > newer,Y---Y > ---GG > ---GG > -GYY- > GG-GG > GGGGG
+newly,True,3,3,roate > lined > newly,----Y > Y-YY- > GGGGG
+nicer,True,4,4,roate > sider > finer > nicer,Y---Y > -G-GG > -GYGG > GGGGG
+niche,True,4,4,roate > ligne > mince > niche,----G > -G-YG > -GYYG > GGGGG
+niece,True,4,4,roate > ligne > mince > niece,----G > -G-YG > -GYGG > GGGGG
+night,True,3,3,roate > suint > night,---Y- > --YYG > GGGGG
+ninja,True,4,4,roate > layin > aping > ninja,--Y-- > -Y-YY > Y-YY- > GGGGG
+ninny,True,5,5,roate > sulci > dingy > pinky > ninny,----- > ----Y > -GG-G > -GG-G > GGGGG
+ninth,True,3,3,roate > unity > ninth,---G- > -YYG- > GGGGG
+noble,True,3,3,roate > louse > noble,-G--G > YG--G > GGGGG
+nobly,True,3,3,roate > oundy > nobly,-G--- > Y-Y-G > GGGGG
+noise,True,4,4,roate > louse > poise > noise,-G--G > -G-GG > -GGGG > GGGGG
+noisy,True,4,4,roate > oundy > nobly > noisy,-G--- > Y-Y-G > GG--G > GGGGG
+nomad,True,3,3,roate > comal > nomad,-GY-- > -GGG- > GGGGG
+noose,True,5,5,roate > louse > poise > nomes > noose,-G--G > -G-GG > -G-GG > GG-YY > GGGGG
+north,True,3,3,roate > forth > north,YG-G- > -GGGG > GGGGG
+nosey,True,4,4,roate > onely > boney > nosey,-G--Y > YYY-G > -GYGG > GGGGG
+notch,True,4,4,roate > tonic > count > notch,-G-Y- > YGY-Y > YG-YY > GGGGG
+novel,True,3,3,roate > onely > novel,-G--Y > YYYY- > GGGGG
+nudge,True,3,3,roate > ligne > nudge,----G > --YYG > GGGGG
+nurse,True,4,4,roate > prise > curse > nurse,Y---G > -Y-GG > -GGGG > GGGGG
+nutty,True,3,3,roate > unity > nutty,---G- > YY-GG > GGGGG
+nylon,True,3,3,roate > lions > nylon,-Y--- > Y-YY- > GGGGG
+nymph,True,3,3,roate > sulci > nymph,----- > ----- > GGGGG
+oaken,True,3,3,roate > ocean > oaken,-YY-Y > G-YYG > GGGGG
+obese,True,3,3,roate > enols > obese,-Y--G > Y-Y-Y > GGGGG
+occur,True,3,3,roate > orcin > occur,YY--- > GYG-- > GGGGG
+ocean,True,2,2,roate > ocean,-YY-Y > GGGGG
+octal,True,3,3,roate > bloat > octal,-YYY- > -YYGY > GGGGG
+octet,True,4,4,roate > detox > often > octet,-Y-YY > -YGY- > G-GG- > GGGGG
+odder,True,4,4,roate > coder > older > odder,YY--Y > -YGGG > G-GGG > GGGGG
+oddly,True,3,3,roate > lions > oddly,-Y--- > Y-Y-- > GGGGG
+offal,True,4,4,roate > salon > afoul > offal,-YY-- > -YYY- > YGY-G > GGGGG
+offer,True,4,4,roate > coder > owner > offer,YY--Y > -Y-GG > G--GG > GGGGG
+often,True,3,3,roate > detox > often,-Y-YY > -YGY- > GGGGG
+olden,True,2,2,roate > olden,-Y--Y > GGGGG
+older,True,3,3,roate > coder > older,YY--Y > -YGGG > GGGGG
+olive,True,3,3,roate > enols > olive,-Y--G > Y-YY- > GGGGG
+ombre,True,3,3,roate > prose > ombre,YY--G > -YY-G > GGGGG
+omega,True,3,3,roate > ocean > omega,-YY-Y > G-GY- > GGGGG
+onion,True,5,5,roate > lions > inbox > union > onion,-Y--- > -YYY- > YG-G- > -GGGG > GGGGG
+onset,True,3,3,roate > detox > onset,-Y-YY > -YYY- > GGGGG
+opera,True,2,2,roate > opera,YYY-Y > GGGGG
+opine,True,3,3,roate > enols > opine,-Y--G > YYY-- > GGGGG
+opium,True,3,3,roate > lions > opium,-Y--- > -YY-- > GGGGG
+optic,True,3,3,roate > spout > optic,-Y-Y- > -GY-Y > GGGGG
+orbit,True,4,4,roate > stour > throb > orbit,YY-Y- > -YY-Y > Y-YYY > GGGGG
+order,True,5,5,roate > coder > older > odder > order,YY--Y > -YGGG > G-GGG > G-GGG > GGGGG
+organ,True,4,4,roate > manor > groan > organ,YYY-- > -YYYY > YGYGG > GGGGG
+other,True,3,3,roate > outer > other,YY-YY > G-YGG > GGGGG
+otter,True,3,3,roate > outer > otter,YY-YY > G-GGG > GGGGG
+ought,True,3,3,roate > spout > ought,-Y-Y- > --YYG > GGGGG
+ounce,True,4,4,roate > enols > opine > ounce,-Y--G > YYY-- > G--YG > GGGGG
+outdo,True,3,3,roate > spout > outdo,-Y-Y- > --YYY > GGGGG
+outer,True,2,2,roate > outer,YY-YY > GGGGG
+outgo,True,4,4,roate > spout > outdo > outgo,-Y-Y- > --YYY > GGG-G > GGGGG
+ovary,True,3,3,roate > bravo > ovary,YYG-- > -YGYY > GGGGG
+ovate,True,2,2,roate > ovate,-YGGG > GGGGG
+overt,True,3,3,roate > outer > overt,YY-YY > G-YYY > GGGGG
+ovine,True,4,4,roate > enols > opine > ovine,-Y--G > YYY-- > G-GGG > GGGGG
+ovoid,True,3,3,roate > lions > ovoid,-Y--- > -YG-- > GGGGG
+owing,True,3,3,roate > lions > owing,-Y--- > -YYG- > GGGGG
+owner,True,3,3,roate > coder > owner,YY--Y > -Y-GG > GGGGG
+oxide,True,3,3,roate > enols > oxide,-Y--G > Y-Y-- > GGGGG
+ozone,True,4,4,roate > enols > phone > ozone,-Y--G > YYG-- > --GGG > GGGGG
+paddy,True,4,4,roate > layin > cadgy > paddy,--Y-- > -GY-- > -GG-G > GGGGG
+pagan,True,3,3,roate > layin > pagan,--Y-- > -G--G > GGGGG
+paint,True,4,4,roate > tuina > faint > paint,--YY- > Y-GGY > -GGGG > GGGGG
+paler,True,3,3,roate > baler > paler,Y-Y-Y > -GGGG > GGGGG
+palsy,True,4,4,roate > layin > sadly > palsy,--Y-- > YGY-- > YG-YG > GGGGG
+panel,True,4,4,roate > laden > navel > panel,--Y-Y > YG-GY > YG-GG > GGGGG
+panic,True,4,4,roate > layin > manic > panic,--Y-- > -G-GY > -GGGG > GGGGG
+pansy,True,5,5,roate > layin > candy > mangy > pansy,--Y-- > -GY-Y > -GG-G > -GG-G > GGGGG
+papal,True,4,4,roate > layin > calks > papal,--Y-- > YG--- > -GY-- > GGGGG
+paper,True,5,5,roate > baler > gaper > caper > paper,Y-Y-Y > -G-GG > -GGGG > -GGGG > GGGGG
+parer,True,5,5,roate > baler > gaper > payer > parer,Y-Y-Y > -G-GG > -GYGG > GG-GG > GGGGG
+parka,True,4,4,roate > hairy > karma > parka,Y-Y-- > -G-Y- > YGG-G > GGGGG
+parry,True,4,4,roate > hairy > crapy > parry,Y-Y-- > -G-GG > -YYYG > GGGGG
+parse,True,3,3,roate > sarge > parse,Y-Y-G > YGG-G > GGGGG
+party,True,2,2,roate > party,Y-YG- > GGGGG
+pasta,True,3,3,roate > pasty > pasta,--YG- > GGGG- > GGGGG
+paste,True,6,6,roate > saute > baste > caste > haste > paste,--YGG > YG-GG > -GGGG > -GGGG > -GGGG > GGGGG
+pasty,True,2,2,roate > pasty,--YG- > GGGGG
+patch,True,3,3,roate > tuina > patch,--YY- > Y---Y > GGGGG
+patio,True,3,3,roate > bloat > patio,-YYY- > --YYY > GGGGG
+patsy,True,4,4,roate > tuina > patch > patsy,--YY- > Y---Y > GGG-- > GGGGG
+patty,True,3,3,roate > pasty > patty,--YG- > GG-GG > GGGGG
+pause,True,4,4,roate > salue > cause > pause,--Y-G > YG-YG > -GGGG > GGGGG
+payee,True,6,6,roate > salue > mange > waive > pacey > payee,--Y-G > -G--G > -G--G > -G--G > GG-GY > GGGGG
+payer,True,4,4,roate > baler > gaper > payer,Y-Y-Y > -G-GG > -GYGG > GGGGG
+peace,True,5,5,roate > shale > knave > image > peace,--G-G > --G-G > --G-G > --G-G > GGGGG
+peach,True,4,4,roate > hayle > beach > peach,--G-Y > YY--Y > -GGGG > GGGGG
+pearl,True,3,3,roate > learn > pearl,Y-G-Y > YGGG- > GGGGG
+pecan,True,4,4,roate > laden > began > pecan,--Y-Y > -Y-YG > -G-GG > GGGGG
+pedal,True,4,4,roate > laden > medal > pedal,--Y-Y > YYGY- > -GGGG > GGGGG
+penal,True,3,3,roate > laden > penal,--Y-Y > YY-YY > GGGGG
+pence,True,6,6,roate > ligne > dunce > fence > hence > pence,----G > ---YG > --GGG > -GGGG > -GGGG > GGGGG
+penne,True,4,4,roate > ligne > scene > penne,----G > ---GG > --YGG > GGGGG
+penny,True,4,4,roate > lined > bench > penny,----Y > --GY- > -GG-- > GGGGG
+perch,True,4,4,roate > sider > mercy > perch,Y---Y > ---YY > -GGG- > GGGGG
+peril,True,3,3,roate > sider > peril,Y---Y > -Y-YY > GGGGG
+perky,True,5,5,roate > sider > mercy > jerky > perky,Y---Y > ---YY > -GG-G > -GGGG > GGGGG
+pesky,True,4,4,roate > lined > hecks > pesky,----Y > ---Y- > -G-GY > GGGGG
+pesto,True,2,2,roate > pesto,-Y-GY > GGGGG
+petal,True,5,5,roate > steal > fetal > metal > petal,--YYY > -YYGG > -GGGG > -GGGG > GGGGG
+petty,True,3,3,roate > pesty > petty,---GY > GG-GG > GGGGG
+phase,True,4,4,roate > shale > chase > phase,--G-G > YGG-G > -GGGG > GGGGG
+phone,True,3,3,roate > enols > phone,-Y--G > YYG-- > GGGGG
+phony,True,3,3,roate > lions > phony,-Y--- > --GG- > GGGGG
+photo,True,3,3,roate > south > photo,-Y-G- > -Y-GY > GGGGG
+piano,True,3,3,roate > chaos > piano,-YG-- > --GY- > GGGGG
+picky,True,4,4,roate > sulci > mincy > picky,----- > ---YY > -G-YG > GGGGG
+piece,True,4,4,roate > ligne > pique > piece,----G > -G--G > GG--G > GGGGG
+piety,True,3,3,roate > pesty > piety,---GY > GY-GG > GGGGG
+piggy,True,4,4,roate > sulci > dingy > piggy,----- > ----Y > -G-GG > GGGGG
+pilot,True,3,3,roate > spout > pilot,-Y-Y- > -YY-G > GGGGG
+pinch,True,5,5,roate > sulci > winch > finch > pinch,----- > ---GY > -GGGG > -GGGG > GGGGG
+piney,True,3,3,roate > lined > piney,----Y > -GGG- > GGGGG
+pinky,True,4,4,roate > sulci > dingy > pinky,----- > ----Y > -GG-G > GGGGG
+pinto,True,3,3,roate > south > pinto,-Y-G- > -Y-G- > GGGGG
+piper,True,5,5,roate > sider > finer > viper > piper,Y---Y > -G-GG > -G-GG > -GGGG > GGGGG
+pique,True,3,3,roate > ligne > pique,----G > -G--G > GGGGG
+pitch,True,3,3,roate > suint > pitch,---Y- > --Y-Y > GGGGG
+pithy,True,4,4,roate > suint > pitch > pithy,---Y- > --Y-Y > GGG-Y > GGGGG
+pivot,True,4,4,roate > spout > pilot > pivot,-Y-Y- > -YY-G > GG-GG > GGGGG
+pixel,True,3,3,roate > lined > pixel,----Y > YG-G- > GGGGG
+pixie,True,5,5,roate > ligne > pique > piece > pixie,----G > -G--G > GG--G > GG--G > GGGGG
+pizza,True,4,4,roate > layin > sigma > pizza,--Y-- > -Y-Y- > -G--G > GGGGG
+place,True,5,5,roate > shale > blade > flake > place,--G-G > --GYG > -GG-G > -GG-G > GGGGG
+plaid,True,3,3,roate > slack > plaid,--G-- > -GG-- > GGGGG
+plain,True,4,4,roate > slack > plaid > plain,--G-- > -GG-- > GGGG- > GGGGG
+plait,True,3,3,roate > slant > plait,--GY- > -GG-G > GGGGG
+plane,True,6,6,roate > shale > blade > flake > place > plane,--G-G > --GYG > -GG-G > -GG-G > GGG-G > GGGGG
+plank,True,5,5,roate > slack > blank > flank > plank,--G-- > -GG-G > -GGGG > -GGGG > GGGGG
+plant,True,3,3,roate > slant > plant,--GY- > -GGGG > GGGGG
+plate,True,3,3,roate > slate > plate,--GGG > -GGGG > GGGGG
+plaza,True,4,4,roate > slack > plaid > plaza,--G-- > -GG-- > GGG-- > GGGGG
+plead,True,4,4,roate > laden > decal > plead,--Y-Y > YYYY- > YY-GY > GGGGG
+pleat,True,5,5,roate > steal > bleat > cleat > pleat,--YYY > -YGGY > -GGGG > -GGGG > GGGGG
+plied,True,3,3,roate > lined > plied,----Y > YY-GG > GGGGG
+plier,True,4,4,roate > sider > flier > plier,Y---Y > -Y-GG > -GGGG > GGGGG
+pluck,True,3,3,roate > sulci > pluck,----- > -YYG- > GGGGG
+plumb,True,4,4,roate > sulci > flunk > plumb,----- > -YY-- > -GG-- > GGGGG
+plume,True,4,4,roate > ligne > flume > plume,----G > Y---G > -GGGG > GGGGG
+plump,True,5,5,roate > sulci > flunk > plumb > plump,----- > -YY-- > -GG-- > GGGG- > GGGGG
+plunk,True,4,4,roate > sulci > flunk > plunk,----- > -YY-- > -GGGG > GGGGG
+plush,True,5,5,roate > sulci > blush > flush > plush,----- > YYY-- > -GGGG > -GGGG > GGGGG
+poesy,True,3,3,roate > onely > poesy,-G--Y > Y-G-G > GGGGG
+point,True,4,4,roate > tonic > joint > point,-G-Y- > YGYY- > -GGGG > GGGGG
+poise,True,3,3,roate > louse > poise,-G--G > -G-GG > GGGGG
+poker,True,5,5,roate > sower > cover > joker > poker,YG--Y > -G-GG > -G-GG > -GGGG > GGGGG
+polar,True,3,3,roate > molar > polar,YGY-- > -GGGG > GGGGG
+polka,True,3,3,roate > comal > polka,-GY-- > -G-YY > GGGGG
+polyp,True,3,3,roate > oundy > polyp,-G--- > Y---Y > GGGGG
+pooch,True,4,4,roate > oundy > logic > pooch,-G--- > Y---- > -G--Y > GGGGG
+poppy,True,5,5,roate > oundy > globy > comfy > poppy,-G--- > Y---G > --Y-G > -G--G > GGGGG
+porch,True,4,4,roate > drony > morph > porch,YG--- > -YY-- > -GGYG > GGGGG
+poser,True,4,4,roate > sower > loser > poser,YG--Y > YG-GG > -GGGG > GGGGG
+posit,True,4,4,roate > tonic > vomit > posit,-G-Y- > YG-G- > -G-GG > GGGGG
+posse,True,4,4,roate > louse > poise > posse,-G--G > -G-GG > GG-GG > GGGGG
+pouch,True,4,4,roate > oundy > cough > pouch,-G--- > YY--- > YGG-G > GGGGG
+pound,False,6,,roate > oundy > bound > found > hound > mound,-G--- > YYYY- > -GGGG > -GGGG > -GGGG > -GGGG
+pouty,True,3,3,roate > youth > pouty,-G-G- > YGGG- > GGGGG
+power,True,6,6,roate > sower > cower > lower > mower > power,YG--Y > -GGGG > -GGGG > -GGGG > -GGGG > GGGGG
+prank,True,5,5,roate > darns > crank > frank > prank,Y-G-- > -YYG- > -GGGG > -GGGG > GGGGG
+prawn,True,4,4,roate > darns > brain > prawn,Y-G-- > -YYY- > -GG-G > GGGGG
+preen,True,5,5,roate > sider > cruel > green > preen,Y---Y > ---GY > -G-G- > -GGGG > GGGGG
+press,True,5,5,roate > sider > fresh > creps > press,Y---Y > Y--YY > -GGG- > -GGYG > GGGGG
+price,True,3,3,roate > prise > price,Y---G > GGG-G > GGGGG
+prick,True,4,4,roate > cursi > brick > prick,Y---- > Y-Y-Y > -GGGG > GGGGG
+pride,True,4,4,roate > prise > price > pride,Y---G > GGG-G > GGG-G > GGGGG
+pried,True,5,5,roate > sider > cried > fried > pried,Y---Y > -YYGY > -GGGG > -GGGG > GGGGG
+prime,True,5,5,roate > prise > price > pride > prime,Y---G > GGG-G > GGG-G > GGG-G > GGGGG
+primo,True,3,3,roate > orcin > primo,YY--- > YG-Y- > GGGGG
+print,True,4,4,roate > spurt > crypt > print,Y--Y- > -Y-YG > -G-YG > GGGGG
+prior,True,4,4,roate > orcin > primo > prior,YY--- > YG-Y- > GGG-Y > GGGGG
+prism,True,4,4,roate > cursi > brisk > prism,Y---- > --YGY > -GGG- > GGGGG
+privy,True,5,5,roate > cursi > bring > drily > privy,Y---- > --Y-Y > -GG-- > -GG-G > GGGGG
+prize,True,6,6,roate > prise > price > pride > prime > prize,Y---G > GGG-G > GGG-G > GGG-G > GGG-G > GGGGG
+probe,True,3,3,roate > prose > probe,YY--G > GGG-G > GGGGG
+prone,True,4,4,roate > prose > probe > prone,YY--G > GGG-G > GGG-G > GGGGG
+prong,True,3,3,roate > orcin > prong,YY--- > YG--Y > GGGGG
+proof,True,6,6,roate > orcin > proud > prowl > proxy > proof,YY--- > YG--- > GGG-- > GGG-- > GGG-- > GGGGG
+prose,True,2,2,roate > prose,YY--G > GGGGG
+proud,True,3,3,roate > orcin > proud,YY--- > YG--- > GGGGG
+prove,True,5,5,roate > prose > probe > prone > prove,YY--G > GGG-G > GGG-G > GGG-G > GGGGG
+prowl,True,4,4,roate > orcin > proud > prowl,YY--- > YG--- > GGG-- > GGGGG
+proxy,True,5,5,roate > orcin > proud > prowl > proxy,YY--- > YG--- > GGG-- > GGG-- > GGGGG
+prude,True,3,3,roate > prise > prude,Y---G > GG--G > GGGGG
+prune,True,4,4,roate > prise > prude > prune,Y---G > GG--G > GGG-G > GGGGG
+psalm,True,3,3,roate > slack > psalm,--G-- > YYG-- > GGGGG
+pubic,True,3,3,roate > sulci > pubic,----- > -G-YY > GGGGG
+pudgy,True,4,4,roate > sulci > dumpy > pudgy,----- > -G--- > YG-YG > GGGGG
+puffy,True,4,4,roate > sulci > dumpy > puffy,----- > -G--- > -G-YG > GGGGG
+pulpy,True,5,5,roate > sulci > bulky > gulpy > pulpy,----- > -GG-- > -GG-G > -GGGG > GGGGG
+pulse,True,4,4,roate > ligne > flume > pulse,----G > Y---G > -YY-G > GGGGG
+punch,True,5,5,roate > sulci > bunch > munch > punch,----- > -G-G- > -GGGG > -GGGG > GGGGG
+pupal,True,4,4,roate > layin > ampul > pupal,--Y-- > YY--- > Y-GYG > GGGGG
+pupil,True,4,4,roate > sulci > build > pupil,----- > -GY-Y > -GYY- > GGGGG
+puppy,True,5,5,roate > sulci > dumpy > guppy > puppy,----- > -G--- > -G-GG > -GGGG > GGGGG
+puree,True,4,4,roate > prise > purge > puree,Y---G > GY--G > GGG-G > GGGGG
+purer,True,4,4,roate > sider > bluer > purer,Y---Y > ---GG > --YGG > GGGGG
+purge,True,3,3,roate > prise > purge,Y---G > GY--G > GGGGG
+purse,True,3,3,roate > prise > purse,Y---G > GY-GG > GGGGG
+pushy,True,6,6,roate > sulci > husky > bushy > mushy > pushy,----- > YG--- > YGG-G > -GGGG > -GGGG > GGGGG
+putty,True,4,4,roate > unity > dusty > putty,---G- > Y--GG > -G-GG > GGGGG
+pygmy,True,4,4,roate > sulci > nymph > pygmy,----- > ----- > -GYY- > GGGGG
+quack,True,3,3,roate > slack > quack,--G-- > --GGG > GGGGG
+quail,True,3,3,roate > slack > quail,--G-- > -YG-- > GGGGG
+quake,True,4,4,roate > shale > knave > quake,--G-G > --G-G > Y-G-G > GGGGG
+qualm,True,4,4,roate > slack > quail > qualm,--G-- > -YG-- > GGG-Y > GGGGG
+quark,True,4,4,roate > darns > crawl > quark,Y-G-- > -YY-- > -YG-- > GGGGG
+quart,True,4,4,roate > tiars > chart > quart,Y-GY- > Y-GG- > --GGG > GGGGG
+quash,True,3,3,roate > slack > quash,--G-- > Y-G-- > GGGGG
+quasi,True,4,4,roate > slack > quash > quasi,--G-- > Y-G-- > GGGG- > GGGGG
+queen,True,4,4,roate > lined > mensh > queen,----Y > --YG- > -YY-- > GGGGG
+queer,True,5,5,roate > sider > bluer > purer > queer,Y---Y > ---GG > --YGG > -G-GG > GGGGG
+quell,True,5,5,roate > lined > welsh > fleck > quell,----Y > Y--Y- > -YY-- > -YG-- > GGGGG
+query,True,4,4,roate > sider > mercy > query,Y---Y > ---YY > -YY-G > GGGGG
+quest,True,5,5,roate > islet > suent > guest > quest,---YY > -Y-YG > YGG-G > -GGGG > GGGGG
+queue,True,4,4,roate > ligne > fumed > queue,----G > ----G > -G-Y- > GGGGG
+quick,True,4,4,roate > sulci > juicy > quick,----- > -G-GY > -GGG- > GGGGG
+quiet,True,3,3,roate > islet > quiet,---YY > Y--GG > GGGGG
+quill,True,4,4,roate > sulci > build > quill,----- > -GY-Y > -GGG- > GGGGG
+quilt,True,5,5,roate > suint > built > guilt > quilt,---Y- > -GG-G > -GGGG > -GGGG > GGGGG
+quirk,True,3,3,roate > cursi > quirk,Y---- > -GY-Y > GGGGG
+quite,True,3,3,roate > suite > quite,---GG > -GGGG > GGGGG
+quota,True,2,2,roate > quota,-YYG- > GGGGG
+quote,True,2,2,roate > quote,-Y-GG > GGGGG
+quoth,True,3,3,roate > south > quoth,-Y-G- > -YYGG > GGGGG
+rabbi,True,3,3,roate > dairy > rabbi,G-Y-- > -GYY- > GGGGG
+rabid,True,3,3,roate > dairy > rabid,G-Y-- > YGYY- > GGGGG
+racer,True,3,3,roate > renal > racer,G-Y-Y > GY-Y- > GGGGG
+radar,True,3,3,roate > dairy > radar,G-Y-- > YG-Y- > GGGGG
+radii,True,4,4,roate > dairy > rabid > radii,G-Y-- > YGYY- > GG-GY > GGGGG
+radio,True,3,3,roate > rayon > radio,GYY-- > GG-Y- > GGGGG
+rainy,True,3,3,roate > dairy > rainy,G-Y-- > -GGYG > GGGGG
+raise,True,2,2,roate > raise,G-Y-G > GGGGG
+rajah,True,5,5,roate > dairy > ralph > ranch > rajah,G-Y-- > -G-Y- > GG--G > GG--G > GGGGG
+rally,True,4,4,roate > dairy > raspy > rally,G-Y-- > -G-YG > GG--G > GGGGG
+ralph,True,3,3,roate > dairy > ralph,G-Y-- > -G-Y- > GGGGG
+ramen,True,3,3,roate > renal > ramen,G-Y-Y > GYYY- > GGGGG
+ranch,True,4,4,roate > dairy > ralph > ranch,G-Y-- > -G-Y- > GG--G > GGGGG
+randy,True,3,3,roate > dairy > randy,G-Y-- > YG-YG > GGGGG
+range,True,3,3,roate > raise > range,G-Y-G > GG--G > GGGGG
+rapid,True,4,4,roate > dairy > rabid > rapid,G-Y-- > YGYY- > GG-GG > GGGGG
+rarer,True,4,4,roate > renal > racer > rarer,G-Y-Y > GY-Y- > GG-GG > GGGGG
+raspy,True,3,3,roate > dairy > raspy,G-Y-- > -G-YG > GGGGG
+ratio,True,2,2,roate > ratio,GYYY- > GGGGG
+ratty,True,2,2,roate > ratty,G-YG- > GGGGG
+raven,True,4,4,roate > renal > ramen > raven,G-Y-Y > GYYY- > GG-GG > GGGGG
+rayon,True,2,2,roate > rayon,GYY-- > GGGGG
+razor,True,3,3,roate > rayon > razor,GYY-- > GG-G- > GGGGG
+reach,True,3,3,roate > realm > reach,G-G-Y > GGG-- > GGGGG
+react,True,2,2,roate > react,G-GYY > GGGGG
+ready,True,4,4,roate > realm > reach > ready,G-G-Y > GGG-- > GGG-- > GGGGG
+realm,True,2,2,roate > realm,G-G-Y > GGGGG
+rearm,True,3,3,roate > realm > rearm,G-G-Y > GGG-G > GGGGG
+rebar,True,5,5,roate > renal > recap > rehab > rebar,G-Y-Y > GG-G- > GG-G- > GG-GY > GGGGG
+rebel,True,3,3,roate > liner > rebel,G---Y > Y--GY > GGGGG
+rebus,True,3,3,roate > liner > rebus,G---Y > ---YY > GGGGG
+rebut,True,3,3,roate > recit > rebut,G--YY > GG--G > GGGGG
+recap,True,3,3,roate > renal > recap,G-Y-Y > GG-G- > GGGGG
+recur,True,3,3,roate > liner > recur,G---Y > ---YG > GGGGG
+recut,True,3,3,roate > recit > recut,G--YY > GGG-G > GGGGG
+reedy,True,4,4,roate > liner > rebus > reedy,G---Y > ---YY > GG--- > GGGGG
+refer,True,4,4,roate > liner > ruder > refer,G---Y > ---GG > G--GG > GGGGG
+refit,True,3,3,roate > recit > refit,G--YY > GG-GG > GGGGG
+regal,True,3,3,roate > renal > regal,G-Y-Y > GG-GG > GGGGG
+rehab,True,4,4,roate > renal > recap > rehab,G-Y-Y > GG-G- > GG-G- > GGGGG
+reign,True,3,3,roate > liner > reign,G---Y > -YYYY > GGGGG
+relax,True,3,3,roate > renal > relax,G-Y-Y > GG-GY > GGGGG
+relay,True,4,4,roate > renal > relax > relay,G-Y-Y > GG-GY > GGGG- > GGGGG
+relic,True,3,3,roate > liner > relic,G---Y > YY-YY > GGGGG
+remit,True,4,4,roate > recit > refit > remit,G--YY > GG-GG > GG-GG > GGGGG
+renal,True,2,2,roate > renal,G-Y-Y > GGGGG
+renew,True,3,3,roate > liner > renew,G---Y > --GGY > GGGGG
+repay,True,4,4,roate > renal > recap > repay,G-Y-Y > GG-G- > GG-GY > GGGGG
+repel,True,4,4,roate > liner > rebel > repel,G---Y > Y--GY > GG-GG > GGGGG
+reply,True,3,3,roate > liner > reply,G---Y > Y--YY > GGGGG
+rerun,True,3,3,roate > liner > rerun,G---Y > --YYY > GGGGG
+reset,True,4,4,roate > recit > rebut > reset,G--YY > GG--G > GG--G > GGGGG
+resin,True,4,4,roate > liner > reign > resin,G---Y > -YYYY > GGY-G > GGGGG
+retch,True,3,3,roate > recit > retch,G--YY > GGY-Y > GGGGG
+retro,True,2,2,roate > retro,GY-YY > GGGGG
+retry,True,3,3,roate > recit > retry,G--YY > GG--Y > GGGGG
+reuse,True,3,3,roate > sieur > reuse,G---G > Y-YYY > GGGGG
+revel,True,5,5,roate > liner > rebel > repel > revel,G---Y > Y--GY > GG-GG > GG-GG > GGGGG
+revue,True,3,3,roate > sieur > revue,G---G > --YGY > GGGGG
+rhino,True,2,2,roate > rhino,GY--- > GGGGG
+rhyme,True,3,3,roate > sieur > rhyme,G---G > --Y-Y > GGGGG
+rider,True,4,4,roate > liner > diver > rider,G---Y > -G-GG > YG-GG > GGGGG
+ridge,True,3,3,roate > sieur > ridge,G---G > -GY-Y > GGGGG
+rifle,True,4,4,roate > sieur > ridge > rifle,G---G > -GY-Y > GG--G > GGGGG
+right,True,2,2,roate > right,G--Y- > GGGGG
+rigid,True,3,3,roate > ridgy > rigid,G---- > GGYY- > GGGGG
+rigor,True,3,3,roate > rhino > rigor,GY--- > G-Y-Y > GGGGG
+rinse,True,3,3,roate > sieur > rinse,G---G > YGY-Y > GGGGG
+ripen,True,3,3,roate > liner > ripen,G---Y > -GYGY > GGGGG
+riper,True,5,5,roate > liner > diver > ripes > riper,G---Y > -G-GG > -G-GG > GGGG- > GGGGG
+risen,True,4,4,roate > liner > ripen > risen,G---Y > -GYGY > GG-GG > GGGGG
+riser,True,5,5,roate > liner > diver > ripes > riser,G---Y > -G-GG > -G-GG > GG-GY > GGGGG
+risky,True,3,3,roate > ridgy > risky,G---- > GG--G > GGGGG
+rival,True,3,3,roate > dairy > rival,G-Y-- > -YYY- > GGGGG
+river,True,4,4,roate > liner > diver > river,G---Y > -G-GG > -GGGG > GGGGG
+rivet,True,3,3,roate > recit > rivet,G--YY > GY-YG > GGGGG
+roach,True,2,2,roate > roach,GGG-- > GGGGG
+roast,True,2,2,roate > roast,GGGY- > GGGGG
+robin,True,3,3,roate > yourn > robin,GG--- > -G-YG > GGGGG
+robot,True,3,3,roate > borts > robot,GG-Y- > YGYY- > GGGGG
+rocky,True,3,3,roate > yourn > rocky,GG--- > YG-Y- > GGGGG
+rodeo,True,3,3,roate > roved > rodeo,GG--Y > GG-GY > GGGGG
+roger,True,3,3,roate > roved > roger,GG--Y > GG-G- > GGGGG
+rogue,True,3,3,roate > rouge > rogue,GG--G > GGYYG > GGGGG
+roomy,True,5,5,roate > yourn > rocky > rowdy > roomy,GG--- > YG-Y- > GG--G > GG--G > GGGGG
+roost,True,3,3,roate > borts > roost,GG-Y- > -GYYY > GGGGG
+rotor,True,3,3,roate > borts > rotor,GG-Y- > -GYY- > GGGGG
+rouge,True,2,2,roate > rouge,GG--G > GGGGG
+rough,True,3,3,roate > yourn > rough,GG--- > -GGY- > GGGGG
+round,True,3,3,roate > yourn > round,GG--- > -GGYY > GGGGG
+rouse,True,3,3,roate > rouge > rouse,GG--G > GGG-G > GGGGG
+route,True,2,2,roate > route,GG-GG > GGGGG
+rover,True,3,3,roate > roved > rover,GG--Y > GGGG- > GGGGG
+rowdy,True,4,4,roate > yourn > rocky > rowdy,GG--- > YG-Y- > GG--G > GGGGG
+rower,True,4,4,roate > roved > roger > rower,GG--Y > GG-G- > GG-GG > GGGGG
+royal,True,2,2,roate > royal,GGY-- > GGGGG
+ruddy,True,3,3,roate > ridgy > ruddy,G---- > G-G-G > GGGGG
+ruder,True,3,3,roate > liner > ruder,G---Y > ---GG > GGGGG
+rugby,True,3,3,roate > ridgy > rugby,G---- > G--YG > GGGGG
+ruler,True,3,3,roate > liner > ruler,G---Y > Y--GG > GGGGG
+rumba,True,3,3,roate > dairy > rumba,G-Y-- > -Y-Y- > GGGGG
+rumor,True,3,3,roate > rhino > rumor,GY--- > G---Y > GGGGG
+rupee,True,3,3,roate > sieur > rupee,G---G > --YYY > GGGGG
+rural,True,4,4,roate > dairy > rumba > rural,G-Y-- > -Y-Y- > GG--Y > GGGGG
+rusty,True,2,2,roate > rusty,G--G- > GGGGG
+sadly,True,3,3,roate > layin > sadly,--Y-- > YGY-- > GGGGG
+safer,True,4,4,roate > baler > gaper > safer,Y-Y-Y > -G-GG > -G-GG > GGGGG
+saint,True,5,5,roate > tuina > faint > paint > saint,--YY- > Y-GGY > -GGGG > -GGGG > GGGGG
+salad,True,4,4,roate > layin > calks > salad,--Y-- > YG--- > -GG-Y > GGGGG
+sally,True,4,4,roate > layin > sadly > sally,--Y-- > YGY-- > GG-GG > GGGGG
+salon,True,2,2,roate > salon,-YY-- > GGGGG
+salsa,True,5,5,roate > layin > calks > salad > salsa,--Y-- > YG--- > -GG-Y > GGGY- > GGGGG
+salty,True,3,3,roate > pasty > salty,--YG- > -GYGG > GGGGG
+salve,True,3,3,roate > salue > salve,--Y-G > GGG-G > GGGGG
+salvo,True,3,3,roate > salon > salvo,-YY-- > GGGY- > GGGGG
+sandy,True,5,5,roate > layin > candy > handy > sandy,--Y-- > -GY-Y > -GGGG > -GGGG > GGGGG
+saner,True,5,5,roate > baler > gaper > safer > saner,Y-Y-Y > -G-GG > -G-GG > GG-GG > GGGGG
+sappy,True,4,4,roate > layin > cadgy > sappy,--Y-- > -GY-- > -G--G > GGGGG
+sassy,True,6,6,roate > layin > cadgy > sappy > savvy > sassy,--Y-- > -GY-- > -G--G > GG--G > GG--G > GGGGG
+satin,True,4,4,roate > tuina > antic > satin,--YY- > Y-YYY > YYGG- > GGGGG
+satyr,True,3,3,roate > stray > satyr,Y-YY- > GYYYY > GGGGG
+sauce,True,3,3,roate > salue > sauce,--Y-G > GG-YG > GGGGG
+saucy,True,4,4,roate > layin > cadgy > saucy,--Y-- > -GY-- > YG--G > GGGGG
+sauna,True,4,4,roate > layin > fauns > sauna,--Y-- > -G--Y > -GGGY > GGGGG
+saute,True,2,2,roate > saute,--YGG > GGGGG
+savor,True,5,5,roate > manor > valor > favor > savor,YYY-- > -G-GG > YG-GG > -GGGG > GGGGG
+savoy,True,3,3,roate > salon > savoy,-YY-- > GG-G- > GGGGG
+savvy,True,5,5,roate > layin > cadgy > sappy > savvy,--Y-- > -GY-- > -G--G > GG--G > GGGGG
+scald,True,3,3,roate > slack > scald,--G-- > GYGY- > GGGGG
+scale,True,3,3,roate > shale > scale,--G-G > G-GGG > GGGGG
+scalp,True,4,4,roate > slack > scald > scalp,--G-- > GYGY- > GGGG- > GGGGG
+scaly,True,5,5,roate > slack > scald > scalp > scaly,--G-- > GYGY- > GGGG- > GGGG- > GGGGG
+scamp,True,3,3,roate > slack > scamp,--G-- > G-GY- > GGGGG
+scant,True,3,3,roate > slant > scant,--GY- > G-GGG > GGGGG
+scare,True,3,3,roate > grace > scare,Y-G-G > -YGYG > GGGGG
+scarf,True,4,4,roate > darns > sharp > scarf,Y-G-- > -YY-Y > G-GG- > GGGGG
+scary,True,5,5,roate > darns > sharp > scarf > scary,Y-G-- > -YY-Y > G-GG- > GGGG- > GGGGG
+scene,True,3,3,roate > ligne > scene,----G > ---GG > GGGGG
+scent,True,4,4,roate > islet > suent > scent,---YY > -Y-YG > G-GGG > GGGGG
+scion,True,3,3,roate > lions > scion,-Y--- > -YYYY > GGGGG
+scoff,True,4,4,roate > lions > pocks > scoff,-Y--- > --G-Y > -YY-Y > GGGGG
+scold,True,4,4,roate > lions > clops > scold,-Y--- > Y-G-Y > YYG-Y > GGGGG
+scone,True,3,3,roate > enols > scone,-Y--G > YYG-Y > GGGGG
+scoop,True,4,4,roate > lions > pocks > scoop,-Y--- > --G-Y > YYY-Y > GGGGG
+scope,True,4,4,roate > enols > shope > scope,-Y--G > Y-G-Y > G-GGG > GGGGG
+score,True,3,3,roate > prose > score,YY--G > -YGYG > GGGGG
+scorn,True,3,3,roate > orcin > scorn,YY--- > YYY-G > GGGGG
+scour,True,4,4,roate > orcin > chord > scour,YY--- > YYY-- > Y-GY- > GGGGG
+scout,True,3,3,roate > spout > scout,-Y-Y- > G-GGG > GGGGG
+scowl,True,5,5,roate > lions > clops > scold > scowl,-Y--- > Y-G-Y > YYG-Y > GGGY- > GGGGG
+scram,True,4,4,roate > hairy > sugar > scram,Y-Y-- > -Y-Y- > G--GY > GGGGG
+scrap,True,5,5,roate > hairy > sugar > scram > scrap,Y-Y-- > -Y-Y- > G--GY > GGGG- > GGGGG
+scree,True,4,4,roate > prise > surge > scree,Y---G > -Y-YG > G-G-G > GGGGG
+screw,True,3,3,roate > sider > screw,Y---Y > G--GY > GGGGG
+scrub,True,3,3,roate > cursi > scrub,Y---- > YYGY- > GGGGG
+scrum,True,4,4,roate > cursi > scrub > scrum,Y---- > YYGY- > GGGG- > GGGGG
+scuba,True,3,3,roate > layin > scuba,--Y-- > -Y--- > GGGGG
+sedan,True,3,3,roate > laden > sedan,--Y-Y > -YGYG > GGGGG
+seedy,True,4,4,roate > lined > sedgy > seedy,----Y > ---YY > GGY-G > GGGGG
+segue,True,4,4,roate > ligne > fugue > segue,----G > --G-G > --GGG > GGGGG
+seize,True,4,4,roate > ligne > spice > seize,----G > -Y--G > G-G-G > GGGGG
+semen,True,4,4,roate > lined > mensh > semen,----Y > --YG- > YGYY- > GGGGG
+sense,True,4,4,roate > ligne > dunce > sense,----G > ---YG > --G-G > GGGGG
+sepia,True,4,4,roate > laden > speak > sepia,--Y-Y > -Y-Y- > GYYY- > GGGGG
+serif,True,3,3,roate > sider > serif,Y---Y > GY-YY > GGGGG
+serum,True,3,3,roate > sider > serum,Y---Y > G--YY > GGGGG
+serve,True,5,5,roate > prise > surge > scree > serve,Y---G > -Y-YG > G-G-G > G-GYG > GGGGG
+setup,True,4,4,roate > islet > fetus > setup,---YY > -Y-YY > -GGGY > GGGGG
+seven,True,4,4,roate > lined > mensh > seven,----Y > --YG- > -GYY- > GGGGG
+sever,True,5,5,roate > sider > super > shrew > sever,Y---Y > G--GG > G--GG > G-YG- > GGGGG
+sewer,True,5,5,roate > sider > super > shrew > sewer,Y---Y > G--GG > G--GG > G-YGY > GGGGG
+shack,True,3,3,roate > slack > shack,--G-- > G-GGG > GGGGG
+shade,True,3,3,roate > shale > shade,--G-G > GGG-G > GGGGG
+shady,True,4,4,roate > slack > swamp > shady,--G-- > G-G-- > G-G-- > GGGGG
+shaft,True,3,3,roate > slant > shaft,--GY- > G-G-G > GGGGG
+shake,True,4,4,roate > shale > shade > shake,--G-G > GGG-G > GGG-G > GGGGG
+shaky,True,3,3,roate > slack > shaky,--G-- > G-G-Y > GGGGG
+shale,True,2,2,roate > shale,--G-G > GGGGG
+shall,True,4,4,roate > slack > shawl > shall,--G-- > GYG-- > GGG-G > GGGGG
+shalt,True,3,3,roate > slant > shalt,--GY- > GYG-G > GGGGG
+shame,True,5,5,roate > shale > shade > shake > shame,--G-G > GGG-G > GGG-G > GGG-G > GGGGG
+shank,True,3,3,roate > slack > shank,--G-- > G-G-G > GGGGG
+shape,True,6,6,roate > shale > shade > shake > shame > shape,--G-G > GGG-G > GGG-G > GGG-G > GGG-G > GGGGG
+shard,True,3,3,roate > darns > shard,Y-G-- > YYY-Y > GGGGG
+share,True,4,4,roate > grace > lears > share,Y-G-G > -YG-G > -YGGY > GGGGG
+shark,True,4,4,roate > darns > sharp > shark,Y-G-- > -YY-Y > GGGG- > GGGGG
+sharp,True,3,3,roate > darns > sharp,Y-G-- > -YY-Y > GGGGG
+shave,False,6,,roate > shale > shade > shake > shame > shape,--G-G > GGG-G > GGG-G > GGG-G > GGG-G > GGG-G
+shawl,True,3,3,roate > slack > shawl,--G-- > GYG-- > GGGGG
+shear,True,3,3,roate > baler > shear,Y-Y-Y > -Y-YG > GGGGG
+sheen,True,4,4,roate > lined > mensh > sheen,----Y > --YG- > -YYYY > GGGGG
+sheep,True,4,4,roate > lined > pechs > sheep,----Y > ---G- > YY-YY > GGGGG
+sheer,True,5,5,roate > sider > super > shrew > sheer,Y---Y > G--GG > G--GG > GGYG- > GGGGG
+sheet,True,5,5,roate > islet > unset > thews > sheet,---YY > -Y-GG > --YGG > YGG-Y > GGGGG
+sheik,True,3,3,roate > lined > sheik,----Y > -Y-Y- > GGGGG
+shelf,True,4,4,roate > lined > welsh > shelf,----Y > Y--Y- > -YYYY > GGGGG
+shell,True,5,5,roate > lined > welsh > shelf > shell,----Y > Y--Y- > -YYYY > GGGG- > GGGGG
+shied,True,3,3,roate > lined > shied,----Y > -Y-GG > GGGGG
+shift,True,4,4,roate > suint > flits > shift,---Y- > G-G-G > Y-GYY > GGGGG
+shine,True,3,3,roate > ligne > shine,----G > -Y-GG > GGGGG
+shiny,True,4,4,roate > sulci > spiny > shiny,----- > G---Y > G-GGG > GGGGG
+shire,True,3,3,roate > prise > shire,Y---G > -YGYG > GGGGG
+shirk,True,3,3,roate > cursi > shirk,Y---- > --YYY > GGGGG
+shirt,True,3,3,roate > spurt > shirt,Y--Y- > G--GG > GGGGG
+shoal,True,3,3,roate > salon > shoal,-YY-- > GYYY- > GGGGG
+shock,True,4,4,roate > lions > pocks > shock,-Y--- > --G-Y > -YYYY > GGGGG
+shone,True,4,4,roate > enols > scone > shone,-Y--G > YYG-Y > G-GGG > GGGGG
+shook,True,4,4,roate > lions > pocks > shook,-Y--- > --G-Y > -Y-YY > GGGGG
+shoot,True,3,3,roate > spout > shoot,-Y-Y- > G-G-G > GGGGG
+shore,True,4,4,roate > prose > score > shore,YY--G > -YGYG > G-GGG > GGGGG
+shorn,True,3,3,roate > orcin > shorn,YY--- > YY--G > GGGGG
+short,True,3,3,roate > stour > short,YY-Y- > GYG-Y > GGGGG
+shout,True,4,4,roate > spout > scout > shout,-Y-Y- > G-GGG > G-GGG > GGGGG
+shove,True,4,4,roate > enols > shope > shove,-Y--G > Y-G-Y > GGG-G > GGGGG
+shown,True,4,4,roate > lions > powns > shown,-Y--- > --GYY > -YYYY > GGGGG
+showy,True,4,4,roate > lions > pocks > showy,-Y--- > --G-Y > -Y--Y > GGGGG
+shrew,True,4,4,roate > sider > screw > shrew,Y---Y > G--GY > G-GGG > GGGGG
+shrub,True,3,3,roate > cursi > shrub,Y---- > -YGY- > GGGGG
+shrug,True,4,4,roate > cursi > shrub > shrug,Y---- > -YGY- > GGGG- > GGGGG
+shuck,True,3,3,roate > sulci > shuck,----- > GY-G- > GGGGG
+shunt,True,3,3,roate > suint > shunt,---Y- > GY-GG > GGGGG
+shush,True,4,4,roate > sulci > spunk > shush,----- > GY--- > G-G-- > GGGGG
+shyly,True,3,3,roate > sulci > shyly,----- > G-Y-- > GGGGG
+siege,True,4,4,roate > ligne > midge > siege,----G > -GY-G > -G-GG > GGGGG
+sieve,True,4,4,roate > ligne > pique > sieve,----G > -G--G > -G--G > GGGGG
+sight,True,3,3,roate > suint > sight,---Y- > G-Y-G > GGGGG
+sigma,True,3,3,roate > layin > sigma,--Y-- > -Y-Y- > GGGGG
+silky,True,3,3,roate > sulci > silky,----- > G-G-Y > GGGGG
+silly,True,4,4,roate > sulci > silky > silly,----- > G-G-Y > GGG-G > GGGGG
+since,True,4,4,roate > ligne > mince > since,----G > -G-YG > -GGGG > GGGGG
+sinew,True,4,4,roate > lined > piney > sinew,----Y > -GGG- > -GGG- > GGGGG
+singe,True,5,5,roate > ligne > binge > hinge > singe,----G > -GYYG > -GGGG > -GGGG > GGGGG
+siren,True,3,3,roate > sider > siren,Y---Y > GG-GY > GGGGG
+sissy,True,4,4,roate > sulci > spiny > sissy,----- > G---Y > G-Y-G > GGGGG
+sixth,True,4,4,roate > unity > filth > sixth,---G- > --YG- > -G-GG > GGGGG
+sixty,True,3,3,roate > unity > sixty,---G- > --YGG > GGGGG
+skate,True,3,3,roate > slate > skate,--GGG > G-GGG > GGGGG
+skier,True,3,3,roate > sider > skier,Y---Y > GY-GG > GGGGG
+skiff,True,5,5,roate > sulci > spiny > whisk > skiff,----- > G---Y > G-G-- > --GYY > GGGGG
+skill,True,4,4,roate > sulci > slink > skill,----- > G-Y-Y > GYG-Y > GGGGG
+skimp,True,4,4,roate > sulci > spiny > skimp,----- > G---Y > GYG-- > GGGGG
+skirt,True,4,4,roate > spurt > shirt > skirt,Y--Y- > G--GG > G-GGG > GGGGG
+skulk,True,4,4,roate > sulci > slunk > skulk,----- > GYY-- > GYG-G > GGGGG
+skull,True,4,4,roate > sulci > slunk > skull,----- > GYY-- > GYG-Y > GGGGG
+skunk,True,4,4,roate > sulci > spunk > skunk,----- > GY--- > G-GGG > GGGGG
+slack,True,2,2,roate > slack,--G-- > GGGGG
+slain,True,3,3,roate > slack > slain,--G-- > GGG-- > GGGGG
+slang,True,4,4,roate > slack > slain > slang,--G-- > GGG-- > GGG-Y > GGGGG
+slant,True,2,2,roate > slant,--GY- > GGGGG
+slash,True,4,4,roate > slack > slain > slash,--G-- > GGG-- > GGG-- > GGGGG
+slate,True,2,2,roate > slate,--GGG > GGGGG
+slave,True,3,3,roate > shale > slave,--G-G > G-GYG > GGGGG
+sleek,True,4,4,roate > lined > plebs > sleek,----Y > Y--G- > -GG-Y > GGGGG
+sleep,True,4,4,roate > lined > plebs > sleep,----Y > Y--G- > YGG-Y > GGGGG
+sleet,True,3,3,roate > islet > sleet,---YY > -YYGG > GGGGG
+slept,True,4,4,roate > islet > spelt > slept,---YY > -YYYG > GYGYG > GGGGG
+slice,True,4,4,roate > ligne > slide > slice,----G > YY--G > GGG-G > GGGGG
+slick,True,3,3,roate > sulci > slick,----- > G-YGY > GGGGG
+slide,True,3,3,roate > ligne > slide,----G > YY--G > GGGGG
+slime,True,5,5,roate > ligne > slide > slice > slime,----G > YY--G > GGG-G > GGG-G > GGGGG
+slimy,True,4,4,roate > sulci > slink > slimy,----- > G-Y-Y > GGG-- > GGGGG
+sling,True,4,4,roate > sulci > slink > sling,----- > G-Y-Y > GGGG- > GGGGG
+slink,True,3,3,roate > sulci > slink,----- > G-Y-Y > GGGGG
+sloop,True,4,4,roate > lions > clops > sloop,-Y--- > Y-G-Y > -GGYY > GGGGG
+slope,True,4,4,roate > enols > close > slope,-Y--G > Y-GYY > -GGYG > GGGGG
+slosh,True,4,4,roate > lions > clops > slosh,-Y--- > Y-G-Y > -GG-Y > GGGGG
+sloth,True,3,3,roate > south > sloth,-Y-G- > GY-GG > GGGGG
+slump,True,4,4,roate > sulci > slunk > slump,----- > GYY-- > GGG-- > GGGGG
+slung,True,4,4,roate > sulci > slunk > slung,----- > GYY-- > GGGG- > GGGGG
+slunk,True,3,3,roate > sulci > slunk,----- > GYY-- > GGGGG
+slurp,True,3,3,roate > cursi > slurp,Y---- > -YYY- > GGGGG
+slush,True,5,5,roate > sulci > slunk > slump > slush,----- > GYY-- > GGG-- > GGG-- > GGGGG
+slyly,True,4,4,roate > sulci > shyly > slyly,----- > G-Y-- > G-GGG > GGGGG
+smack,True,4,4,roate > slack > shack > smack,--G-- > G-GGG > G-GGG > GGGGG
+small,True,5,5,roate > slack > shawl > snail > small,--G-- > GYG-- > G-G-G > G-G-G > GGGGG
+smart,True,3,3,roate > tiars > smart,Y-GY- > Y-GGY > GGGGG
+smash,True,4,4,roate > slack > swamp > smash,--G-- > G-G-- > G-GY- > GGGGG
+smear,True,4,4,roate > baler > shear > smear,Y-Y-Y > -Y-YG > G-GGG > GGGGG
+smell,True,4,4,roate > lined > welsh > smell,----Y > Y--Y- > -YYY- > GGGGG
+smelt,True,4,4,roate > islet > spelt > smelt,---YY > -YYYG > G-GGG > GGGGG
+smile,True,4,4,roate > ligne > slide > smile,----G > YY--G > GYG-G > GGGGG
+smirk,True,4,4,roate > cursi > shirk > smirk,Y---- > --YYY > G-GGG > GGGGG
+smite,True,3,3,roate > suite > smite,---GG > G-GGG > GGGGG
+smith,True,4,4,roate > unity > blitz > smith,---G- > --GG- > --GG- > GGGGG
+smock,True,5,5,roate > lions > pocks > shock > smock,-Y--- > --G-Y > -YYYY > G-GGG > GGGGG
+smoke,True,4,4,roate > enols > shope > smoke,-Y--G > Y-G-Y > G-G-G > GGGGG
+smoky,True,4,4,roate > lions > pocks > smoky,-Y--- > --G-Y > -Y-GY > GGGGG
+smote,True,3,3,roate > quote > smote,-Y-GG > --GGG > GGGGG
+snack,True,5,5,roate > slack > shack > smack > snack,--G-- > G-GGG > G-GGG > G-GGG > GGGGG
+snail,True,4,4,roate > slack > shawl > snail,--G-- > GYG-- > G-G-G > GGGGG
+snake,True,4,4,roate > shale > space > snake,--G-G > G-G-G > G-G-G > GGGGG
+snaky,True,4,4,roate > slack > shaky > snaky,--G-- > G-G-Y > G-GGG > GGGGG
+snare,True,5,5,roate > grace > lears > share > snare,Y-G-G > -YG-G > -YGGY > G-GGG > GGGGG
+snarl,True,3,3,roate > darns > snarl,Y-G-- > -YYYY > GGGGG
+sneak,True,4,4,roate > laden > hyena > sneak,--Y-Y > -Y-YY > --GYY > GGGGG
+sneer,True,6,6,roate > sider > super > shrew > sever > sneer,Y---Y > G--GG > G--GG > G-YG- > GY-GG > GGGGG
+snide,True,3,3,roate > ligne > snide,----G > -Y-YG > GGGGG
+sniff,True,4,4,roate > sulci > spiny > sniff,----- > G---Y > G-GY- > GGGGG
+snipe,True,4,4,roate > ligne > snide > snipe,----G > -Y-YG > GGG-G > GGGGG
+snoop,True,4,4,roate > lions > powns > snoop,-Y--- > --GYY > YY-YY > GGGGG
+snore,True,5,5,roate > prose > score > shore > snore,YY--G > -YGYG > G-GGG > G-GGG > GGGGG
+snort,True,4,4,roate > stour > short > snort,YY-Y- > GYG-Y > G-GGG > GGGGG
+snout,True,5,5,roate > spout > scout > shout > snout,-Y-Y- > G-GGG > G-GGG > G-GGG > GGGGG
+snowy,True,5,5,roate > lions > powns > shown > snowy,-Y--- > --GYY > -YYYY > G-GGY > GGGGG
+snuck,True,4,4,roate > sulci > shuck > snuck,----- > GY-G- > G-GGG > GGGGG
+snuff,True,4,4,roate > sulci > spunk > snuff,----- > GY--- > G-GY- > GGGGG
+soapy,True,3,3,roate > loamy > soapy,-GG-- > -GG-G > GGGGG
+sober,True,3,3,roate > sower > sober,YG--Y > GG-GG > GGGGG
+soggy,True,5,5,roate > oundy > globy > foggy > soggy,-G--- > Y---G > Y-Y-G > -GGGG > GGGGG
+solar,True,4,4,roate > molar > polar > solar,YGY-- > -GGGG > -GGGG > GGGGG
+solid,True,3,3,roate > oundy > solid,-G--- > Y--Y- > GGGGG
+solve,True,3,3,roate > louse > solve,-G--G > YG-YG > GGGGG
+sonar,True,3,3,roate > molar > sonar,YGY-- > -G-GG > GGGGG
+sonic,True,3,3,roate > oundy > sonic,-G--- > Y-G-- > GGGGG
+sooth,True,5,5,roate > youth > month > booth > sooth,-G-G- > -G-GG > -G-GG > -GGGG > GGGGG
+sooty,True,5,5,roate > youth > lofty > booty > sooty,-G-G- > YG-G- > -G-GG > -GGGG > GGGGG
+sorry,True,4,4,roate > drony > lowry > sorry,YG--- > -YY-G > -G-GG > GGGGG
+sound,False,6,,roate > oundy > bound > found > hound > mound,-G--- > YYYY- > -GGGG > -GGGG > -GGGG > -GGGG
+south,True,4,4,roate > youth > mouth > south,-G-G- > -GGGG > -GGGG > GGGGG
+sower,True,2,2,roate > sower,YG--Y > GGGGG
+space,True,3,3,roate > shale > space,--G-G > G-G-G > GGGGG
+spade,True,4,4,roate > shale > space > spade,--G-G > G-G-G > GGG-G > GGGGG
+spank,True,4,4,roate > slack > shank > spank,--G-- > G-G-G > G-GGG > GGGGG
+spare,True,6,6,roate > grace > lears > share > snare > spare,Y-G-G > -YG-G > -YGGY > G-GGG > G-GGG > GGGGG
+spark,True,4,4,roate > darns > sharp > spark,Y-G-- > -YY-Y > G-GGY > GGGGG
+spasm,True,4,4,roate > slack > swamp > spasm,--G-- > G-G-- > G-GYY > GGGGG
+spawn,True,4,4,roate > slack > swamp > spawn,--G-- > G-G-- > GYG-Y > GGGGG
+speak,True,3,3,roate > laden > speak,--Y-Y > -Y-Y- > GGGGG
+spear,True,5,5,roate > baler > shear > smear > spear,Y-Y-Y > -Y-YG > G-GGG > G-GGG > GGGGG
+speck,True,4,4,roate > lined > hecks > speck,----Y > ---Y- > -YYYY > GGGGG
+speed,True,4,4,roate > lined > bused > speed,----Y > ---GG > --YGG > GGGGG
+spell,True,5,5,roate > lined > welsh > smell > spell,----Y > Y--Y- > -YYY- > G-GGG > GGGGG
+spelt,True,3,3,roate > islet > spelt,---YY > -YYYG > GGGGG
+spend,True,3,3,roate > lined > spend,----Y > --YYG > GGGGG
+spent,True,5,5,roate > islet > suent > scent > spent,---YY > -Y-YG > G-GGG > G-GGG > GGGGG
+sperm,True,4,4,roate > sider > serum > sperm,Y---Y > G--YY > GYY-G > GGGGG
+spice,True,3,3,roate > ligne > spice,----G > -Y--G > GGGGG
+spicy,True,3,3,roate > sulci > spicy,----- > G--GY > GGGGG
+spied,True,4,4,roate > lined > shied > spied,----Y > -Y-GG > G-GGG > GGGGG
+spiel,True,4,4,roate > lined > impel > spiel,----Y > YY-G- > Y-YGG > GGGGG
+spike,True,4,4,roate > ligne > spice > spike,----G > -Y--G > GGG-G > GGGGG
+spiky,True,4,4,roate > sulci > spiny > spiky,----- > G---Y > GGG-G > GGGGG
+spill,True,4,4,roate > sulci > slink > spill,----- > G-Y-Y > GYG-- > GGGGG
+spilt,True,4,4,roate > suint > flits > spilt,---Y- > G-G-G > -YGYY > GGGGG
+spine,True,4,4,roate > ligne > shine > spine,----G > -Y-GG > G-GGG > GGGGG
+spiny,True,3,3,roate > sulci > spiny,----- > G---Y > GGGGG
+spire,True,3,3,roate > prise > spire,Y---G > YYGYG > GGGGG
+spite,True,4,4,roate > suite > smite > spite,---GG > G-GGG > G-GGG > GGGGG
+splat,True,4,4,roate > tuina > patch > splat,--YY- > Y---Y > YYY-- > GGGGG
+split,True,4,4,roate > suint > sight > split,---Y- > G-Y-G > GY--G > GGGGG
+spoil,True,3,3,roate > lions > spoil,-Y--- > YYG-Y > GGGGG
+spoke,True,4,4,roate > enols > shope > spoke,-Y--G > Y-G-Y > G-GYG > GGGGG
+spoof,True,4,4,roate > lions > pocks > spoof,-Y--- > --G-Y > YY--Y > GGGGG
+spook,True,4,4,roate > lions > pocks > spook,-Y--- > --G-Y > YY-YY > GGGGG
+spool,True,4,4,roate > lions > clops > spool,-Y--- > Y-G-Y > -YGYY > GGGGG
+spoon,True,5,5,roate > lions > powns > snoop > spoon,-Y--- > --GYY > YY-YY > GYGGY > GGGGG
+spore,True,3,3,roate > prose > spore,YY--G > YYGYG > GGGGG
+sport,True,5,5,roate > stour > short > snort > sport,YY-Y- > GYG-Y > G-GGG > G-GGG > GGGGG
+spout,True,2,2,roate > spout,-Y-Y- > GGGGG
+spray,True,3,3,roate > hairy > spray,Y-Y-- > -Y-YG > GGGGG
+spree,True,3,3,roate > prise > spree,Y---G > YY-YG > GGGGG
+sprig,True,3,3,roate > cursi > sprig,Y---- > --GYY > GGGGG
+spunk,True,3,3,roate > sulci > spunk,----- > GY--- > GGGGG
+spurn,True,4,4,roate > cursi > slurp > spurn,Y---- > -YYY- > G-GGY > GGGGG
+spurt,True,2,2,roate > spurt,Y--Y- > GGGGG
+squad,True,4,4,roate > layin > scuba > squad,--Y-- > -Y--- > G-G-Y > GGGGG
+squat,True,4,4,roate > tuina > dault > squat,--YY- > YY--Y > -YG-G > GGGGG
+squib,True,3,3,roate > sulci > squib,----- > GY--Y > GGGGG
+stack,True,3,3,roate > slant > stack,--GY- > G-G-Y > GGGGG
+staff,False,6,,roate > slant > stack > staid > stamp > shaft,--GY- > G-G-Y > GGG-- > GGG-- > GGG-- > G-GGY
+stage,True,2,2,roate > stage,--GYG > GGGGG
+staid,True,4,4,roate > slant > stack > staid,--GY- > G-G-Y > GGG-- > GGGGG
+stain,True,3,3,roate > slant > stain,--GY- > G-GYY > GGGGG
+stair,True,3,3,roate > tiars > stair,Y-GY- > YYGYY > GGGGG
+stake,True,3,3,roate > stage > stake,--GYG > GGG-G > GGGGG
+stale,True,4,4,roate > stage > stake > stale,--GYG > GGG-G > GGG-G > GGGGG
+stalk,True,3,3,roate > slant > stalk,--GY- > GYG-Y > GGGGG
+stall,True,4,4,roate > slant > stalk > stall,--GY- > GYG-Y > GGGG- > GGGGG
+stamp,True,5,5,roate > slant > stack > staid > stamp,--GY- > G-G-Y > GGG-- > GGG-- > GGGGG
+stand,True,3,3,roate > slant > stand,--GY- > G-GGY > GGGGG
+stank,True,4,4,roate > slant > stand > stank,--GY- > G-GGY > GGGG- > GGGGG
+stare,True,3,3,roate > trace > stare,Y-GYG > YYG-G > GGGGG
+stark,True,4,4,roate > tiars > smart > stark,Y-GY- > Y-GGY > G-GGY > GGGGG
+start,True,4,4,roate > tiars > smart > start,Y-GY- > Y-GGY > G-GGG > GGGGG
+stash,False,6,,roate > slant > stack > staid > stamp > shaft,--GY- > G-G-Y > GGG-- > GGG-- > GGG-- > GYG-Y
+state,True,4,4,roate > slate > skate > state,--GGG > G-GGG > G-GGG > GGGGG
+stave,True,5,5,roate > stage > stake > stale > stave,--GYG > GGG-G > GGG-G > GGG-G > GGGGG
+stead,True,3,3,roate > steal > stead,--YYY > GGGG- > GGGGG
+steak,True,4,4,roate > steal > stead > steak,--YYY > GGGG- > GGGG- > GGGGG
+steal,True,2,2,roate > steal,--YYY > GGGGG
+steam,True,5,5,roate > steal > stead > steak > steam,--YYY > GGGG- > GGGG- > GGGG- > GGGGG
+steed,True,3,3,roate > islet > steed,---YY > -Y-GY > GGGGG
+steel,True,3,3,roate > islet > steel,---YY > -YYGY > GGGGG
+steep,True,4,4,roate > islet > steed > steep,---YY > -Y-GY > GGGG- > GGGGG
+steer,True,5,5,roate > inter > tuber > tehrs > steer,Y--YY > --YGG > Y--GG > YY-YY > GGGGG
+stein,True,3,3,roate > islet > stein,---YY > YY-YY > GGGGG
+stern,True,3,3,roate > inter > stern,Y--YY > -YYYY > GGGGG
+stick,True,3,3,roate > suint > stick,---Y- > G-G-Y > GGGGG
+stiff,True,5,5,roate > suint > stick > flits > stiff,---Y- > G-G-Y > GGG-- > Y-GYY > GGGGG
+still,True,5,5,roate > suint > stick > flits > still,---Y- > G-G-Y > GGG-- > -YGYY > GGGGG
+stilt,True,5,5,roate > suint > flits > spilt > stilt,---Y- > G-G-G > -YGYY > G-GGG > GGGGG
+sting,True,3,3,roate > suint > sting,---Y- > G-GGY > GGGGG
+stink,True,4,4,roate > suint > sting > stink,---Y- > G-GGY > GGGG- > GGGGG
+stint,True,3,3,roate > suint > stint,---Y- > G-GGG > GGGGG
+stock,True,3,3,roate > spout > stock,-Y-Y- > G-G-Y > GGGGG
+stoic,True,4,4,roate > spout > stock > stoic,-Y-Y- > G-G-Y > GGGY- > GGGGG
+stoke,True,2,2,roate > stoke,-Y-YG > GGGGG
+stole,True,3,3,roate > stoke > stole,-Y-YG > GGG-G > GGGGG
+stomp,True,3,3,roate > spout > stomp,-Y-Y- > GYG-Y > GGGGG
+stone,True,4,4,roate > stoke > stole > stone,-Y-YG > GGG-G > GGG-G > GGGGG
+stony,True,4,4,roate > spout > stock > stony,-Y-Y- > G-G-Y > GGG-- > GGGGG
+stood,True,6,6,roate > spout > stock > stony > dolts > stood,-Y-Y- > G-G-Y > GGG-- > GGG-- > YY-YY > GGGGG
+stool,True,6,6,roate > spout > stock > stony > dolts > stool,-Y-Y- > G-G-Y > GGG-- > GGG-- > -YYYY > GGGGG
+stoop,True,4,4,roate > spout > stomp > stoop,-Y-Y- > GYG-Y > GGG-G > GGGGG
+store,True,3,3,roate > trope > store,YY-YG > YYG-G > GGGGG
+stork,True,3,3,roate > stour > stork,YY-Y- > GGG-Y > GGGGG
+storm,True,4,4,roate > stour > stork > storm,YY-Y- > GGG-Y > GGGG- > GGGGG
+story,True,5,5,roate > stour > stork > storm > story,YY-Y- > GGG-Y > GGGG- > GGGG- > GGGGG
+stout,True,6,6,roate > spout > scout > shout > snout > stout,-Y-Y- > G-GGG > G-GGG > G-GGG > G-GGG > GGGGG
+stove,True,5,5,roate > stoke > stole > stone > stove,-Y-YG > GGG-G > GGG-G > GGG-G > GGGGG
+strap,True,3,3,roate > stray > strap,Y-YY- > GGGG- > GGGGG
+straw,True,4,4,roate > stray > strap > straw,Y-YY- > GGGG- > GGGG- > GGGGG
+stray,True,2,2,roate > stray,Y-YY- > GGGGG
+strip,True,3,3,roate > spurt > strip,Y--Y- > GY-YY > GGGGG
+strut,True,3,3,roate > spurt > strut,Y--Y- > G-YYG > GGGGG
+stuck,True,3,3,roate > suint > stuck,---Y- > GY--Y > GGGGG
+study,True,4,4,roate > suint > stuck > study,---Y- > GY--Y > GGG-- > GGGGG
+stuff,True,6,6,roate > suint > stuck > study > stump > stuff,---Y- > GY--Y > GGG-- > GGG-- > GGG-- > GGGGG
+stump,True,5,5,roate > suint > stuck > study > stump,---Y- > GY--Y > GGG-- > GGG-- > GGGGG
+stung,True,3,3,roate > suint > stung,---Y- > GY-GY > GGGGG
+stunk,True,4,4,roate > suint > stung > stunk,---Y- > GY-GY > GGGG- > GGGGG
+stunt,True,4,4,roate > suint > shunt > stunt,---Y- > GY-GG > G-GGG > GGGGG
+style,True,3,3,roate > tuile > style,---YG > Y--GG > GGGGG
+suave,True,5,5,roate > shale > space > snake > suave,--G-G > G-G-G > G-G-G > G-G-G > GGGGG
+sugar,True,3,3,roate > hairy > sugar,Y-Y-- > -Y-Y- > GGGGG
+suing,True,3,3,roate > sulci > suing,----- > GG--Y > GGGGG
+suite,True,2,2,roate > suite,---GG > GGGGG
+sulky,True,3,3,roate > sulci > sulky,----- > GGG-- > GGGGG
+sully,True,4,4,roate > sulci > sulky > sully,----- > GGG-- > GGG-G > GGGGG
+sumac,True,4,4,roate > layin > scuba > sumac,--Y-- > -Y--- > GYY-Y > GGGGG
+sunny,True,3,3,roate > sulci > sunny,----- > GG--- > GGGGG
+super,True,3,3,roate > sider > super,Y---Y > G--GG > GGGGG
+surer,True,4,4,roate > sider > super > surer,Y---Y > G--GG > GG-GG > GGGGG
+surge,True,3,3,roate > prise > surge,Y---G > -Y-YG > GGGGG
+surly,True,3,3,roate > cursi > surly,Y---- > -GGY- > GGGGG
+sushi,True,3,3,roate > sulci > sushi,----- > GG--G > GGGGG
+swami,True,4,4,roate > slack > swamp > swami,--G-- > G-G-- > GGGG- > GGGGG
+swamp,True,3,3,roate > slack > swamp,--G-- > G-G-- > GGGGG
+swarm,True,5,5,roate > darns > sharp > scarf > swarm,Y-G-- > -YY-Y > G-GG- > G-GG- > GGGGG
+swash,True,4,4,roate > slack > swamp > swash,--G-- > G-G-- > GGG-- > GGGGG
+swath,True,2,2,roate > swath,--GG- > GGGGG
+swear,True,6,6,roate > baler > shear > smear > spear > swear,Y-Y-Y > -Y-YG > G-GGG > G-GGG > G-GGG > GGGGG
+sweat,True,3,3,roate > steal > sweat,--YYY > GYGG- > GGGGG
+sweep,True,4,4,roate > lined > pechs > sweep,----Y > ---G- > YY--Y > GGGGG
+sweet,True,5,5,roate > islet > unset > thews > sweet,---YY > -Y-GG > --YGG > Y-GYY > GGGGG
+swell,True,4,4,roate > lined > welsh > swell,----Y > Y--Y- > YYYY- > GGGGG
+swept,True,4,4,roate > islet > suent > swept,---YY > -Y-YG > G-G-G > GGGGG
+swift,True,5,5,roate > suint > flits > shift > swift,---Y- > G-G-G > Y-GYY > G-GGG > GGGGG
+swill,True,5,5,roate > sulci > slink > spill > swill,----- > G-Y-Y > GYG-- > G-GGG > GGGGG
+swine,True,5,5,roate > ligne > shine > spine > swine,----G > -Y-GG > G-GGG > G-GGG > GGGGG
+swing,True,4,4,roate > sulci > spiny > swing,----- > G---Y > G-GG- > GGGGG
+swirl,True,4,4,roate > cursi > shirk > swirl,Y---- > --YYY > G-GG- > GGGGG
+swish,True,5,5,roate > sulci > spiny > whisk > swish,----- > G---Y > G-G-- > YYGG- > GGGGG
+swoon,True,5,5,roate > lions > powns > shown > swoon,-Y--- > --GYY > -YYYY > G-GYG > GGGGG
+swoop,True,5,5,roate > lions > pocks > spoof > swoop,-Y--- > --G-Y > YY--Y > GYGG- > GGGGG
+sword,True,4,4,roate > orcin > flour > sword,YY--- > YY--- > --G-Y > GGGGG
+swore,True,6,6,roate > prose > score > shore > snore > swore,YY--G > -YGYG > G-GGG > G-GGG > G-GGG > GGGGG
+sworn,True,4,4,roate > orcin > shorn > sworn,YY--- > YY--G > G-GGG > GGGGG
+swung,True,4,4,roate > sulci > spunk > swung,----- > GY--- > G-GG- > GGGGG
+synod,True,3,3,roate > lions > synod,-Y--- > --YYY > GGGGG
+syrup,True,4,4,roate > cursi > shrub > syrup,Y---- > -YGY- > G-GG- > GGGGG
+tabby,True,5,5,roate > tuina > tacky > fatly > tabby,--YY- > G---Y > GG--G > -GY-G > GGGGG
+table,True,3,3,roate > bathe > table,--YYG > YGY-G > GGGGG
+taboo,True,3,3,roate > bloat > taboo,-YYY- > Y-YYY > GGGGG
+tacit,True,4,4,roate > tuina > tidal > tacit,--YY- > G-Y-Y > GY-Y- > GGGGG
+tacky,True,3,3,roate > tuina > tacky,--YY- > G---Y > GGGGG
+taffy,True,5,5,roate > tuina > tacky > fatly > taffy,--YY- > G---Y > GG--G > YGY-G > GGGGG
+taint,True,3,3,roate > tuina > taint,--YY- > G-GGY > GGGGG
+taken,True,4,4,roate > steal > enact > taken,--YYY > -YYY- > YYY-Y > GGGGG
+taker,True,3,3,roate > later > taker,Y-YYY > -GYGG > GGGGG
+tally,True,5,5,roate > tuina > tacky > fatly > tally,--YY- > G---Y > GG--G > -GYGG > GGGGG
+talon,True,3,3,roate > bloat > talon,-YYY- > -YYYY > GGGGG
+tamer,True,4,4,roate > later > taker > tamer,Y-YYY > -GYGG > GG-GG > GGGGG
+tango,True,4,4,roate > bloat > patio > tango,-YYY- > --YYY > -GY-G > GGGGG
+tangy,True,3,3,roate > tuina > tangy,--YY- > G--YY > GGGGG
+taper,True,5,5,roate > later > taker > tamer > taper,Y-YYY > -GYGG > GG-GG > GG-GG > GGGGG
+tapir,True,3,3,roate > stray > tapir,Y-YY- > -YYY- > GGGGG
+tardy,True,3,3,roate > stray > tardy,Y-YY- > -YGYG > GGGGG
+tarot,True,3,3,roate > abort > tarot,YYYY- > Y-YYG > GGGGG
+taste,False,6,,roate > saute > baste > caste > haste > paste,--YGG > YG-GG > -GGGG > -GGGG > -GGGG > -GGGG
+tasty,True,5,5,roate > pasty > hasty > nasty > tasty,--YG- > -GGGG > -GGGG > -GGGG > GGGGG
+tatty,True,6,6,roate > pasty > batty > catty > fatty > tatty,--YG- > -G-GG > -GGGG > -GGGG > -GGGG > GGGGG
+taunt,True,3,3,roate > tuina > taunt,--YY- > GY-GY > GGGGG
+tawny,True,3,3,roate > tuina > tawny,--YY- > G--GY > GGGGG
+teach,True,3,3,roate > least > teach,--GYY > -GG-Y > GGGGG
+teary,True,3,3,roate > heart > teary,Y-GYY > -GGGY > GGGGG
+tease,True,3,3,roate > stage > tease,--GYG > YYG-G > GGGGG
+teddy,True,4,4,roate > islet > fetch > teddy,---YY > ---YY > -GY-- > GGGGG
+teeth,True,4,4,roate > pesty > tenth > teeth,---GY > -G-G- > GG-GG > GGGGG
+tempo,True,3,3,roate > detox > tempo,-Y-YY > -GYY- > GGGGG
+tenet,True,4,4,roate > islet > unmet > tenet,---YY > ---GG > -Y-GG > GGGGG
+tenor,True,3,3,roate > outer > tenor,YY-YY > Y-YYG > GGGGG
+tense,True,4,4,roate > tuile > meths > tense,---YG > G---G > -GY-Y > GGGGG
+tenth,True,3,3,roate > pesty > tenth,---GY > -G-G- > GGGGG
+tepee,True,4,4,roate > tuile > meths > tepee,---YG > G---G > -GY-- > GGGGG
+tepid,True,4,4,roate > islet > fetid > tepid,---YY > Y--YY > -GYGG > GGGGG
+terra,True,4,4,roate > later > great > terra,Y-YYY > -YYYY > -YYYY > GGGGG
+terse,True,4,4,roate > trice > tehrs > terse,Y--YG > GY--G > GG-YY > GGGGG
+testy,True,4,4,roate > pesty > zesty > testy,---GY > -GGGG > -GGGG > GGGGG
+thank,True,3,3,roate > slant > thank,--GY- > --GGY > GGGGG
+theft,True,5,5,roate > islet > debut > fecht > theft,---YY > ---YG > -Y--G > YY-YG > GGGGG
+their,True,3,3,roate > inter > their,Y--YY > Y-YYG > GGGGG
+theme,True,5,5,roate > tuile > meths > thyme > theme,---YG > G---G > YYYY- > GG-GG > GGGGG
+there,True,4,4,roate > trice > tehrs > there,Y--YG > GY--G > GYYG- > GGGGG
+these,True,4,4,roate > tuile > meths > these,---YG > G---G > -YYYY > GGGGG
+theta,True,3,3,roate > delta > theta,--YGY > -Y-GG > GGGGG
+thick,True,3,3,roate > suint > thick,---Y- > --G-Y > GGGGG
+thief,True,3,3,roate > islet > thief,---YY > Y--GY > GGGGG
+thigh,True,4,4,roate > suint > thick > thigh,---Y- > --G-Y > GGG-- > GGGGG
+thing,True,3,3,roate > suint > thing,---Y- > --GGY > GGGGG
+think,True,4,4,roate > suint > thing > think,---Y- > --GGY > GGGG- > GGGGG
+third,True,3,3,roate > spurt > third,Y--Y- > ---GY > GGGGG
+thong,True,3,3,roate > spout > thong,-Y-Y- > --G-Y > GGGGG
+thorn,True,4,4,roate > stour > front > thorn,YY-Y- > -YG-Y > -YGYY > GGGGG
+those,True,3,3,roate > stoke > those,-Y-YG > YYG-G > GGGGG
+three,True,4,4,roate > trice > tehrs > three,Y--YG > GY--G > GYYY- > GGGGG
+threw,True,4,4,roate > inter > egret > threw,Y--YY > --YGY > --GGY > GGGGG
+throb,True,3,3,roate > stour > throb,YY-Y- > -YY-Y > GGGGG
+throw,True,4,4,roate > stour > throb > throw,YY-Y- > -YY-Y > GGGG- > GGGGG
+thrum,True,3,3,roate > spurt > thrum,Y--Y- > --YYY > GGGGG
+thumb,True,3,3,roate > suint > thumb,---Y- > -Y--Y > GGGGG
+thump,True,4,4,roate > suint > thumb > thump,---Y- > -Y--Y > GGGG- > GGGGG
+thyme,True,4,4,roate > tuile > meths > thyme,---YG > G---G > YYYY- > GGGGG
+tiara,True,3,3,roate > tiars > tiara,Y-GY- > GGGG- > GGGGG
+tibia,True,3,3,roate > tuina > tibia,--YY- > G-Y-G > GGGGG
+tidal,True,3,3,roate > tuina > tidal,--YY- > G-Y-Y > GGGGG
+tiger,True,3,3,roate > inter > tiger,Y--YY > Y-YGG > GGGGG
+tight,False,6,,roate > suint > light > fight > might > wight,---Y- > --Y-G > -GGGG > -GGGG > -GGGG > -GGGG
+tilde,True,3,3,roate > tuile > tilde,---YG > G-YYG > GGGGG
+timer,True,4,4,roate > inter > tiger > timer,Y--YY > Y-YGG > GG-GG > GGGGG
+timid,True,4,4,roate > suint > pitch > timid,---Y- > --Y-Y > -GY-- > GGGGG
+tipsy,True,3,3,roate > suint > tipsy,---Y- > Y-Y-Y > GGGGG
+titan,True,3,3,roate > tuina > titan,--YY- > G-YYY > GGGGG
+tithe,True,3,3,roate > tuile > tithe,---YG > G-Y-G > GGGGG
+title,True,3,3,roate > tuile > title,---YG > G-YGG > GGGGG
+toast,True,4,4,roate > boast > coast > toast,-GGY- > -GGGG > -GGGG > GGGGG
+today,True,3,3,roate > tonal > today,-GYY- > GG-G- > GGGGG
+toddy,True,4,4,roate > tonic > tough > toddy,-G-Y- > GG--- > GG--- > GGGGG
+token,True,4,4,roate > motel > covet > token,-G-YY > -GYG- > -G-GY > GGGGG
+tonal,True,2,2,roate > tonal,-GYY- > GGGGG
+tonga,True,3,3,roate > tonal > tonga,-GYY- > GGGY- > GGGGG
+tonic,True,2,2,roate > tonic,-G-Y- > GGGGG
+tooth,True,6,6,roate > youth > month > booth > sooth > tooth,-G-G- > -G-GG > -G-GG > -GGGG > -GGGG > GGGGG
+topaz,True,4,4,roate > tonal > today > topaz,-GYY- > GG-G- > GG-G- > GGGGG
+topic,True,3,3,roate > tonic > topic,-G-Y- > GG-GG > GGGGG
+torch,True,3,3,roate > torus > torch,YG-Y- > GGG-- > GGGGG
+torso,True,3,3,roate > torus > torso,YG-Y- > GGG-Y > GGGGG
+torus,True,2,2,roate > torus,YG-Y- > GGGGG
+total,True,3,3,roate > tonal > total,-GYY- > GG-GG > GGGGG
+totem,True,3,3,roate > motel > totem,-G-YY > YGGG- > GGGGG
+touch,True,3,3,roate > tonic > touch,-G-Y- > GG--Y > GGGGG
+tough,True,3,3,roate > tonic > tough,-G-Y- > GG--- > GGGGG
+towel,True,3,3,roate > motel > towel,-G-YY > -GYGG > GGGGG
+tower,True,2,2,roate > tower,YG-YY > GGGGG
+toxic,True,4,4,roate > tonic > topic > toxic,-G-Y- > GG-GG > GG-GG > GGGGG
+toxin,True,3,3,roate > tonic > toxin,-G-Y- > GGYG- > GGGGG
+trace,True,2,2,roate > trace,Y-GYG > GGGGG
+track,True,3,3,roate > tiars > track,Y-GY- > G-GY- > GGGGG
+tract,True,4,4,roate > tiars > track > tract,Y-GY- > G-GY- > GGGG- > GGGGG
+trade,True,3,3,roate > trace > trade,Y-GYG > GGG-G > GGGGG
+trail,True,3,3,roate > tiars > trail,Y-GY- > GYGY- > GGGGG
+train,True,4,4,roate > tiars > trail > train,Y-GY- > GYGY- > GGGG- > GGGGG
+trait,True,5,5,roate > tiars > trail > train > trait,Y-GY- > GYGY- > GGGG- > GGGG- > GGGGG
+tramp,True,4,4,roate > tiars > track > tramp,Y-GY- > G-GY- > GGG-- > GGGGG
+trash,True,3,3,roate > tiars > trash,Y-GY- > G-GYY > GGGGG
+trawl,True,5,5,roate > tiars > track > tramp > trawl,Y-GY- > G-GY- > GGG-- > GGG-- > GGGGG
+tread,True,4,4,roate > later > great > tread,Y-YYY > -YYYY > -GGGY > GGGGG
+treat,True,4,4,roate > later > great > treat,Y-YYY > -YYYY > -GGGG > GGGGG
+trend,True,4,4,roate > inter > stern > trend,Y--YY > -YYYY > -YGYY > GGGGG
+triad,True,4,4,roate > stray > trial > triad,Y-YY- > -YYG- > GGGG- > GGGGG
+trial,True,3,3,roate > stray > trial,Y-YY- > -YYG- > GGGGG
+tribe,True,3,3,roate > trice > tribe,Y--YG > GGG-G > GGGGG
+trice,True,2,2,roate > trice,Y--YG > GGGGG
+trick,True,3,3,roate > spurt > trick,Y--Y- > ---YY > GGGGG
+tried,True,3,3,roate > inter > tried,Y--YY > Y-YGY > GGGGG
+tripe,True,4,4,roate > trice > tribe > tripe,Y--YG > GGG-G > GGG-G > GGGGG
+trite,True,3,3,roate > write > trite,Y--GG > -GGGG > GGGGG
+troll,True,4,4,roate > stour > front > troll,YY-Y- > -YG-Y > -GG-Y > GGGGG
+troop,True,5,5,roate > stour > front > troll > troop,YY-Y- > -YG-Y > -GG-Y > GGG-- > GGGGG
+trope,True,2,2,roate > trope,YY-YG > GGGGG
+trout,True,4,4,roate > stour > grout > trout,YY-Y- > -YGGY > -GGGG > GGGGG
+trove,True,3,3,roate > trope > trove,YY-YG > GGG-G > GGGGG
+truce,True,3,3,roate > trice > truce,Y--YG > GG-GG > GGGGG
+truck,True,3,3,roate > spurt > truck,Y--Y- > --GYY > GGGGG
+truer,True,4,4,roate > inter > tuber > truer,Y--YY > --YGG > GY-GG > GGGGG
+truly,True,4,4,roate > spurt > truck > truly,Y--Y- > --GYY > GGG-- > GGGGG
+trump,True,3,3,roate > spurt > trump,Y--Y- > -YGYY > GGGGG
+trunk,True,4,4,roate > spurt > truck > trunk,Y--Y- > --GYY > GGG-G > GGGGG
+truss,True,3,3,roate > spurt > truss,Y--Y- > Y-GYY > GGGGG
+trust,True,4,4,roate > spurt > crust > trust,Y--Y- > Y-GYG > -GGGG > GGGGG
+truth,True,3,3,roate > birth > truth,Y--G- > --YGG > GGGGG
+tryst,True,4,4,roate > spurt > wrist > tryst,Y--Y- > Y--YG > -G-GG > GGGGG
+tubal,True,3,3,roate > tuina > tubal,--YY- > GG--Y > GGGGG
+tuber,True,3,3,roate > inter > tuber,Y--YY > --YGG > GGGGG
+tulip,True,3,3,roate > suint > tulip,---Y- > -GY-Y > GGGGG
+tulle,True,3,3,roate > tuile > tulle,---YG > GG-GG > GGGGG
+tumor,True,3,3,roate > stour > tumor,YY-Y- > -YYYG > GGGGG
+tunic,True,3,3,roate > suint > tunic,---Y- > -GYYY > GGGGG
+turbo,True,3,3,roate > stour > turbo,YY-Y- > -YYYY > GGGGG
+tutor,True,4,4,roate > stour > tumor > tutor,YY-Y- > -YYYG > GG-GG > GGGGG
+twang,True,4,4,roate > slant > thank > twang,--GY- > --GGY > G-GG- > GGGGG
+tweak,True,4,4,roate > steal > wheat > tweak,--YYY > -YGG- > Y-GGY > GGGGG
+tweed,True,3,3,roate > islet > tweed,---YY > ---GY > GGGGG
+tweet,True,5,5,roate > islet > unmet > beget > tweet,---YY > ---GG > ---GG > -Y-GG > GGGGG
+twice,True,3,3,roate > tuile > twice,---YG > G-G-G > GGGGG
+twine,True,4,4,roate > tuile > twice > twine,---YG > G-G-G > GGG-G > GGGGG
+twirl,True,4,4,roate > spurt > third > twirl,Y--Y- > ---GY > G-GG- > GGGGG
+twist,True,3,3,roate > suint > twist,---Y- > Y-G-G > GGGGG
+twixt,True,3,3,roate > suint > twixt,---Y- > --G-G > GGGGG
+tying,True,4,4,roate > suint > thing > tying,---Y- > --GGY > G-GGG > GGGGG
+udder,True,4,4,roate > sider > under > udder,Y---Y > --GGG > G-GGG > GGGGG
+ulcer,True,4,4,roate > sider > bluer > ulcer,Y---Y > ---GG > -GYGG > GGGGG
+ultra,True,4,4,roate > stray > tapir > ultra,Y-YY- > -YYY- > YY--Y > GGGGG
+umbra,True,3,3,roate > hairy > umbra,Y-Y-- > -Y-G- > GGGGG
+uncle,True,3,3,roate > ligne > uncle,----G > Y--YG > GGGGG
+uncut,True,3,3,roate > suint > uncut,---Y- > -Y-YG > GGGGG
+under,True,3,3,roate > sider > under,Y---Y > --GGG > GGGGG
+undid,True,4,4,roate > sulci > unzip > undid,----- > -Y--Y > GG-G- > GGGGG
+undue,True,4,4,roate > ligne > dunce > undue,----G > ---YG > YYY-G > GGGGG
+unfed,True,3,3,roate > lined > unfed,----Y > --YGG > GGGGG
+unfit,True,3,3,roate > suint > unfit,---Y- > -YYYG > GGGGG
+unify,True,4,4,roate > sulci > unzip > unify,----- > -Y--Y > GG-Y- > GGGGG
+union,True,4,4,roate > lions > inbox > union,-Y--- > -YYY- > YG-G- > GGGGG
+unite,True,3,3,roate > suite > unite,---GG > -YGGG > GGGGG
+unity,True,2,2,roate > unity,---G- > GGGGG
+unlit,True,4,4,roate > suint > unfit > unlit,---Y- > -YYYG > GG-GG > GGGGG
+unmet,True,3,3,roate > islet > unmet,---YY > ---GG > GGGGG
+unset,True,3,3,roate > islet > unset,---YY > -Y-GG > GGGGG
+untie,True,3,3,roate > tuile > untie,---YG > YYY-G > GGGGG
+until,True,3,3,roate > suint > until,---Y- > -YYYY > GGGGG
+unwed,True,4,4,roate > lined > unfed > unwed,----Y > --YGG > GG-GG > GGGGG
+unzip,True,3,3,roate > sulci > unzip,----- > -Y--Y > GGGGG
+upper,True,5,5,roate > sider > bluer > purer > upper,Y---Y > ---GG > --YGG > YY-GG > GGGGG
+upset,True,4,4,roate > islet > unset > upset,---YY > -Y-GG > G-GGG > GGGGG
+urban,True,4,4,roate > hairy > sugar > urban,Y-Y-- > -Y-Y- > -Y-GY > GGGGG
+urine,True,4,4,roate > prise > brine > urine,Y---G > -GG-G > -GGGG > GGGGG
+usage,True,3,3,roate > shale > usage,--G-G > Y-G-G > GGGGG
+usher,True,3,3,roate > sider > usher,Y---Y > Y--GG > GGGGG
+using,True,4,4,roate > sulci > minus > using,----- > YY--Y > -YYYY > GGGGG
+usual,True,4,4,roate > layin > ampul > usual,--Y-- > YY--- > Y--YG > GGGGG
+usurp,True,4,4,roate > cursi > slurp > usurp,Y---- > -YYY- > Y-GGG > GGGGG
+utile,True,3,3,roate > tuile > utile,---YG > YYGGG > GGGGG
+utter,True,4,4,roate > inter > muter > utter,Y--YY > --GGG > -YGGG > GGGGG
+vague,True,3,3,roate > salue > vague,--Y-G > -G-GG > GGGGG
+valet,True,3,3,roate > steal > valet,--YYY > -YYYY > GGGGG
+valid,True,4,4,roate > layin > cavil > valid,--Y-- > YG-G- > -GYGY > GGGGG
+valor,True,3,3,roate > manor > valor,YYY-- > -G-GG > GGGGG
+value,True,3,3,roate > salue > value,--Y-G > -GGGG > GGGGG
+valve,True,4,4,roate > salue > halve > valve,--Y-G > -GG-G > -GGGG > GGGGG
+vapid,True,4,4,roate > layin > camis > vapid,--Y-- > -G-G- > -G-G- > GGGGG
+vapor,True,4,4,roate > manor > valor > vapor,YYY-- > -G-GG > GG-GG > GGGGG
+vault,True,5,5,roate > tuina > dault > fault > vault,--YY- > YY--Y > -GGGG > -GGGG > GGGGG
+vaunt,False,6,,roate > tuina > daunt > gaunt > haunt > jaunt,--YY- > YY-GY > -GGGG > -GGGG > -GGGG > -GGGG
+vegan,True,4,4,roate > laden > began > vegan,--Y-Y > -Y-YG > -GGGG > GGGGG
+venom,True,4,4,roate > olden > envoy > venom,-Y--Y > Y--YY > YYYG- > GGGGG
+venue,True,4,4,roate > ligne > dunce > venue,----G > ---YG > -YG-G > GGGGG
+verge,True,3,3,roate > prise > verge,Y---G > -Y--G > GGGGG
+verse,True,4,4,roate > prise > curse > verse,Y---G > -Y-GG > --GGG > GGGGG
+verso,True,4,4,roate > coder > heron > verso,YY--Y > -Y-YY > -GGY- > GGGGG
+verve,True,4,4,roate > prise > verge > verve,Y---G > -Y--G > GGG-G > GGGGG
+vicar,True,3,3,roate > hairy > vicar,Y-Y-- > -YYY- > GGGGG
+video,True,3,3,roate > olden > video,-Y--Y > Y-GG- > GGGGG
+vigil,True,4,4,roate > sulci > lindy > vigil,----- > --Y-Y > YG--- > GGGGG
+vigor,True,3,3,roate > orcin > vigor,YY--- > YY-Y- > GGGGG
+villa,True,4,4,roate > layin > clavi > villa,--Y-- > YY-Y- > -YYYY > GGGGG
+vinyl,True,4,4,roate > sulci > lindy > vinyl,----- > --Y-Y > YGG-Y > GGGGG
+viola,True,5,5,roate > salon > afoul > cloak > viola,-YY-- > -YYY- > Y-G-Y > -YGY- > GGGGG
+viper,True,4,4,roate > sider > finer > viper,Y---Y > -G-GG > -G-GG > GGGGG
+viral,True,4,4,roate > hairy > vicar > viral,Y-Y-- > -YYY- > GG-GY > GGGGG
+virus,True,3,3,roate > cursi > virus,Y---- > -YGYY > GGGGG
+visit,True,4,4,roate > suint > midst > visit,---Y- > Y-Y-G > -G-YG > GGGGG
+visor,True,4,4,roate > orcin > vigor > visor,YY--- > YY-Y- > GG-GG > GGGGG
+vista,True,3,3,roate > pasty > vista,--YG- > -YGG- > GGGGG
+vital,True,4,4,roate > tuina > admit > vital,--YY- > Y-Y-Y > Y--YY > GGGGG
+vivid,True,4,4,roate > sulci > dingy > vivid,----- > ----Y > YG--- > GGGGG
+vixen,True,4,4,roate > lined > given > vixen,----Y > -GYG- > -GYGG > GGGGG
+vocal,True,4,4,roate > comal > focal > vocal,-GY-- > YG-GG > -GGGG > GGGGG
+vodka,True,3,3,roate > comal > vodka,-GY-- > -G-Y- > GGGGG
+vogue,True,3,3,roate > louse > vogue,-G--G > -GY-G > GGGGG
+voice,True,4,4,roate > louse > movie > voice,-G--G > -G--G > -GYYG > GGGGG
+voila,True,4,4,roate > comal > polka > voila,-GY-- > -G-YY > -GY-G > GGGGG
+vomit,True,3,3,roate > tonic > vomit,-G-Y- > YG-G- > GGGGG
+voter,True,3,3,roate > tower > voter,YG-YY > YG-GG > GGGGG
+vouch,True,5,5,roate > oundy > cough > pouch > vouch,-G--- > YY--- > YGG-G > -GGGG > GGGGG
+vowel,True,5,5,roate > onely > dowel > bowel > vowel,-G--Y > Y-YY- > -GGGG > -GGGG > GGGGG
+vying,True,4,4,roate > sulci > dingy > vying,----- > ----Y > -YYYY > GGGGG
+wacky,True,5,5,roate > layin > cadgy > saucy > wacky,--Y-- > -GY-- > YG--G > -G-YG > GGGGG
+wafer,True,5,5,roate > baler > gaper > safer > wafer,Y-Y-Y > -G-GG > -G-GG > -GGGG > GGGGG
+wager,True,4,4,roate > baler > gaper > wager,Y-Y-Y > -G-GG > YG-GG > GGGGG
+wagon,True,4,4,roate > salon > bacon > wagon,-YY-- > -G-GG > -G-GG > GGGGG
+waist,True,3,3,roate > tuina > waist,--YY- > Y-G-Y > GGGGG
+waive,True,4,4,roate > salue > mange > waive,--Y-G > -G--G > -G--G > GGGGG
+waltz,True,4,4,roate > pasty > faith > waltz,--YG- > -G-G- > -G-G- > GGGGG
+warty,True,3,3,roate > party > warty,Y-YG- > -GGGG > GGGGG
+waste,False,6,,roate > saute > baste > caste > haste > paste,--YGG > YG-GG > -GGGG > -GGGG > -GGGG > -GGGG
+watch,False,6,,roate > tuina > patch > batch > latch > match,--YY- > Y---Y > -GGGG > -GGGG > -GGGG > -GGGG
+water,True,5,5,roate > later > cater > hater > water,Y-YYY > -GGGG > -GGGG > -GGGG > GGGGG
+waver,True,6,6,roate > baler > gaper > safer > maker > waver,Y-Y-Y > -G-GG > -G-GG > -G-GG > -G-GG > GGGGG
+waxen,True,4,4,roate > laden > haven > waxen,--Y-Y > -G-GG > -G-GG > GGGGG
+weary,True,4,4,roate > learn > beard > weary,Y-G-Y > -GGG- > -GGG- > GGGGG
+weave,True,4,4,roate > shale > knave > weave,--G-G > --G-G > --GGG > GGGGG
+wedge,True,5,5,roate > ligne > budge > hedge > wedge,----G > --Y-G > --GGG > -GGGG > GGGGG
+weedy,True,4,4,roate > lined > sedgy > weedy,----Y > ---YY > -GY-G > GGGGG
+weigh,True,4,4,roate > lined > sheik > weigh,----Y > -Y-Y- > -YYY- > GGGGG
+weird,True,3,3,roate > sider > weird,Y---Y > -YYYY > GGGGG
+welch,True,4,4,roate > lined > welsh > welch,----Y > Y--Y- > GGG-G > GGGGG
+welsh,True,3,3,roate > lined > welsh,----Y > Y--Y- > GGGGG
+wench,True,4,4,roate > lined > bench > wench,----Y > --GY- > -GGGG > GGGGG
+whack,True,4,4,roate > slack > quack > whack,--G-- > --GGG > --GGG > GGGGG
+whale,True,3,3,roate > shale > whale,--G-G > -GGGG > GGGGG
+wharf,True,4,4,roate > darns > crawl > wharf,Y-G-- > -YY-- > -YGY- > GGGGG
+wheat,True,3,3,roate > steal > wheat,--YYY > -YGG- > GGGGG
+wheel,True,4,4,roate > lined > plebs > wheel,----Y > Y--G- > -YG-- > GGGGG
+whelp,True,4,4,roate > lined > welsh > whelp,----Y > Y--Y- > GYY-Y > GGGGG
+where,True,4,4,roate > prise > verge > where,Y---G > -Y--G > -YY-G > GGGGG
+which,True,4,4,roate > sulci > winch > which,----- > ---GY > GY-GG > GGGGG
+whiff,True,4,4,roate > sulci > dingy > whiff,----- > ----Y > -Y--- > GGGGG
+while,True,4,4,roate > ligne > slide > while,----G > YY--G > -YG-G > GGGGG
+whine,True,4,4,roate > ligne > shine > whine,----G > -Y-GG > -GGGG > GGGGG
+whiny,True,4,4,roate > sulci > dingy > whiny,----- > ----Y > -YY-G > GGGGG
+whirl,True,4,4,roate > cursi > bring > whirl,Y---- > --Y-Y > -YG-- > GGGGG
+whisk,True,4,4,roate > sulci > wispy > whisk,----- > Y---Y > GYY-- > GGGGG
+white,True,3,3,roate > suite > white,---GG > --GGG > GGGGG
+whole,True,3,3,roate > enols > whole,-Y--G > Y-GG- > GGGGG
+whoop,True,4,4,roate > lions > chowk > whoop,-Y--- > --G-- > -GGY- > GGGGG
+whose,True,5,5,roate > enols > shope > chose > whose,-Y--G > Y-G-Y > YGG-G > -GGGG > GGGGG
+widen,True,3,3,roate > lined > widen,----Y > -GYGY > GGGGG
+wider,True,4,4,roate > sider > cider > wider,Y---Y > -GGGG > -GGGG > GGGGG
+widow,True,4,4,roate > lions > hippo > widow,-Y--- > -GY-- > -G--Y > GGGGG
+width,True,5,5,roate > unity > filth > sixth > width,---G- > --YG- > -G-GG > -G-GG > GGGGG
+wield,True,4,4,roate > lined > field > wield,----Y > YG-YG > -GGGG > GGGGG
+wight,True,6,6,roate > suint > light > fight > might > wight,---Y- > --Y-G > -GGGG > -GGGG > -GGGG > GGGGG
+willy,False,6,,roate > sulci > filmy > billy > dilly > hilly,----- > --G-Y > -GG-G > -GGGG > -GGGG > -GGGG
+wimpy,True,4,4,roate > sulci > dingy > wimpy,----- > ----Y > -G--G > GGGGG
+wince,True,5,5,roate > ligne > mince > since > wince,----G > -G-YG > -GGGG > -GGGG > GGGGG
+winch,True,3,3,roate > sulci > winch,----- > ---GY > GGGGG
+windy,True,4,4,roate > sulci > dingy > windy,----- > ----Y > YGG-G > GGGGG
+wiser,True,4,4,roate > sider > miser > wiser,Y---Y > YG-GG > -GGGG > GGGGG
+wispy,True,3,3,roate > sulci > wispy,----- > Y---Y > GGGGG
+witch,True,5,5,roate > suint > pitch > ditch > witch,---Y- > --Y-Y > -GGGG > -GGGG > GGGGG
+witty,True,5,5,roate > unity > sixty > wifty > witty,---G- > --YGG > -G-GG > GG-GG > GGGGG
+woken,True,4,4,roate > onely > woven > woken,-G--Y > YYY-- > GG-GG > GGGGG
+woman,True,4,4,roate > comal > nomad > woman,-GY-- > -GGG- > YGGG- > GGGGG
+women,True,5,5,roate > onely > woven > woken > women,-G--Y > YYY-- > GG-GG > GG-GG > GGGGG
+woody,True,4,4,roate > oundy > howdy > woody,-G--- > Y--GG > -GYGG > GGGGG
+wooer,True,3,3,roate > sower > wooer,YG--Y > -GYGG > GGGGG
+wooly,True,5,5,roate > oundy > globy > loopy > wooly,-G--- > Y---G > -YG-G > YGG-G > GGGGG
+woozy,True,4,4,roate > oundy > globy > woozy,-G--- > Y---G > --G-G > GGGGG
+wordy,True,3,3,roate > drony > wordy,YG--- > YYY-G > GGGGG
+world,True,4,4,roate > drony > gourd > world,YG--- > YYY-- > -G-YG > GGGGG
+worry,True,4,4,roate > drony > lowry > worry,YG--- > -YY-G > -GYGG > GGGGG
+worse,True,4,4,roate > forge > horse > worse,YG--G > -GG-G > -GGGG > GGGGG
+worst,True,3,3,roate > torus > worst,YG-Y- > YGG-Y > GGGGG
+worth,True,4,4,roate > forth > north > worth,YG-G- > -GGGG > -GGGG > GGGGG
+would,True,4,4,roate > oundy > could > would,-G--- > YY-Y- > -GGGG > GGGGG
+wound,False,6,,roate > oundy > bound > found > hound > mound,-G--- > YYYY- > -GGGG > -GGGG > -GGGG > -GGGG
+woven,True,3,3,roate > onely > woven,-G--Y > YYY-- > GGGGG
+wrack,True,4,4,roate > darns > crawl > wrack,Y-G-- > -YY-- > YGGY- > GGGGG
+wrath,True,2,2,roate > wrath,Y-GG- > GGGGG
+wreak,True,5,5,roate > baler > creak > freak > wreak,Y-Y-Y > -Y-YY > -GGGG > -GGGG > GGGGG
+wreck,True,4,4,roate > sider > mercy > wreck,Y---Y > ---YY > -YYG- > GGGGG
+wrest,True,4,4,roate > inter > crept > wrest,Y--YY > --YYY > -GG-G > GGGGG
+wring,True,4,4,roate > cursi > bring > wring,Y---- > --Y-Y > -GGGG > GGGGG
+wrist,True,3,3,roate > spurt > wrist,Y--Y- > Y--YG > GGGGG
+write,True,2,2,roate > write,Y--GG > GGGGG
+wrong,True,4,4,roate > orcin > prong > wrong,YY--- > YG--Y > -GGGG > GGGGG
+wrote,True,2,2,roate > wrote,YY-GG > GGGGG
+wrung,True,3,3,roate > cursi > wrung,Y---- > -YY-- > GGGGG
+wryly,True,4,4,roate > cursi > dryly > wryly,Y---- > --Y-- > -GGGG > GGGGG
+yacht,True,4,4,roate > tuina > patch > yacht,--YY- > Y---Y > -GYYY > GGGGG
+yearn,True,3,3,roate > learn > yearn,Y-G-Y > -GGGG > GGGGG
+yeast,True,5,5,roate > least > beast > feast > yeast,--GYY > -GGGG > -GGGG > -GGGG > GGGGG
+yield,True,5,5,roate > lined > field > wield > yield,----Y > YG-YG > -GGGG > -GGGG > GGGGG
+young,True,3,3,roate > oundy > young,-G--- > YYY-Y > GGGGG
+youth,True,2,2,roate > youth,-G-G- > GGGGG
+zebra,True,3,3,roate > baler > zebra,Y-Y-Y > YY-YY > GGGGG
+zesty,True,3,3,roate > pesty > zesty,---GY > -GGGG > GGGGG
+zonal,True,3,3,roate > comal > zonal,-GY-- > -G-GG > GGGGG

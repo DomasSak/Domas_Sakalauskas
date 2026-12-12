@@ -10,6 +10,131 @@ from word_lists import (
 )
 
 OUTPUT_FILE = PROCESSED_DIR / 'opening_strategy_rankings.csv'
+SIMULATION_FILE = PROCESSED_DIR / 'multi_turn_simulation.csv'
+MAX_GUESSES = 6
+
+
+def wordle_feedback(guess, answer):
+    feedback = ['-'] * len(answer)
+    remaining = Counter(answer)
+
+    for position, letter in enumerate(guess):
+        if letter == answer[position]:
+            feedback[position] = 'G'
+            remaining[letter] -= 1
+
+    for position, letter in enumerate(guess):
+        if feedback[position] == '-' and remaining[letter] > 0:
+            feedback[position] = 'Y'
+            remaining[letter] -= 1
+
+    return ''.join(feedback)
+
+
+def simulate_games(guesses, answers):
+    guess_pool = sorted(set(guesses) | set(answers))
+    guess_letters = {guess: frozenset(guess) for guess in guess_pool}
+    answer_letters = {answer: frozenset(answer) for answer in answers}
+    recommendations = {}
+
+    def choose_guess(candidates, used_guesses):
+        cache_key = (candidates, tuple(sorted(used_guesses)))
+        if cache_key in recommendations:
+            return recommendations[cache_key]
+
+        letter_frequencies = Counter(
+            letter
+            for candidate in candidates
+            for letter in answer_letters[candidate]
+        )
+        position_frequencies = [
+            Counter(candidate[position] for candidate in candidates)
+            for position in range(5)
+        ]
+        best_letter_score = -1
+        top_letter_guesses = []
+        for guess in guess_pool:
+            if guess in used_guesses:
+                continue
+            letter_score = sum(
+                letter_frequencies[letter] for letter in guess_letters[guess]
+            )
+            if letter_score > best_letter_score:
+                best_letter_score = letter_score
+                top_letter_guesses = [guess]
+            elif letter_score == best_letter_score:
+                top_letter_guesses.append(guess)
+
+        if not top_letter_guesses:
+            raise ValueError('No unused guesses remain in the simulation guess pool')
+
+        candidate_set = set(candidates)
+        best_guess = None
+        best_tie_break = None
+        for guess in top_letter_guesses:
+            letters = guess_letters[guess]
+            coverage = sum(
+                bool(letters & answer_letters[candidate])
+                for candidate in candidates
+            )
+            position_matches = sum(
+                position_frequencies[position][guess[position]]
+                for position in range(5)
+            )
+            tie_break = (
+                coverage,
+                position_matches,
+                int(guess in candidate_set),
+                len(letters),
+            )
+            if best_tie_break is None or tie_break > best_tie_break:
+                best_guess = guess
+                best_tie_break = tie_break
+
+        recommendations[cache_key] = best_guess
+        return best_guess
+
+    rows = []
+    for answer in answers:
+        candidates = tuple(answers)
+        used_guesses = set()
+        guess_sequence = []
+        feedback_sequence = []
+
+        for _ in range(MAX_GUESSES):
+            if len(candidates) == 1:
+                guess = candidates[0]
+            else:
+                guess = choose_guess(candidates, frozenset(used_guesses))
+
+            guess_sequence.append(guess)
+            used_guesses.add(guess)
+            feedback = wordle_feedback(guess, answer)
+            feedback_sequence.append(feedback)
+            if guess == answer:
+                break
+
+            candidates = tuple(
+                candidate for candidate in candidates
+                if wordle_feedback(guess, candidate) == feedback
+            )
+            if not candidates:
+                raise ValueError(
+                    f'Feedback from guess {guess!r} removed the actual answer {answer!r}'
+                )
+
+        solved = guess_sequence[-1] == answer
+        rows.append({
+            'answer': answer,
+            'solved': solved,
+            'guesses_used': len(guess_sequence),
+            'guesses_to_solve': len(guess_sequence) if solved else '',
+            'guess_sequence': ' > '.join(guess_sequence),
+            'feedback_sequence': ' > '.join(feedback_sequence),
+        })
+
+    pd.DataFrame(rows).to_csv(SIMULATION_FILE, index=False)
+    return rows
 
 
 def main():
@@ -67,6 +192,7 @@ def main():
         validate='one_to_one',
     )
     rankings.to_csv(OUTPUT_FILE, index=False, float_format='%.4f')
+    simulation = simulate_games(guesses, answers)
 
     best_coverage = coverage_order.iloc[0]
     best_coverage_score = best_coverage['expected_distinct_letter_hits']
@@ -110,6 +236,16 @@ def main():
             'contain at least one guessed letter.'
         )
     print(f'\nFull rankings saved to {OUTPUT_FILE}')
+    solved_games = [row for row in simulation if row['solved']]
+    solve_rate = len(solved_games) / len(simulation) * 100
+    print(
+        f'\nAdaptive six-guess simulation: solved {len(solved_games)} of {len(simulation)} '
+        f'possible solutions ({solve_rate:.1f}%).'
+    )
+    if solved_games:
+        average_guesses = sum(row['guesses_to_solve'] for row in solved_games) / len(solved_games)
+        print(f'Average guesses among solved games: {average_guesses:.2f}.')
+    print(f'Per-answer simulation paths saved to {SIMULATION_FILE}')
 
 
 if __name__ == '__main__':
