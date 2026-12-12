@@ -1,7 +1,6 @@
 """Football Analysis Hub - demo dashboard.
 
 Run from the project root:   python -m streamlit run ui/app.py
-(or double-click run.command on Mac / run.bat on Windows)
 
 Reads only the small tables in data/processed/ that import_game.py creates.
 All numbers are calculated on the fly in hub_tables.py; this file only draws the pages.
