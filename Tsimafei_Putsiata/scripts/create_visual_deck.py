@@ -1,6 +1,6 @@
 import csv
 import html
-from collections import defaultdict
+from collections import Counter, defaultdict
 
 from word_lists import ROOT, VALID_GUESSES_FILE, VALID_SOLUTIONS_FILE, load_word_list
 
@@ -8,10 +8,12 @@ from word_lists import ROOT, VALID_GUESSES_FILE, VALID_SOLUTIONS_FILE, load_word
 RESULTS_DIR = ROOT / 'results'
 STATS_FILE = ROOT / 'data/processed/letter_position_statistics.csv'
 RANKINGS_FILE = ROOT / 'data/processed/opening_strategy_rankings.csv'
+SIMULATION_FILE = ROOT / 'data/processed/multi_turn_simulation.csv'
 OUTPUT_FILE = RESULTS_DIR / 'letter_position_visual_deck.html'
 ALPHABET = set('abcdefghijklmnopqrstuvwxyz')
 BAR_WIDTH = 740
 ROW_HEIGHT = 32
+MAX_SIMULATION_GUESSES = 6
 
 
 def load_statistics():
@@ -90,6 +92,72 @@ def load_strategy_rankings(valid_guesses):
         row['expected_position_matches'] = float(row['expected_position_matches'])
 
     return rankings
+
+
+def load_simulation(answers, guesses):
+    with SIMULATION_FILE.open(newline='', encoding='utf-8') as file:
+        reader = csv.DictReader(file)
+        expected_columns = {
+            'answer',
+            'solved',
+            'guesses_used',
+            'guesses_to_solve',
+            'guess_sequence',
+            'feedback_sequence',
+        }
+        if reader.fieldnames is None or not expected_columns.issubset(reader.fieldnames):
+            raise ValueError(f'{SIMULATION_FILE} is missing required simulation columns')
+        simulation = list(reader)
+
+    answer_set = set(answers)
+    if {row['answer'] for row in simulation} != answer_set:
+        raise ValueError(
+            f'{SIMULATION_FILE} does not contain exactly one row for each valid solution. '
+            'Run scripts/compare_opening_strategies.py again.'
+        )
+    if len(simulation) != len(answer_set):
+        raise ValueError(f'{SIMULATION_FILE} contains duplicate solution rows')
+
+    guess_pool = set(guesses) | answer_set
+    opening_guesses = {
+        row['guess_sequence'].split(' > ')[0]
+        for row in simulation
+        if row['guess_sequence']
+    }
+    if len(opening_guesses) != 1:
+        raise ValueError(f'{SIMULATION_FILE} must use one consistent opening guess')
+
+    for row in simulation:
+        if row['solved'].lower() not in {'true', 'false'}:
+            raise ValueError(f'Invalid solved status for {row["answer"]}')
+        row['solved'] = row['solved'].lower() == 'true'
+        row['guesses_used'] = int(row['guesses_used'])
+        row['guesses_to_solve'] = (
+            int(row['guesses_to_solve']) if row['guesses_to_solve'] else None
+        )
+        guess_sequence = row['guess_sequence'].split(' > ')
+        feedback_sequence = row['feedback_sequence'].split(' > ')
+        if (
+            len(guess_sequence) != row['guesses_used']
+            or len(feedback_sequence) != row['guesses_used']
+        ):
+            raise ValueError(f'Invalid guess or feedback sequence for {row["answer"]}')
+        if not 1 <= row['guesses_used'] <= MAX_SIMULATION_GUESSES:
+            raise ValueError(f'Invalid guess count for {row["answer"]}')
+        if len(set(guess_sequence)) != len(guess_sequence):
+            raise ValueError(f'Repeated guess in simulation path for {row["answer"]}')
+        if any(guess not in guess_pool for guess in guess_sequence):
+            raise ValueError(f'Invalid guess in simulation path for {row["answer"]}')
+        if any(
+            len(pattern) != 5 or set(pattern) - {'G', 'Y', '-'}
+            for pattern in feedback_sequence
+        ):
+            raise ValueError(f'Invalid feedback pattern in simulation path for {row["answer"]}')
+        if row['solved'] != (guess_sequence[-1] == row['answer']):
+            raise ValueError(f'Solved status does not match simulation path for {row["answer"]}')
+        if row['solved'] != (row['guesses_to_solve'] == row['guesses_used']):
+            raise ValueError(f'Guess count does not match solved status for {row["answer"]}')
+    return simulation
 
 
 def render_ranking_table(title, subtitle, rows, score_key, score_label, coverage=False):
@@ -172,8 +240,73 @@ def render_strategy_slide(statistics, rankings, total_words):
         '<p class="strategy-baseline"><strong>Independent position-wise best:</strong> '
         f'{html.escape(best_letters.upper())} · {independent_matches:.3f} expected position matches. '
         'Each letter is the most common in that position, but the resulting pattern is not necessarily a valid word.</p>'
-        '<p class="strategy-caveat"><strong>Limit:</strong> these scores measure letter discovery for one opening guess. '
-        'They do not model Wordle feedback, later guesses, solve rate, or guesses needed to solve.</p>'
+        '<p class="strategy-caveat"><strong>Scope:</strong> this table ranks opening guesses by a one-turn letter '
+        'discovery proxy. The next slide evaluates feedback-driven multi-turn attempts.</p>'
+        '</div></section>'
+    )
+
+
+def render_simulation_slide(simulation, answer_count):
+    solved_games = [row for row in simulation if row['solved']]
+    opening_guess = simulation[0]['guess_sequence'].split(' > ')[0].upper()
+    solved_rate = len(solved_games) / len(simulation) * 100
+    average_guesses = (
+        sum(row['guesses_to_solve'] for row in solved_games) / len(solved_games)
+        if solved_games
+        else None
+    )
+    turn_counts = Counter(row['guesses_to_solve'] for row in solved_games)
+    bars = ''.join(
+        '<div class="turn-row">'
+        f'<span>{turn} { "guess" if turn == 1 else "guesses"}</span>'
+        f'<span class="turn-track"><span style="width: '
+        f'{turn_counts[turn] / max(turn_counts.values(), default=1) * 100:.1f}%"></span></span>'
+        f'<strong>{turn_counts[turn]:,}</strong></div>'
+        for turn in range(1, MAX_SIMULATION_GUESSES + 1)
+    )
+    sample = next(
+        (row for row in simulation if row['answer'] == 'crane' and row['solved']),
+        next((row for row in simulation if row['solved'] and row['guesses_used'] <= 3), None),
+    )
+    example = ''
+    if sample:
+        guesses = sample['guess_sequence'].split(' > ')
+        feedback = sample['feedback_sequence'].split(' > ')
+        path = ' → '.join(
+            f'{html.escape(guess.upper())} <span class="feedback-pattern">[{pattern}]</span>'
+            for guess, pattern in zip(guesses, feedback)
+        )
+        example = (
+            '<p class="simulation-example"><strong>Example path:</strong> '
+            f'{html.escape(sample["answer"].upper())} · {path}</p>'
+            '<p class="feedback-key">Feedback key: G = correct letter and position; '
+            'Y = letter is in the answer, different position; - = letter not present.</p>'
+        )
+
+    return (
+        '<section class="slide simulation-slide"><div class="slide-content">'
+        '<p class="eyebrow">ADAPTIVE MULTI-TURN SIMULATION</p>'
+        '<h2>Each clue changes the next guess</h2>'
+        f'<p class="slide-intro">Each run starts with {opening_guess}. The simulation tests each of '
+        f'{answer_count:,} possible solutions as the hidden answer, with up to {MAX_SIMULATION_GUESSES} guesses.</p>'
+        '<div class="strategy-highlights">'
+        f'<div><span>SOLVED WITHIN SIX GUESSES</span><strong>{solved_rate:.1f}%</strong>'
+        f'<p>{len(solved_games):,} of {len(simulation):,} possible solutions</p></div>'
+        f'<div><span>AVERAGE GUESSES WHEN SOLVED</span><strong>{average_guesses:.2f}</strong>'
+        f'<p>Across solved simulations; unsolved cases are also shown in the solve rate.</p></div>'
+        '</div>'
+        '<div class="simulation-chart"><h3>Guesses used to solve</h3>'
+        f'{bars}</div>'
+        '<p class="metric-note"><strong>How the next guess is chosen:</strong> after each guess, keep only solutions '
+        'that match the exact green, yellow, and gray feedback. From the valid guesses and possible solutions, choose '
+        'the word with the highest average number of distinct letters present in the remaining candidates. '
+        'Ties favor broader candidate coverage, then exact-position frequency. Each remaining solution is treated '
+        'as equally likely.</p>'
+        + example
+        + '<p class="strategy-caveat"><strong>Interpretation:</strong> this is one frequency-based heuristic, not an '
+        'optimal solver. The guess pool combines <code>valid_guesses.csv</code> and '
+        '<code>valid_solutions.csv</code>, because the supplied lists have no words in common; this lets the solver '
+        'eventually enter a possible answer.</p>'
         '</div></section>'
     )
 
@@ -241,7 +374,7 @@ def render_position_slide(position, rows, total_words):
     )
 
 
-def render_deck(statistics, rankings, total_words):
+def render_deck(statistics, rankings, simulation, total_words):
     best_score = max(row['expected_distinct_letter_hits'] for row in rankings)
     top_guesses = [
         row for row in rankings
@@ -259,18 +392,19 @@ def render_deck(statistics, rankings, total_words):
     finding_buttons = (
         '<button type="button" class="finding-button" data-slide-index="1">'
         'Opening analysis</button>'
+        '<button type="button" class="finding-button" data-slide-index="2">'
+        'Multi-turn results</button>'
     )
     finding_buttons += ''.join(
         f'<button type="button" class="finding-button" data-slide-index="{index}">'
         f'P{position} · {html.escape(rows[0]["letter"].upper())}</button>'
-        for index, (position, rows) in enumerate(sorted(statistics.items()), start=2)
+        for index, (position, rows) in enumerate(sorted(statistics.items()), start=3)
     )
     slides = [
         '<section class="slide cover-slide"><div class="cover-content">'
         '<p class="eyebrow">WORDLE · OPENING-GUESS RESEARCH</p>'
         '<h1>Which opener<br><span>reveals more?</span></h1>'
-        '<p class="cover-intro">How many distinct solution letters can a valid opening guess reveal? '
-        'This analysis compares first guesses against the possible answer list.</p>'
+        '<p class="cover-intro">How much can an opening guess reveal, and how should later guesses adapt to feedback?</p>'
         '<div class="cover-result">'
         '<span class="result-label">TOP BY AVERAGE DISTINCT LETTERS · TIED</span>'
         f'<strong>{top_guess_names}</strong>'
@@ -281,6 +415,7 @@ def render_deck(statistics, rankings, total_words):
         '</div></section>'
     ]
     slides.append(render_strategy_slide(statistics, rankings, total_words))
+    slides.append(render_simulation_slide(simulation, total_words))
     slides.extend(
         render_position_slide(position, rows, total_words)
         for position, rows in sorted(statistics.items())
@@ -291,8 +426,8 @@ def render_deck(statistics, rankings, total_words):
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="An opening-guess letter-discovery analysis against a five-letter solution list.">
-<title>Wordle Opening-Guess Analysis</title>
+<meta name="description" content="An analysis of Wordle opening guesses and a feedback-driven multi-turn guessing heuristic.">
+<title>Wordle Guess Strategy Analysis</title>
 <style>
 :root {{ color-scheme: dark; --bg: #10131d; --panel: #1b2030; --text: #f5f4ed; --muted: #a5acc0; --accent: #c6f36a; --bar: #566079; }}
 * {{ box-sizing: border-box; }}
@@ -333,6 +468,16 @@ h3 {{ margin: 0; font-size: 1.1rem; }}
 .top-five .bar {{ fill: var(--accent); }}
 .count-label, .percent-label {{ fill: var(--text); font-size: 14px; font-variant-numeric: tabular-nums; }}
 .position-slide .slide-content {{ padding: 12px 0; }}
+.simulation-chart {{ max-width: 720px; margin: 20px 0; }}
+.simulation-chart h3 {{ margin-bottom: 12px; }}
+.turn-row {{ display: grid; grid-template-columns: 90px minmax(80px, 1fr) 56px; gap: 12px; align-items: center; margin: 8px 0; color: var(--muted); font-size: .9rem; }}
+.turn-row strong {{ color: var(--text); text-align: right; font-variant-numeric: tabular-nums; }}
+.turn-track {{ height: 12px; overflow: hidden; border-radius: 6px; background: rgba(165,172,192,.18); }}
+.turn-track span {{ display: block; height: 100%; border-radius: inherit; background: var(--accent); }}
+.simulation-example, .feedback-key {{ margin: 16px 0; color: var(--muted); line-height: 1.7; overflow-wrap: anywhere; }}
+.feedback-key {{ margin-top: -10px; font-size: .86rem; }}
+.simulation-example strong {{ color: var(--text); }}
+.feedback-pattern {{ color: var(--accent); font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: .85em; }}
 .strategy-highlights {{ display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; margin: 24px 0; }}
 .strategy-highlights > div {{ padding: 18px 0; border-top: 2px solid var(--accent); }}
 .strategy-highlights span {{ color: var(--muted); font-size: .72rem; font-weight: 800; letter-spacing: .12em; }}
@@ -373,6 +518,7 @@ h3 {{ margin: 0; font-size: 1.1rem; }}
   .strategy-tables, .strategy-highlights {{ grid-template-columns: 1fr; }}
   .strategy-highlights {{ gap: 8px; }}
   .strategy-panel th, .strategy-panel td {{ padding: 6px 4px; }}
+  .turn-row {{ grid-template-columns: 72px minmax(40px, 1fr) 42px; gap: 8px; }}
 }}
 @media (max-height: 700px) and (min-width: 701px) {{
   .slide {{ align-items: start; padding-top: 82px; padding-bottom: 24px; }}
@@ -449,6 +595,10 @@ if __name__ == '__main__':
             'scripts/letter_position_statistics.py again.'
         )
     rankings = load_strategy_rankings(valid_guesses)
+    simulation = load_simulation(solutions, valid_guesses)
     RESULTS_DIR.mkdir(exist_ok=True)
-    OUTPUT_FILE.write_text(render_deck(data, rankings, word_count), encoding='utf-8')
+    OUTPUT_FILE.write_text(
+        render_deck(data, rankings, simulation, word_count),
+        encoding='utf-8',
+    )
     print(f'Visual deck saved to {OUTPUT_FILE.relative_to(ROOT)}')
