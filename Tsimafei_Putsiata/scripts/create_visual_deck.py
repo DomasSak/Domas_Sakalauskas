@@ -157,42 +157,69 @@ def load_simulation(answers, guesses):
     return simulation
 
 
+def group_anagram_guesses(rankings):
+    groups = {}
+    for row in rankings:
+        letter_key = ''.join(sorted(row['guess']))
+        group = groups.setdefault(letter_key, {
+            'letter_key': letter_key,
+            'guesses': [],
+            'expected_distinct_letter_hits': row['expected_distinct_letter_hits'],
+            'answer_coverage_pct': row['answer_coverage_pct'],
+            'unique_letters': len(set(row['guess'])),
+        })
+        if (
+            group['expected_distinct_letter_hits'] != row['expected_distinct_letter_hits']
+            or group['answer_coverage_pct'] != row['answer_coverage_pct']
+        ):
+            raise ValueError(f'Anagram guesses have inconsistent scores: {letter_key}')
+        group['guesses'].append(row['guess'])
+
+    ordered_groups = sorted(
+        groups.values(),
+        key=lambda group: (
+            -group['expected_distinct_letter_hits'],
+            -group['answer_coverage_pct'],
+            -group['unique_letters'],
+            group['letter_key'],
+        ),
+    )
+    for rank, group in enumerate(ordered_groups, start=1):
+        group['rank'] = rank
+        group['guesses'].sort()
+    return ordered_groups
+
+
 def render_ranking_table(title, subtitle, rows, score_key, score_label):
     table_rows = []
     for row in rows[:TOP_OPENING_GUESSES]:
         score = row[score_key]
-        extra = (
-            f'<span class="strategy-extra">{row["answer_coverage_pct"]:.1f}% of solutions contain '
-            'at least one guessed letter</span>'
-        )
+        guess_variants = ' / '.join(guess.upper() for guess in row['guesses'])
         table_rows.append(
             '<tr>'
-            f'<td class="strategy-rank">{row["coverage_rank"]}</td>'
-            f'<th scope="row" class="strategy-word">{html.escape(row["guess"].upper())}</th>'
+            f'<td class="strategy-rank">{row["rank"]}</td>'
+            f'<th scope="row" class="strategy-word">{html.escape(guess_variants)}</th>'
             f'<td><span class="strategy-score">{score:.3f}</span>'
-            f'<span class="strategy-extra">{score_label}</span>{extra}</td>'
+            f'<span class="strategy-extra">{score_label}</span>'
+            f'<span class="strategy-extra">{row["answer_coverage_pct"]:.1f}% of solutions contain '
+            'at least one guessed letter</span></td>'
             '</tr>'
         )
     return (
         '<article class="strategy-panel">'
         f'<h3>{title}</h3><p class="strategy-subtitle">{subtitle}</p>'
-        '<table><thead><tr><th scope="col">RANK</th><th scope="col">GUESS</th>'
+        '<table><thead><tr><th scope="col">RANK</th><th scope="col">SAME-LETTER GUESSES</th>'
         '<th scope="col">SCORE</th></tr></thead>'
         f'<tbody>{"".join(table_rows)}</tbody></table></article>'
     )
 
 
 def render_strategy_slide(statistics, rankings, total_words):
-    coverage_order = sorted(rankings, key=lambda row: row['coverage_rank'])
+    coverage_order = group_anagram_guesses(rankings)
     best_coverage_score = coverage_order[0]['expected_distinct_letter_hits']
-    best_coverage_guesses = [
-        row for row in coverage_order
-        if row['expected_distinct_letter_hits'] == best_coverage_score
-    ]
-    best_guess_names = ', '.join(
-        html.escape(row['guess'].upper()) for row in best_coverage_guesses
-    )
-    best_guess_coverage = best_coverage_guesses[0]['answer_coverage_pct']
+    best_group = coverage_order[0]
+    best_guess_names = ' / '.join(guess.upper() for guess in best_group['guesses'])
+    best_guess_coverage = best_group['answer_coverage_pct']
     return (
         '<section class="slide strategy-slide"><div class="slide-content">'
         '<p class="eyebrow">OPENING-GUESS ANALYSIS</p>'
@@ -200,7 +227,7 @@ def render_strategy_slide(statistics, rankings, total_words):
         f'<p class="slide-intro">We score {len(rankings):,} valid guesses against {total_words:,} possible solutions. '
         'The primary score counts distinct guessed letters found anywhere in each solution.</p>'
         '<div class="strategy-highlights">'
-        f'<div><span>TOP BY PRIMARY METRIC · TIED</span><strong>{best_guess_names}</strong>'
+        f'<div><span>TOP LETTER COMBINATION</span><strong>{html.escape(best_guess_names)}</strong>'
         f'<p>{best_coverage_score:.3f} distinct letters found per solution</p></div>'
         f'<div><span>SECONDARY CONTEXT</span><strong>{best_guess_coverage:.1f}%</strong>'
         '<p>of solutions contain at least one distinct guessed letter. This percentage is shown as context, '
@@ -211,8 +238,8 @@ def render_strategy_slide(statistics, rankings, total_words):
         'Repeated copies of a letter count once.</p>'
         '<div class="strategy-tables">'
         + render_ranking_table(
-            f'Top {TOP_OPENING_GUESSES} guesses by distinct letters found',
-            'Primary metric · the supporting percentage reports solutions with at least one matching letter.',
+            f'Top {TOP_OPENING_GUESSES} letter combinations by distinct letters found',
+            'Guesses made from the same letters share one rank because their distinct-letter scores are identical.',
             coverage_order,
             'expected_distinct_letter_hits',
             'AVG. LETTERS / SOLUTION',
@@ -354,14 +381,10 @@ def render_position_slide(position, rows, total_words):
 
 
 def render_deck(statistics, rankings, simulation, total_words):
-    best_score = max(row['expected_distinct_letter_hits'] for row in rankings)
-    top_guesses = [
-        row for row in rankings
-        if row['expected_distinct_letter_hits'] == best_score
-    ]
-    top_guess_names = ', '.join(
-        html.escape(row['guess'].upper()) for row in top_guesses
-    )
+    letter_groups = group_anagram_guesses(rankings)
+    best_group = letter_groups[0]
+    best_score = best_group['expected_distinct_letter_hits']
+    top_guess_names = ' / '.join(guess.upper() for guess in best_group['guesses'])
     overview = ''.join(
         f'<div class="overview-item"><span class="overview-position">POSITION {position}</span>'
         f'<strong>{html.escape(rows[0]["letter"].upper())}</strong>'
@@ -385,8 +408,8 @@ def render_deck(statistics, rankings, simulation, total_words):
         '<h1>Which opener<br><span>reveals more?</span></h1>'
         '<p class="cover-intro">How much can an opening guess reveal, and how should later guesses adapt to feedback?</p>'
         '<div class="cover-result">'
-        '<span class="result-label">TOP BY AVERAGE DISTINCT LETTERS · TIED</span>'
-        f'<strong>{top_guess_names}</strong>'
+        '<span class="result-label">TOP LETTER COMBINATION</span>'
+        f'<strong>{html.escape(top_guess_names)}</strong>'
         f'<span class="result-score">{best_score:.3f} distinct letters found per solution</span>'
         '</div>'
         '<h2 class="supporting-heading">Letter patterns in the solution list</h2>'

@@ -185,19 +185,35 @@ def main():
     rankings.to_csv(OUTPUT_FILE, index=False, float_format='%.4f')
     simulation = simulate_games(guesses, answers)
 
-    best_coverage = coverage_order.iloc[0]
-    best_coverage_score = best_coverage['expected_distinct_letter_hits']
-    best_coverage_guesses = coverage_order[
-        coverage_order['expected_distinct_letter_hits'] == best_coverage_score
-    ]
+    coverage_order = coverage_order.copy()
+    coverage_order['letter_set'] = coverage_order['guess'].map(lambda word: ''.join(sorted(word)))
+    grouped_coverage = (
+        coverage_order.groupby('letter_set', as_index=False)
+        .agg(
+            guesses=('guess', lambda words: ' / '.join(word.upper() for word in sorted(words))),
+            unique_letters=('unique_letters', 'first'),
+            answers_covered=('answers_covered', 'first'),
+            answer_coverage_pct=('answer_coverage_pct', 'first'),
+            expected_distinct_letter_hits=('expected_distinct_letter_hits', 'first'),
+        )
+        .sort_values(
+            ['expected_distinct_letter_hits', 'answer_coverage_pct', 'unique_letters', 'letter_set'],
+            ascending=[False, False, False, True],
+        )
+        .reset_index(drop=True)
+    )
+    grouped_coverage['rank'] = range(1, len(grouped_coverage) + 1)
+
+    best_coverage_group = grouped_coverage.iloc[0]
+    best_coverage_score = best_coverage_group['expected_distinct_letter_hits']
     best_position = position_order.iloc[0]
     print(
         f'Evaluated {len(guesses)} valid opening guesses against '
         f'{answer_count} possible solutions.'
     )
-    print('\nTop 10 by average distinct letters found per solution:')
-    print(coverage_order.head(10)[[
-        'guess', 'unique_letters', 'answers_covered', 'expected_distinct_letter_hits',
+    print('\nTop 5 letter combinations by average distinct letters found per solution:')
+    print(grouped_coverage.head(5)[[
+        'rank', 'guesses', 'unique_letters', 'answers_covered', 'expected_distinct_letter_hits',
     ]].to_string(index=False, formatters={
         'expected_distinct_letter_hits': '{:.3f}'.format,
     }))
@@ -216,16 +232,14 @@ def main():
         f'({best_position["expected_position_matches"]:.3f}).'
     )
     print(
-        f'Top guesses by the distinct-letter metric: '
-        f'{", ".join(best_coverage_guesses["guess"].str.upper())} '
+        f'Top letter combination by the distinct-letter metric: '
+        f'{best_coverage_group["guesses"]} '
         f'({best_coverage_score:.3f} distinct letters found per solution).'
     )
-    print('Secondary any-match percentage for those guesses:')
-    for _, guess in best_coverage_guesses.iterrows():
-        print(
-            f'  {guess["guess"]}: {guess["answer_coverage_pct"]:.1f}% of solutions '
-            'contain at least one guessed letter.'
-        )
+    print(
+        f'Secondary any-match percentage: {best_coverage_group["answer_coverage_pct"]:.1f}% '
+        'of solutions contain at least one guessed letter.'
+    )
     print(f'\nFull rankings saved to {OUTPUT_FILE}')
     solved_games = [row for row in simulation if row['solved']]
     solve_rate = len(solved_games) / len(simulation) * 100
