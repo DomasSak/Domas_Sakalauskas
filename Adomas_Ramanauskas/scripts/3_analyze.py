@@ -20,8 +20,6 @@ print(df.shape)
 
 df["startmask"] = (df["decadestart"] >= 1900) & (df["decadestart"] <= 1999)
 df["endmask"] = (df["decadeend"] >= 1900) & (df["decadeend"] <= 1999)
-
-
 dfentry = df[df["startmask"]]
 dfexit = df[df["endmask"]]
 
