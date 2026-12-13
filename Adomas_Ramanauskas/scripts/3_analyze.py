@@ -21,7 +21,7 @@ dfentry = df[df["startmask"]]
 dfexit = df[df["endmask"]]
 
 
-print('\ntotal rows and columns (should print "(3409, 19)")')
+print('\ntotal rows and columns (should print "(3409, 20)")')
 print(df.shape)
 
 
