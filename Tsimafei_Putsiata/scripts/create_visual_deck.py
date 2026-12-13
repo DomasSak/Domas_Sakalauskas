@@ -364,13 +364,17 @@ def render_chart(position, rows, total_words):
     )
 
 
-def render_position_slide(position, rows, total_words):
+def render_position_dialog(position, rows, total_words):
     top_letter = rows[0]
     return (
-        '<section class="slide position-slide">'
-        '<div class="slide-content">'
+        f'<dialog class="position-dialog" id="position-dialog-{position}" '
+        f'aria-labelledby="position-dialog-title-{position}">'
+        '<div class="dialog-content">'
+        '<form method="dialog" class="dialog-close-form">'
+        '<button type="submit" class="dialog-close" aria-label="Close statistics">×</button>'
+        '</form>'
         f'<p class="eyebrow">SOLUTION LIST · POSITION {position} OF 5</p>'
-        f'<h2>Letter {position}</h2>'
+        f'<h2 id="position-dialog-title-{position}">Letter {position}</h2>'
         f'<p class="slide-intro">In the possible-solution list, the most common letter at this position is '
         f'<strong>{html.escape(top_letter["letter"].upper())}</strong>, appearing in '
         f'{top_letter["count"]} of {total_words} possible solutions '
@@ -378,19 +382,20 @@ def render_position_slide(position, rows, total_words):
         f'<div class="top-five">{render_top_five_cards(rows)}</div>'
         f'<div class="chart-heading"><h3>Top {TOP_POSITION_LETTERS} letters</h3>'
         '<p>Solution-list frequencies · sorted by frequency</p></div>'
-        f'{render_chart(position, rows, total_words)}'
-        '</div></section>'
+        f'<div class="dialog-chart">{render_chart(position, rows, total_words)}</div>'
+        '</div></dialog>'
     )
 
 
-def render_letter_overview_slide(overview):
+def render_letter_overview_slide(overview, dialogs):
     return (
         '<section class="slide overview-slide"><div class="slide-content overview-content">'
         '<p class="eyebrow">SUPPORTING EVIDENCE · SOLUTION LETTERS</p>'
         '<h2>What letter patterns does the strategy work with?</h2>'
         '<p class="slide-intro">These frequencies describe the possible-solution list, not strategy performance. '
-        'Hover over or focus a tile to see the five most common letters in that position.</p>'
+        'Select a position tile to open its full frequency summary and chart.</p>'
         f'<div class="overview">{overview}</div>'
+        f'{"".join(dialogs)}'
         '</div></section>'
     )
 
@@ -401,25 +406,20 @@ def render_deck(statistics, rankings, simulation, total_words):
     average_guesses = sum(row['guesses_to_solve'] for row in solved_games) / len(solved_games)
     overview = ''.join(
         f'<div class="overview-item">'
-        f'<button type="button" class="overview-trigger" aria-describedby="letter-tip-{position}" '
+        f'<button type="button" class="overview-trigger" aria-haspopup="dialog" '
+        f'aria-controls="position-dialog-{position}" '
         f'aria-label="Position {position}: {rows[0]["letter"].upper()} is most common, '
-        f'{rows[0]["percentage"]:.1f} percent of solutions. Focus or hover to view the top five.">'
+        f'{rows[0]["percentage"]:.1f} percent of solutions. Select to view all position statistics.">'
         f'<span class="overview-position">POSITION {position}</span>'
         f'<strong class="overview-letter">{html.escape(rows[0]["letter"].upper())}</strong>'
         f'<span class="overview-frequency">{rows[0]["percentage"]:.1f}% of solutions</span>'
-        '</button>'
-        f'<span class="letter-tooltip" id="letter-tip-{position}" role="tooltip">'
-        f'<strong>Position {position} · most common letters</strong>'
-        '<span class="tooltip-caption">Share of possible solutions</span>'
-        '<span class="tooltip-rows">'
-        + ''.join(
-            f'<span class="tooltip-row"><b>{html.escape(row["letter"].upper())}</b>'
-            f'<span>{row["count"]:,} solutions</span><strong>{row["percentage"]:.1f}%</strong></span>'
-            for row in rows[:TOP_POSITION_LETTERS]
-        )
-        + '</span></span></div>'
+        f'</button></div>'
         for position, rows in sorted(statistics.items())
     )
+    position_dialogs = [
+        render_position_dialog(position, rows, total_words)
+        for position, rows in sorted(statistics.items())
+    ]
     slides = [
         '<section class="slide cover-slide"><div class="cover-content">'
         '<p class="eyebrow">WORDLE · STRATEGY ANALYSIS</p>'
@@ -439,11 +439,7 @@ def render_deck(statistics, rankings, simulation, total_words):
     ]
     slides.append(render_simulation_slide(simulation, total_words))
     slides.append(render_strategy_slide(statistics, rankings, total_words))
-    slides.append(render_letter_overview_slide(overview))
-    slides.extend(
-        render_position_slide(position, rows, total_words)
-        for position, rows in sorted(statistics.items())
-    )
+    slides.append(render_letter_overview_slide(overview, position_dialogs))
 
     return f'''<!doctype html>
 <html lang="en">
@@ -459,7 +455,7 @@ body {{ margin: 0; background: var(--bg); color: var(--text); font-family: "Clea
 .deck {{ height: auto; overflow: visible; }}
 .slide {{ min-height: 100vh; display: grid; align-items: center; padding: 36px max(5vw, 24px); border-bottom: 1px solid #303030; }}
 .slide-content, .cover-content {{ width: min(1180px, 100%); margin: 0 auto; }}
-.cover-slide, .position-slide {{ background: transparent; }}
+.cover-slide {{ background: transparent; }}
 .eyebrow {{ color: var(--muted); font-size: .76rem; font-weight: 800; letter-spacing: .16em; }}
 h1 {{ margin: 28px 0 18px; font-size: clamp(3.2rem, 9vw, 7rem); line-height: .96; letter-spacing: -.065em; }}
 h1 span {{ color: var(--accent); }}
@@ -467,22 +463,24 @@ h2 {{ margin: 6px 0 8px; font-size: clamp(2.4rem, 5vw, 4.5rem); letter-spacing: 
 .cover-intro, .slide-intro {{ max-width: 720px; color: var(--muted); font-size: clamp(1.05rem, 2vw, 1.35rem); line-height: 1.55; }}
 .metric-note {{ color: var(--muted); line-height: 1.5; }}
 .overview {{ display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 14px; margin: 28px 0; }}
-.overview-item {{ position: relative; min-width: 0; }}
+.overview-item {{ min-width: 0; }}
 .overview-trigger {{ width: 100%; min-height: 146px; display: grid; justify-items: center; align-content: center; gap: 8px; padding: 14px 8px; border: 2px solid var(--tile); background: var(--panel); color: var(--text); font: inherit; cursor: pointer; transition: border-color .15s, transform .15s; }}
 .overview-trigger:hover, .overview-trigger:focus-visible {{ border-color: var(--green); transform: translateY(-2px); outline: none; }}
 .overview-position, .rank, .chart-heading p {{ color: var(--muted); font-size: .72rem; font-weight: 750; letter-spacing: .1em; }}
 .overview-letter {{ display: grid; place-items: center; width: 54px; height: 54px; border: 2px solid var(--green); background: var(--green); color: white; font-size: 2rem; font-weight: 800; }}
 .overview-frequency {{ color: var(--muted); font-size: .86rem; }}
-.letter-tooltip {{ position: absolute; z-index: 5; top: calc(100% + 10px); left: 50%; width: min(290px, calc(100vw - 40px)); padding: 14px; transform: translate(-50%, 6px); border: 1px solid #5a5a5c; background: #222223; box-shadow: 0 8px 26px rgba(0,0,0,.55); opacity: 0; visibility: hidden; pointer-events: none; transition: opacity .12s, transform .12s, visibility .12s; }}
-.overview-item:hover .letter-tooltip, .overview-trigger:focus + .letter-tooltip {{ opacity: 1; visibility: visible; transform: translate(-50%, 0); }}
-.letter-tooltip > strong, .tooltip-caption {{ display: block; }}
-.letter-tooltip > strong {{ font-size: .95rem; }}
-.tooltip-caption {{ margin: 3px 0 10px; color: var(--muted); font-size: .75rem; }}
-.tooltip-rows {{ display: grid; gap: 4px; }}
-.tooltip-row {{ display: grid; grid-template-columns: 28px 1fr auto; align-items: center; gap: 8px; padding: 5px 7px; background: #303031; font-size: .8rem; }}
-.tooltip-row b {{ display: grid; place-items: center; width: 24px; height: 24px; background: var(--green); color: #fff; }}
-.tooltip-row span {{ color: var(--muted); }}
-.tooltip-row strong {{ font-variant-numeric: tabular-nums; }}
+.position-dialog {{ position: fixed; inset: 50% auto auto 50%; transform: translate(-50%, -50%); width: min(920px, calc(100vw - 32px)); max-width: none; max-height: min(900px, calc(100vh - 32px)); max-height: min(900px, calc(100dvh - 32px)); margin: 0; overflow: auto; padding: 0; border: 1px solid #5a5a5c; background: var(--bg); color: var(--text); box-shadow: 0 16px 48px rgba(0,0,0,.65); }}
+.position-dialog[open] {{ display: block; }}
+.position-dialog::backdrop {{ background: rgba(0,0,0,.72); }}
+.dialog-content {{ position: relative; padding: 28px clamp(18px, 4vw, 40px) 32px; }}
+.dialog-close-form {{ position: sticky; z-index: 1; top: 0; display: flex; justify-content: flex-end; height: 0; margin-right: -12px; }}
+.dialog-close {{ display: grid; place-items: center; width: 40px; height: 40px; margin-top: -12px; border: 1px solid var(--tile); background: var(--panel); color: var(--text); font: inherit; font-size: 1.7rem; line-height: 1; cursor: pointer; }}
+.dialog-close:hover, .dialog-close:focus-visible {{ border-color: var(--green); outline: 2px solid var(--green); outline-offset: 2px; }}
+.position-dialog h2 {{ padding-right: 36px; }}
+.position-dialog .slide-intro {{ font-size: 1.05rem; }}
+.position-dialog .top-five {{ grid-template-columns: repeat(5, minmax(0, 1fr)); }}
+.dialog-chart {{ overflow-x: auto; }}
+.position-dialog .chart {{ min-width: 600px; max-height: none; }}
 .top-five {{ display: grid; grid-template-columns: repeat(5, 1fr); gap: 10px; margin: 30px 0 28px; }}
 .top-card {{ position: relative; display: grid; gap: 5px; padding: 15px; border: 1px solid var(--tile); background: var(--panel); }}
 .rank {{ letter-spacing: 0; }}
@@ -498,7 +496,6 @@ h3 {{ margin: 0; font-size: 1.1rem; }}
 .bar {{ fill: var(--tile); }}
 .top-five .bar {{ fill: var(--green); }}
 .count-label, .percent-label {{ fill: var(--text); font-size: 14px; font-variant-numeric: tabular-nums; }}
-.position-slide .slide-content {{ padding: 12px 0; }}
 .simulation-chart {{ max-width: 720px; margin: 20px 0; }}
 .simulation-chart h3 {{ margin-bottom: 12px; }}
 .turn-row {{ display: grid; grid-template-columns: 90px minmax(80px, 1fr) 56px; gap: 12px; align-items: center; margin: 8px 0; color: var(--muted); font-size: .9rem; }}
@@ -538,11 +535,13 @@ h3 {{ margin: 0; font-size: 1.1rem; }}
   .overview-item:last-child, .top-card:last-child {{ grid-column: span 2; }}
   .overview {{ margin: 18px 0; }}
   .overview-trigger {{ min-height: 122px; }}
-  .letter-tooltip {{ position: fixed; top: auto; bottom: 12px; left: 50%; width: min(320px, calc(100vw - 24px)); transform: translate(-50%, 6px); }}
-  .overview-item:hover .letter-tooltip, .overview-trigger:focus + .letter-tooltip {{ transform: translate(-50%, 0); }}
   .chart-heading {{ align-items: flex-start; flex-direction: column; gap: 4px; }}
   .chart {{ max-height: 55vh; }} .slide-content {{ overflow: auto; max-height: calc(100vh - 100px); }}
   .overview-slide .slide-content {{ overflow: visible; max-height: none; }}
+  .position-dialog {{ width: calc(100vw - 20px); max-height: calc(100vh - 20px); max-height: calc(100dvh - 20px); }}
+  .position-dialog .top-five {{ grid-template-columns: repeat(2, minmax(0, 1fr)); }}
+  .position-dialog .top-card:last-child {{ grid-column: span 2; }}
+  .position-dialog .chart {{ max-height: none; }}
   .strategy-tables, .strategy-highlights {{ grid-template-columns: 1fr; }}
   .strategy-highlights {{ gap: 8px; }}
   .strategy-panel th, .strategy-panel td {{ padding: 6px 4px; }}
@@ -552,8 +551,6 @@ h3 {{ margin: 0; font-size: 1.1rem; }}
   .slide {{ align-items: start; padding-top: 82px; padding-bottom: 24px; }}
   h1 {{ margin: 14px 0; font-size: clamp(3rem, 7vw, 5rem); }}
   .overview {{ margin: 20px 0 16px; }}
-  .position-slide .top-five {{ margin: 18px 0; }}
-  .position-slide .chart {{ max-height: 55vh; }}
 }}
 @media print {{
   .deck {{ height: auto; overflow: visible; }}
@@ -565,6 +562,19 @@ h3 {{ margin: 0; font-size: 1.1rem; }}
 <main class="deck" id="deck">
 {"".join(slides)}
 </main>
+<script>
+document.querySelectorAll('.overview-trigger').forEach(button => {{
+  button.addEventListener('click', () => {{
+    const dialog = document.getElementById(button.getAttribute('aria-controls'));
+    if (dialog && !dialog.open) dialog.showModal();
+  }});
+}});
+document.querySelectorAll('.position-dialog').forEach(dialog => {{
+  dialog.addEventListener('click', event => {{
+    if (event.target === dialog) dialog.close();
+  }});
+}});
+</script>
 </body>
 </html>
 '''
