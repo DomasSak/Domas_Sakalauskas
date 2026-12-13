@@ -277,7 +277,6 @@ def render_strategy_comparison_table(comparison):
     )
     return (
         '<div class="comparison-table-wrap"><table class="comparison-table">'
-        '<caption>All strategies tested against the same possible solutions, with the same six-guess limit.</caption>'
         '<thead><tr><th scope="col">STRATEGY</th><th scope="col">FIRST GUESS</th>'
         '<th scope="col">SOLVED WITHIN 6</th><th scope="col">AVG. GUESSES PER ANSWER</th></tr></thead>'
         f'<tbody>{rows}</tbody></table></div>'
@@ -293,7 +292,6 @@ def render_guess_rater():
     )
     return (
         '<div class="guess-rater" aria-labelledby="guess-rater-heading">'
-        '<p class="eyebrow">TRY YOUR OWN WORD</p>'
         '<h2 id="guess-rater-heading">How strong is your opener?</h2>'
         '<p class="guess-rater-intro">Enter a five-letter word to rate its distinct-letter coverage '
         'against the possible solutions.</p>'
@@ -303,9 +301,6 @@ def render_guess_rater():
         '</form>'
         '<div id="guess-rater-result" class="guess-rater-result" role="status" '
         'aria-live="polite" aria-atomic="true" hidden></div>'
-        '<p class="guess-rater-note">The score compares average distinct letters found per solution '
-        'with the top score. OATER, ORATE, and ROATE score 100. It measures opener coverage, '
-        'not your chance of winning or the strength of a complete strategy.</p>'
         '</div>'
     )
 
@@ -318,7 +313,6 @@ def render_strategy_slide(statistics, rankings, total_words):
     best_guess_coverage = best_group['answer_coverage_pct']
     return (
         '<section class="slide strategy-slide"><div class="slide-content">'
-        '<p class="eyebrow">SUPPORTING ANALYSIS · FIRST GUESS</p>'
         '<h2>A strong opener is only one part of a strategy</h2>'
         f'<p class="slide-intro">We compare {len(rankings):,} valid guesses against {total_words:,} possible solutions '
         'using a letter-discovery score. This helps describe the first guess, but does not measure how well a '
@@ -342,9 +336,6 @@ def render_strategy_slide(statistics, rankings, total_words):
             'AVG. LETTERS / SOLUTION',
         )
         + '</div>'
-        '<p class="strategy-caveat"><strong>How this fits:</strong> this is a one-guess comparison, not a ranking '
-        'of complete strategies. The adaptive simulation starts with OATER and evaluates how the heuristic uses '
-        'feedback to choose later guesses.</p>'
         '</div></section>'
     )
 
@@ -363,28 +354,8 @@ def render_simulation_slide(simulation, answer_count, comparison):
         f'<strong>{turn_counts[turn]:,}</strong></div>'
         for turn in range(1, MAX_SIMULATION_GUESSES + 1)
     )
-    sample = next(
-        (row for row in simulation if row['answer'] == 'crane' and row['solved']),
-        next((row for row in simulation if row['solved'] and row['guesses_used'] <= 3), None),
-    )
-    example = ''
-    if sample:
-        guesses = sample['guess_sequence'].split(' > ')
-        feedback = sample['feedback_sequence'].split(' > ')
-        path = ' → '.join(
-            f'{html.escape(guess.upper())} <span class="feedback-pattern">[{pattern}]</span>'
-            for guess, pattern in zip(guesses, feedback)
-        )
-        example = (
-            '<p class="simulation-example"><strong>Example path:</strong> '
-            f'{html.escape(sample["answer"].upper())} · {path}</p>'
-            '<p class="feedback-key">Feedback key: G = correct letter and position; '
-            'Y = letter is in the answer, different position; - = letter not present.</p>'
-        )
-
     return (
         '<section class="slide simulation-slide"><div class="slide-content">'
-        '<p class="eyebrow">THE STRATEGY · ADAPTIVE MULTI-TURN TEST</p>'
         '<h2>Use each clue to choose what to try next</h2>'
         f'<p class="slide-intro">Starting with {opening_guess}, we test the same feedback-driven strategy against '
         f'each of {answer_count:,} possible solutions, allowing up to {MAX_SIMULATION_GUESSES} guesses per game.</p>'
@@ -400,22 +371,11 @@ def render_simulation_slide(simulation, answer_count, comparison):
         f'{bars}</div>'
         '<h3 class="comparison-heading">How do the strategies compare?</h3>'
         + render_strategy_comparison_table(comparison)
-        + '<p class="strategy-caveat comparison-note"><strong>Comparison rules:</strong> average guesses per answer '
-        'includes every test, with each unsolved game counted as six guesses. Candidate-only chooses from the '
-        'remaining possible answers; CRANE uses the '
-        'letter-frequency follow-up rule; expected-remaining selects guesses that minimize the average number of '
-        'candidates left after feedback. OATER is held fixed to compare the two adaptive policies.</p>'
-        '<p class="metric-note"><strong>How the strategy works:</strong> after a guess, use the green, yellow, and '
+        + '<p class="metric-note"><strong>How the strategy works:</strong> after a guess, use the green, yellow, and '
         'gray feedback to remove solutions that do not fit. Then choose a word expected to reveal many distinct '
         'letters among the remaining candidates. Ties favor broader candidate coverage, then remaining solution '
         'words, then more unique letters; alphabetical order breaks any remaining tie. Each remaining solution is '
         'treated as equally likely.</p>'
-        + example
-        + '<p class="strategy-caveat"><strong>Interpretation:</strong> this evaluates one frequency-based heuristic; '
-        'it does not establish the best possible strategy or compare every alternative. The guess pool combines '
-        '<code>valid_guesses.csv</code> and '
-        '<code>valid_solutions.csv</code>, because the supplied lists have no words in common; this lets the solver '
-        'eventually enter a possible answer.</p>'
         '</div></section>'
     )
 
@@ -462,7 +422,6 @@ def render_position_dialog(position, rows, total_words):
 def render_letter_overview_slide(overview, dialogs):
     return (
         '<section class="slide overview-slide"><div class="slide-content overview-content">'
-        '<p class="eyebrow">SUPPORTING EVIDENCE · SOLUTION LETTERS</p>'
         '<h2>What letter patterns does the strategy work with?</h2>'
         '<p class="slide-intro">These frequencies describe the possible-solution list, not strategy performance. '
         'Select a position tile to open its full frequency summary and chart.</p>'
@@ -476,7 +435,6 @@ def render_guess_rater_slide():
     return (
         '<section class="slide guess-rater-slide">'
         '<div class="guess-rater-content">'
-        '<p class="eyebrow">WORDLE · OPENER LAB</p>'
         + render_guess_rater()
         + '</div></section>'
     )
@@ -507,7 +465,6 @@ def render_deck(statistics, rankings, simulation, comparison, valid_words, solut
     best_letter_score = max(row['expected_distinct_letter_hits'] for row in rankings)
     slides = [
         '<section class="slide cover-slide"><div class="cover-content">'
-        '<p class="eyebrow">WORDLE · STRATEGY ANALYSIS</p>'
         '<h1>Can each clue<br><span>improve the next guess?</span></h1>'
         '<p class="cover-intro">We compare four feedback-driven guessing policies across the same list of possible '
         'solutions. Each uses Wordle feedback to narrow candidates and guide later guesses.</p>'
@@ -519,9 +476,6 @@ def render_deck(statistics, rankings, simulation, comparison, valid_words, solut
         f'<strong>{average_guesses_all_games:.2f}</strong>'
         '<p>All possible solutions are included; games that reach the six-guess limit count as six.</p></div>'
         '</div>'
-        '<p class="metric-note"><strong>What this result means:</strong> these headline values are the OATER '
-        'letter-frequency baseline. The next section compares four deterministic policies on the same solution '
-        'list and guess limit; none of the results proves a globally optimal strategy.</p>'
         '</div></section>'
     ]
     slides.append(render_simulation_slide(simulation, total_words, comparison))
@@ -647,7 +601,6 @@ h3 {{ margin: 0; font-size: 1.1rem; }}
 .guess-rating-low {{ border-color: #b15a4a; }}
 .guess-rating-low .guess-rating-score, .guess-rating-error {{ color: #e27d6b; }}
 .guess-rating-error {{ display: block; border-top-color: #b15a4a; color: #e27d6b; font-weight: 700; }}
-.guess-rater-note {{ max-width: 660px; margin: 0; color: var(--muted); font-size: .9rem; line-height: 1.5; }}
 @media (max-width: 700px) {{
     .slide {{ padding: 30px 20px; }}
   .overview {{ grid-template-columns: repeat(2, 1fr); }}
