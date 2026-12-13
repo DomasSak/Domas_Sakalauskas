@@ -47,10 +47,6 @@ def simulate_games(guesses, answers):
             for candidate in candidates
             for letter in answer_letters[candidate]
         )
-        position_frequencies = [
-            Counter(candidate[position] for candidate in candidates)
-            for position in range(5)
-        ]
         best_letter_score = -1
         top_letter_guesses = []
         for guess in guess_pool:
@@ -77,13 +73,8 @@ def simulate_games(guesses, answers):
                 bool(letters & answer_letters[candidate])
                 for candidate in candidates
             )
-            position_matches = sum(
-                position_frequencies[position][guess[position]]
-                for position in range(5)
-            )
             tie_break = (
                 coverage,
-                position_matches,
                 int(guess in candidate_set),
                 len(letters),
             )

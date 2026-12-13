@@ -61,9 +61,7 @@ def load_strategy_rankings(valid_guesses):
             'answers_covered',
             'answer_coverage_pct',
             'expected_distinct_letter_hits',
-            'expected_position_matches',
             'coverage_rank',
-            'position_rank',
         }
         if reader.fieldnames is None or not expected_columns.issubset(reader.fieldnames):
             raise ValueError(f'{RANKINGS_FILE} is missing required ranking columns')
@@ -85,11 +83,9 @@ def load_strategy_rankings(valid_guesses):
 
     for row in rankings:
         row['coverage_rank'] = int(row['coverage_rank'])
-        row['position_rank'] = int(row['position_rank'])
         row['answers_covered'] = int(row['answers_covered'])
         row['answer_coverage_pct'] = float(row['answer_coverage_pct'])
         row['expected_distinct_letter_hits'] = float(row['expected_distinct_letter_hits'])
-        row['expected_position_matches'] = float(row['expected_position_matches'])
 
     return rankings
 
@@ -160,19 +156,17 @@ def load_simulation(answers, guesses):
     return simulation
 
 
-def render_ranking_table(title, subtitle, rows, score_key, score_label, coverage=False):
+def render_ranking_table(title, subtitle, rows, score_key, score_label):
     table_rows = []
     for row in rows[:10]:
         score = row[score_key]
         extra = (
             f'<span class="strategy-extra">{row["answer_coverage_pct"]:.1f}% of solutions contain '
             'at least one guessed letter</span>'
-            if coverage
-            else ''
         )
         table_rows.append(
             '<tr>'
-            f'<td class="strategy-rank">{row["coverage_rank"] if coverage else row["position_rank"]}</td>'
+            f'<td class="strategy-rank">{row["coverage_rank"]}</td>'
             f'<th scope="row" class="strategy-word">{html.escape(row["guess"].upper())}</th>'
             f'<td><span class="strategy-score">{score:.3f}</span>'
             f'<span class="strategy-extra">{score_label}</span>{extra}</td>'
@@ -189,12 +183,6 @@ def render_ranking_table(title, subtitle, rows, score_key, score_label, coverage
 
 def render_strategy_slide(statistics, rankings, total_words):
     coverage_order = sorted(rankings, key=lambda row: row['coverage_rank'])
-    position_order = sorted(rankings, key=lambda row: row['position_rank'])
-    best_letters = ''.join(rows[0]['letter'] for _, rows in sorted(statistics.items()))
-    independent_matches = sum(
-        rows[0]['count'] / total_words
-        for _, rows in sorted(statistics.items())
-    )
     best_coverage_score = coverage_order[0]['expected_distinct_letter_hits']
     best_coverage_guesses = [
         row for row in coverage_order
@@ -227,19 +215,8 @@ def render_strategy_slide(statistics, rankings, total_words):
             coverage_order,
             'expected_distinct_letter_hits',
             'AVG. LETTERS / SOLUTION',
-            coverage=True,
-        )
-        + render_ranking_table(
-            'Exact-position matches',
-            'A separate measure: average guessed letters already in the correct position.',
-            position_order,
-            'expected_position_matches',
-            'AVG. MATCHES / SOLUTION',
         )
         + '</div>'
-        '<p class="strategy-baseline"><strong>Independent position-wise best:</strong> '
-        f'{html.escape(best_letters.upper())} · {independent_matches:.3f} expected position matches. '
-        'Each letter is the most common in that position, but the resulting pattern is not necessarily a valid word.</p>'
         '<p class="strategy-caveat"><strong>Scope:</strong> this table ranks opening guesses by a one-turn letter '
         'discovery proxy. The next slide evaluates feedback-driven multi-turn attempts.</p>'
         '</div></section>'
@@ -300,7 +277,8 @@ def render_simulation_slide(simulation, answer_count):
         '<p class="metric-note"><strong>How the next guess is chosen:</strong> after each guess, keep only solutions '
         'that match the exact green, yellow, and gray feedback. From the valid guesses and possible solutions, choose '
         'the word with the highest average number of distinct letters present in the remaining candidates. '
-        'Ties favor broader candidate coverage, then exact-position frequency. Each remaining solution is treated '
+        'Ties favor broader candidate coverage, then remaining solution words, then more unique letters. '
+        'Alphabetical order breaks any remaining tie. Each remaining solution is treated '
         'as equally likely.</p>'
         + example
         + '<p class="strategy-caveat"><strong>Interpretation:</strong> this is one frequency-based heuristic, not an '
