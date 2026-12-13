@@ -23,6 +23,7 @@ python scripts/run_all.py
 2. `plot_cff_vs_mass.py` draws the plot and writes `results/cff_vs_mass.png`.
 3. `build_site_data.py` combines the data and species names into `site/species_data.js`, and passes the fit results on as `site/fit_data.js`, for the website.
 4. `make_vision_images.py` makes the animal-view pictures used by the website's vision slider.
+5. `make_report.py` writes the one-page report to `results/report.pdf` (and the same text as `results/report.md`). The numbers in it are read from `results/fit_summary.csv`, so the report always matches the results.
 
 Each script can also be run on its own, for example `python scripts/analyse_cff.py`. Paths are relative, so it works from any computer.
 
@@ -39,6 +40,8 @@ The page needs an internet connection only for the font. Everything else works o
 
 To add or change an animal photo: save it as `site/images/<species_id>.jpg`, add its credit to `site/images/CREDITS.md`, then run `python scripts/shrink_images.py`. This resizes every photo in place, so copy the `site/images` folder somewhere safe first. It is not part of `run_all.py` because it only needs to run when photos change.
 
+A 30-second screen recording of the website is in [video/website_demo.mp4](video/website_demo.mp4).
+
 ## Results
 
 ![CFF against body mass](results/cff_vs_mass.png)
@@ -54,6 +57,8 @@ Fit of CFF against log10(body mass), from `results/fit_summary.csv`:
 In bright light, heavier animals tend to have a lower CFF. In low light there is no clear trend. Pooling all animals hides the trend, because light level separates the groups.
 
 Limits: the groups are small, species are related by evolution so they are not independent points, and metabolic rate (which the paper also uses) is not included here. This suggests a pattern. It does not prove one.
+
+A one-page report is in [results/report.pdf](results/report.pdf).
 
 ## Use of AI assistance
 I used Claude, an AI assistant, to help find the source paper, to draft the scripts and to explain the Git steps. Website and data visualization was built with Claude's and Youtube's help.

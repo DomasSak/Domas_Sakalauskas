@@ -11,6 +11,7 @@ STEPS = [
     "plot_cff_vs_mass.py",
     "build_site_data.py",
     "make_vision_images.py",
+     "make_report.py",
 ]
 
 for step in STEPS:
