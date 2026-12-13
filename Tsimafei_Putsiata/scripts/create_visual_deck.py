@@ -387,9 +387,24 @@ def render_deck(statistics, rankings, simulation, total_words):
     best_score = best_group['expected_distinct_letter_hits']
     top_guess_names = ' / '.join(guess.upper() for guess in best_group['guesses'])
     overview = ''.join(
-        f'<div class="overview-item"><span class="overview-position">POSITION {position}</span>'
-        f'<strong>{html.escape(rows[0]["letter"].upper())}</strong>'
-        f'<span>{rows[0]["percentage"]:.1f}% of solutions</span></div>'
+        f'<div class="overview-item">'
+        f'<button type="button" class="overview-trigger" aria-describedby="letter-tip-{position}" '
+        f'aria-label="Position {position}: {rows[0]["letter"].upper()} is most common, '
+        f'{rows[0]["percentage"]:.1f} percent of solutions. Focus or hover to view the top five.">'
+        f'<span class="overview-position">POSITION {position}</span>'
+        f'<strong class="overview-letter">{html.escape(rows[0]["letter"].upper())}</strong>'
+        f'<span class="overview-frequency">{rows[0]["percentage"]:.1f}% of solutions</span>'
+        '</button>'
+        f'<span class="letter-tooltip" id="letter-tip-{position}" role="tooltip">'
+        f'<strong>Position {position} · most common letters</strong>'
+        '<span class="tooltip-caption">Share of possible solutions</span>'
+        '<span class="tooltip-rows">'
+        + ''.join(
+            f'<span class="tooltip-row"><b>{html.escape(row["letter"].upper())}</b>'
+            f'<span>{row["count"]:,} solutions</span><strong>{row["percentage"]:.1f}%</strong></span>'
+            for row in rows[:TOP_POSITION_LETTERS]
+        )
+        + '</span></span></div>'
         for position, rows in sorted(statistics.items())
     )
     finding_buttons = (
@@ -414,6 +429,7 @@ def render_deck(statistics, rankings, simulation, total_words):
         f'<span class="result-score">{best_score:.3f} distinct letters found per solution</span>'
         '</div>'
         '<h2 class="supporting-heading">Letter patterns in the solution list</h2>'
+        '<p class="overview-hint">Hover over or focus a green letter tile to see the top five letters for that position.</p>'
         f'<div class="overview">{overview}</div>'
         '</div></section>'
     ]
@@ -432,33 +448,46 @@ def render_deck(statistics, rankings, simulation, total_words):
 <meta name="description" content="An analysis of Wordle opening guesses and a feedback-driven multi-turn guessing heuristic.">
 <title>Wordle Guess Strategy Analysis</title>
 <style>
-:root {{ color-scheme: dark; --bg: #10131d; --panel: #1b2030; --text: #f5f4ed; --muted: #a5acc0; --accent: #c6f36a; --bar: #566079; }}
+:root {{ color-scheme: dark; --bg: #121213; --panel: #1a1a1b; --text: #f8f8f8; --muted: #a7a7a7; --accent: #538d4e; --green: #538d4e; --yellow: #b59f3b; --tile: #3a3a3c; --bar: #538d4e; }}
 * {{ box-sizing: border-box; }}
-body {{ margin: 0; background: radial-gradient(ellipse at 82% 8%, #30394f 0, transparent 38%), radial-gradient(ellipse at 12% 72%, rgba(198,243,106,.05), transparent 34%), var(--bg); background-attachment: fixed; color: var(--text); font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }}
+body {{ margin: 0; background: var(--bg); color: var(--text); font-family: "Clear Sans", "Helvetica Neue", Arial, sans-serif; }}
 .deck {{ scroll-snap-type: y mandatory; height: 100vh; overflow-y: auto; }}
-.slide {{ min-height: 100vh; scroll-snap-align: start; display: grid; align-items: center; padding: 60px max(5vw, 24px) 50px; }}
+.slide {{ min-height: 100vh; scroll-snap-align: start; display: grid; align-items: center; padding: 84px max(5vw, 24px) 36px; border-bottom: 1px solid #303030; }}
 .slide-content, .cover-content {{ width: min(1180px, 100%); margin: 0 auto; }}
 .cover-slide, .position-slide {{ background: transparent; }}
-.eyebrow {{ color: var(--accent); font-size: .76rem; font-weight: 800; letter-spacing: .16em; }}
+.eyebrow {{ color: var(--muted); font-size: .76rem; font-weight: 800; letter-spacing: .16em; }}
 h1 {{ margin: 28px 0 18px; font-size: clamp(3.2rem, 9vw, 7rem); line-height: .96; letter-spacing: -.065em; }}
 h1 span {{ color: var(--accent); }}
 h2 {{ margin: 6px 0 8px; font-size: clamp(2.4rem, 5vw, 4.5rem); letter-spacing: -.05em; }}
 .cover-intro, .slide-intro {{ max-width: 720px; color: var(--muted); font-size: clamp(1.05rem, 2vw, 1.35rem); line-height: 1.55; }}
-.cover-result {{ display: grid; gap: 7px; width: fit-content; max-width: 100%; margin: 22px 0 12px; padding: 18px 22px; border-left: 3px solid var(--accent); background: rgba(27,32,48,.72); }}
+.cover-result {{ display: grid; gap: 7px; width: fit-content; max-width: 100%; margin: 22px 0 12px; padding: 18px 22px; border: 1px solid var(--tile); background: var(--panel); }}
 .result-label, .metric-note {{ color: var(--muted); line-height: 1.5; }}
 .result-label {{ font-size: .72rem; font-weight: 800; letter-spacing: .1em; }}
-.cover-result strong {{ color: var(--accent); font-size: clamp(1.6rem, 3.2vw, 2.6rem); letter-spacing: .04em; overflow-wrap: anywhere; }}
+.cover-result strong {{ color: var(--green); font-size: clamp(1.6rem, 3.2vw, 2.6rem); letter-spacing: .04em; overflow-wrap: anywhere; }}
 .result-score {{ font-size: 1.05rem; font-weight: 700; }}
 .supporting-heading {{ margin-top: 24px; font-size: clamp(1.35rem, 2vw, 1.8rem); letter-spacing: -.02em; }}
-.overview {{ display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; margin: 38px 0 28px; }}
-.overview-item {{ display: grid; gap: 6px; padding: 17px; background: rgba(27,32,48,.55); }}
+.overview-hint {{ margin: 5px 0 -12px; color: var(--muted); font-size: .88rem; }}
+.overview {{ display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 14px; margin: 28px 0; }}
+.overview-item {{ position: relative; min-width: 0; }}
+.overview-trigger {{ width: 100%; min-height: 146px; display: grid; justify-items: center; align-content: center; gap: 8px; padding: 14px 8px; border: 2px solid var(--tile); background: var(--panel); color: var(--text); font: inherit; cursor: pointer; transition: border-color .15s, transform .15s; }}
+.overview-trigger:hover, .overview-trigger:focus-visible {{ border-color: var(--green); transform: translateY(-2px); outline: none; }}
 .overview-position, .rank, .chart-heading p {{ color: var(--muted); font-size: .72rem; font-weight: 750; letter-spacing: .1em; }}
-.overview-item strong {{ color: var(--accent); font-size: 2.2rem; }}
-.overview-item span:last-child {{ color: var(--muted); font-size: .86rem; }}
+.overview-letter {{ display: grid; place-items: center; width: 54px; height: 54px; border: 2px solid var(--green); background: var(--green); color: white; font-size: 2rem; font-weight: 800; }}
+.overview-frequency {{ color: var(--muted); font-size: .86rem; }}
+.letter-tooltip {{ position: absolute; z-index: 5; top: calc(100% + 10px); left: 50%; width: min(290px, calc(100vw - 40px)); padding: 14px; transform: translate(-50%, 6px); border: 1px solid #5a5a5c; background: #222223; box-shadow: 0 8px 26px rgba(0,0,0,.55); opacity: 0; visibility: hidden; pointer-events: none; transition: opacity .12s, transform .12s, visibility .12s; }}
+.overview-item:hover .letter-tooltip, .overview-trigger:focus + .letter-tooltip {{ opacity: 1; visibility: visible; transform: translate(-50%, 0); }}
+.letter-tooltip > strong, .tooltip-caption {{ display: block; }}
+.letter-tooltip > strong {{ font-size: .95rem; }}
+.tooltip-caption {{ margin: 3px 0 10px; color: var(--muted); font-size: .75rem; }}
+.tooltip-rows {{ display: grid; gap: 4px; }}
+.tooltip-row {{ display: grid; grid-template-columns: 28px 1fr auto; align-items: center; gap: 8px; padding: 5px 7px; background: #303031; font-size: .8rem; }}
+.tooltip-row b {{ display: grid; place-items: center; width: 24px; height: 24px; background: var(--green); color: #fff; }}
+.tooltip-row span {{ color: var(--muted); }}
+.tooltip-row strong {{ font-variant-numeric: tabular-nums; }}
 .top-five {{ display: grid; grid-template-columns: repeat(5, 1fr); gap: 10px; margin: 30px 0 28px; }}
-.top-card {{ position: relative; display: grid; gap: 5px; padding: 15px; background: rgba(27,32,48,.55); }}
+.top-card {{ position: relative; display: grid; gap: 5px; padding: 15px; border: 1px solid var(--tile); background: var(--panel); }}
 .rank {{ letter-spacing: 0; }}
-.top-letter {{ color: var(--accent); font-size: 2.25rem; font-weight: 800; line-height: 1.05; }}
+.top-letter {{ color: var(--green); font-size: 2.25rem; font-weight: 800; line-height: 1.05; }}
 .top-value {{ font-weight: 700; font-variant-numeric: tabular-nums; }}
 .top-percent {{ color: var(--muted); font-size: .88rem; }}
 .chart-heading {{ display: flex; justify-content: space-between; align-items: baseline; gap: 16px; margin: 8px 0 2px; }}
@@ -467,27 +496,27 @@ h3 {{ margin: 0; font-size: 1.1rem; }}
 .chart {{ display: block; width: 100%; max-height: 62vh; overflow: visible; margin-top: 12px; }}
 .axis-label {{ fill: var(--muted); font-size: 10px; font-weight: 700; letter-spacing: .1em; }}
 .letter-label {{ fill: var(--muted); font-size: 15px; font-weight: 700; }}
-.bar {{ fill: var(--bar); }}
-.top-five .bar {{ fill: var(--accent); }}
+.bar {{ fill: var(--tile); }}
+.top-five .bar {{ fill: var(--green); }}
 .count-label, .percent-label {{ fill: var(--text); font-size: 14px; font-variant-numeric: tabular-nums; }}
 .position-slide .slide-content {{ padding: 12px 0; }}
 .simulation-chart {{ max-width: 720px; margin: 20px 0; }}
 .simulation-chart h3 {{ margin-bottom: 12px; }}
 .turn-row {{ display: grid; grid-template-columns: 90px minmax(80px, 1fr) 56px; gap: 12px; align-items: center; margin: 8px 0; color: var(--muted); font-size: .9rem; }}
 .turn-row strong {{ color: var(--text); text-align: right; font-variant-numeric: tabular-nums; }}
-.turn-track {{ height: 12px; overflow: hidden; border-radius: 6px; background: rgba(165,172,192,.18); }}
-.turn-track span {{ display: block; height: 100%; border-radius: inherit; background: var(--accent); }}
+.turn-track {{ height: 12px; overflow: hidden; border-radius: 0; background: var(--tile); }}
+.turn-track span {{ display: block; height: 100%; border-radius: inherit; background: var(--green); }}
 .simulation-example, .feedback-key {{ margin: 16px 0; color: var(--muted); line-height: 1.7; overflow-wrap: anywhere; }}
 .feedback-key {{ margin-top: -10px; font-size: .86rem; }}
 .simulation-example strong {{ color: var(--text); }}
-.feedback-pattern {{ color: var(--accent); font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: .85em; }}
+.feedback-pattern {{ color: var(--green); font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: .85em; }}
 .strategy-highlights {{ display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; margin: 24px 0; }}
-.strategy-highlights > div {{ padding: 18px 0; border-top: 2px solid var(--accent); }}
+.strategy-highlights > div {{ padding: 18px 0; border-top: 2px solid var(--green); }}
 .strategy-highlights span {{ color: var(--muted); font-size: .72rem; font-weight: 800; letter-spacing: .12em; }}
-.strategy-highlights strong {{ display: block; margin-top: 5px; color: var(--accent); font-size: 2.7rem; }}
+.strategy-highlights strong {{ display: block; margin-top: 5px; color: var(--green); font-size: 2.7rem; }}
 .strategy-highlights p, .strategy-subtitle, .strategy-baseline, .strategy-caveat {{ color: var(--muted); line-height: 1.45; }}
 .strategy-highlights p {{ margin: 4px 0 0; }}
-.metric-note {{ margin: 0 0 18px; padding: 12px 14px; background: rgba(27,32,48,.55); }}
+.metric-note {{ margin: 0 0 18px; padding: 12px 14px; border: 1px solid var(--tile); background: var(--panel); }}
 .metric-note strong, .strategy-caveat strong {{ color: var(--text); }}
 .strategy-tables {{ display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }}
 .strategy-panel h3 {{ font-size: 1.2rem; }}
@@ -495,27 +524,29 @@ h3 {{ margin: 0; font-size: 1.1rem; }}
 .strategy-panel table {{ width: 100%; border-collapse: collapse; text-align: left; }}
 .strategy-panel th, .strategy-panel td {{ padding: 7px 8px; }}
 .strategy-panel thead {{ color: var(--muted); font-size: .65rem; letter-spacing: .08em; }}
-.strategy-panel tbody tr {{ background: rgba(27,32,48,.42); }}
-.strategy-panel tbody tr:nth-child(odd) {{ background: rgba(27,32,48,.68); }}
+.strategy-panel tbody tr {{ background: #222223; }}
+.strategy-panel tbody tr:nth-child(odd) {{ background: #2a2a2b; }}
 .strategy-rank {{ color: var(--muted); width: 42px; }}
-.strategy-word {{ color: var(--accent); font-size: 1rem; letter-spacing: .07em; }}
+.strategy-word {{ color: var(--green); font-size: 1rem; letter-spacing: .07em; }}
 .strategy-score {{ display: block; font-weight: 750; font-variant-numeric: tabular-nums; }}
 .strategy-extra {{ display: block; color: var(--muted); font-size: .72rem; }}
 .strategy-baseline {{ margin: 20px 0 6px; }}
 .strategy-baseline strong {{ color: var(--text); }}
 .strategy-caveat {{ margin: 0; font-size: .8rem; }}
-.findings-nav {{ position: fixed; z-index: 2; inset: 0 0 auto; display: flex; align-items: center; gap: 8px; padding: 8px max(5vw, 24px); overflow-x: auto; background: rgba(16,19,29,.94); border-bottom: 1px solid rgba(165,172,192,.2); }}
+.findings-nav {{ position: fixed; z-index: 10; inset: 0 0 auto; display: flex; align-items: center; gap: 8px; padding: 8px max(5vw, 24px); overflow-x: auto; background: #121213; border-bottom: 1px solid #3a3a3c; }}
 .findings-label {{ flex: 0 0 auto; margin-right: 4px; color: var(--muted); font-size: .68rem; font-weight: 800; letter-spacing: .12em; }}
-.finding-button {{ flex: 0 0 auto; padding: 8px 11px; border: 1px solid rgba(165,172,192,.35); border-radius: 4px; background: transparent; color: var(--text); font: inherit; font-size: .78rem; font-weight: 700; cursor: pointer; }}
-.finding-button:hover, .finding-button[aria-current="location"] {{ border-color: var(--accent); color: var(--accent); }}
-.finding-button:focus-visible {{ outline: 2px solid var(--accent); outline-offset: 2px; }}
+.finding-button {{ flex: 0 0 auto; padding: 8px 11px; border: 1px solid var(--tile); background: #1a1a1b; color: var(--text); font: inherit; font-size: .78rem; font-weight: 700; cursor: pointer; }}
+.finding-button:hover, .finding-button[aria-current="location"] {{ border-color: var(--green); color: #fff; background: var(--green); }}
+.finding-button:focus-visible {{ outline: 2px solid #fff; outline-offset: 2px; }}
 @media (max-width: 700px) {{
     .findings-nav {{ padding: 8px 20px; }}
     .slide {{ padding: 68px 20px 30px; }}
   .overview, .top-five {{ grid-template-columns: repeat(2, 1fr); }}
   .overview-item:last-child, .top-card:last-child {{ grid-column: span 2; }}
-  .cover-content {{ overflow: auto; max-height: calc(100vh - 100px); }}
   .overview {{ margin: 18px 0; }}
+  .overview-trigger {{ min-height: 122px; }}
+  .letter-tooltip {{ position: fixed; top: auto; bottom: 12px; left: 50%; width: min(320px, calc(100vw - 24px)); transform: translate(-50%, 6px); }}
+  .overview-item:hover .letter-tooltip, .overview-trigger:focus + .letter-tooltip {{ transform: translate(-50%, 0); }}
   .chart-heading {{ align-items: flex-start; flex-direction: column; gap: 4px; }}
   .chart {{ max-height: 55vh; }} .slide-content {{ overflow: auto; max-height: calc(100vh - 100px); }}
   .strategy-tables, .strategy-highlights {{ grid-template-columns: 1fr; }}
@@ -525,7 +556,6 @@ h3 {{ margin: 0; font-size: 1.1rem; }}
 }}
 @media (max-height: 700px) and (min-width: 701px) {{
   .slide {{ align-items: start; padding-top: 82px; padding-bottom: 24px; }}
-  .cover-content {{ overflow: auto; max-height: calc(100vh - 110px); }}
   h1 {{ margin: 14px 0; font-size: clamp(3rem, 7vw, 5rem); }}
   .overview {{ margin: 20px 0 16px; }}
   .position-slide .top-five {{ margin: 18px 0; }}
@@ -539,7 +569,7 @@ h3 {{ margin: 0; font-size: 1.1rem; }}
 </head>
 <body>
 <nav class="findings-nav" aria-label="Research findings">
-<span class="findings-label">JUMP TO</span>
+<span class="findings-label">WORDLE DATA LAB</span>
 {finding_buttons}
 </nav>
 <main class="deck" id="deck">
