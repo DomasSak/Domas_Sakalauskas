@@ -66,6 +66,7 @@ pip install -r requirements.txt
 python scripts/1_txt_to_csv.py   # raw txt -> data/processed/Archigos_4.1.csv
 python scripts/2_clean_data.py   # adds continent, flags, decades -> data/processed/Archigos_4.1_clean.csv
 python scripts/3_analyze.py      # shares by continent and decade -> results/by_decade.csv
+python scripts/4_sensitivity_analysis.py   # Middle East separate, Russia in Asia -> results/sensitivity_by_decade.csv
 ```
 
 `scripts/explore.py` is for exploration only and is not part of the rebuild.
