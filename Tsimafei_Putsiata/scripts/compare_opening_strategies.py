@@ -256,7 +256,6 @@ def summarize_strategies(simulation_rows):
             raise ValueError(f'No simulation results for {strategy["strategy"]}')
 
         solved_rows = [row for row in rows if row['solved']]
-        solved_guesses = [row['guesses_to_solve'] for row in solved_rows]
         summaries.append({
             'strategy': strategy['strategy'],
             'name': strategy['name'],
@@ -264,9 +263,6 @@ def summarize_strategies(simulation_rows):
             'answer_count': len(rows),
             'solved_count': len(solved_rows),
             'solve_rate_pct': len(solved_rows) / len(rows) * 100,
-            'average_guesses_solved': (
-                sum(solved_guesses) / len(solved_guesses) if solved_guesses else ''
-            ),
             'average_guesses_all_games': sum(
                 row['guesses_used'] for row in rows
             ) / len(rows),
@@ -437,11 +433,9 @@ def main():
         'opening_guess',
         'solved_count',
         'solve_rate_pct',
-        'average_guesses_solved',
         'average_guesses_all_games',
     ]].to_string(index=False, formatters={
         'solve_rate_pct': '{:.1f}%'.format,
-        'average_guesses_solved': lambda value: f'{float(value):.2f}',
         'average_guesses_all_games': '{:.2f}'.format,
     }))
     print(f'\nPrimary paths saved to {SIMULATION_FILE}')

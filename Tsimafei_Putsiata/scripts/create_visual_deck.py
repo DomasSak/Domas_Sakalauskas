@@ -169,7 +169,6 @@ def load_strategy_comparison(answer_count):
             'answer_count',
             'solved_count',
             'solve_rate_pct',
-            'average_guesses_solved',
             'average_guesses_all_games',
         }
         if reader.fieldnames is None or not expected_columns.issubset(reader.fieldnames):
@@ -196,7 +195,6 @@ def load_strategy_comparison(answer_count):
         row['answer_count'] = int(row['answer_count'])
         row['solved_count'] = int(row['solved_count'])
         row['solve_rate_pct'] = float(row['solve_rate_pct'])
-        row['average_guesses_solved'] = float(row['average_guesses_solved'])
         row['average_guesses_all_games'] = float(row['average_guesses_all_games'])
         if row['answer_count'] != answer_count:
             raise ValueError(
@@ -274,7 +272,6 @@ def render_strategy_comparison_table(comparison):
         f'<td>{html.escape(row["opening_guess"].upper())}</td>'
         f'<td><strong>{row["solve_rate_pct"]:.1f}%</strong>'
         f'<span class="strategy-extra">{row["solved_count"]:,} / {row["answer_count"]:,}</span></td>'
-        f'<td>{row["average_guesses_solved"]:.2f}</td>'
         f'<td>{row["average_guesses_all_games"]:.2f}</td>'
         '</tr>'
         for row in comparison
@@ -283,8 +280,7 @@ def render_strategy_comparison_table(comparison):
         '<div class="comparison-table-wrap"><table class="comparison-table">'
         '<caption>All strategies tested against the same possible solutions, with the same six-guess limit.</caption>'
         '<thead><tr><th scope="col">STRATEGY</th><th scope="col">FIRST GUESS</th>'
-        '<th scope="col">SOLVED WITHIN 6</th><th scope="col">AVG. GUESSES WHEN SOLVED</th>'
-        '<th scope="col">AVG. GUESSES PER ANSWER</th></tr></thead>'
+        '<th scope="col">SOLVED WITHIN 6</th><th scope="col">AVG. GUESSES PER ANSWER</th></tr></thead>'
         f'<tbody>{rows}</tbody></table></div>'
     )
 
@@ -332,11 +328,7 @@ def render_simulation_slide(simulation, answer_count, comparison):
     solved_games = [row for row in simulation if row['solved']]
     opening_guess = simulation[0]['guess_sequence'].split(' > ')[0].upper()
     solved_rate = len(solved_games) / len(simulation) * 100
-    average_guesses = (
-        sum(row['guesses_to_solve'] for row in solved_games) / len(solved_games)
-        if solved_games
-        else None
-    )
+    average_guesses_all_games = sum(row['guesses_used'] for row in simulation) / len(simulation)
     turn_counts = Counter(row['guesses_to_solve'] for row in solved_games)
     bars = ''.join(
         '<div class="turn-row">'
@@ -375,16 +367,17 @@ def render_simulation_slide(simulation, answer_count, comparison):
         f'<div><span>OATER BASELINE · SOLVED WITHIN {MAX_SIMULATION_GUESSES}</span>'
         f'<strong>{solved_rate:.1f}%</strong>'
         f'<p>{len(solved_games):,} of {len(simulation):,} possible solutions</p></div>'
-        f'<div><span>OATER BASELINE · AVG. WHEN SOLVED</span><strong>{average_guesses:.2f}</strong>'
-        f'<p>Across solved simulations; unsolved cases are also shown in the solve rate.</p></div>'
+        f'<div><span>OATER BASELINE · AVG. GUESSES PER ANSWER</span>'
+        f'<strong>{average_guesses_all_games:.2f}</strong>'
+        '<p>All possible solutions are included; games that reach the six-guess limit count as six.</p></div>'
         '</div>'
         '<div class="simulation-chart"><h3>Guesses used to solve</h3>'
         f'{bars}</div>'
         '<h3 class="comparison-heading">How do the strategies compare?</h3>'
         + render_strategy_comparison_table(comparison)
-        + '<p class="strategy-caveat comparison-note"><strong>Comparison rules:</strong> “average guesses when '
-        'solved” excludes failures; “average guesses per answer” includes every test, with each unsolved game '
-        'counted as six guesses. Candidate-only chooses from the remaining possible answers; CRANE uses the '
+        + '<p class="strategy-caveat comparison-note"><strong>Comparison rules:</strong> average guesses per answer '
+        'includes every test, with each unsolved game counted as six guesses. Candidate-only chooses from the '
+        'remaining possible answers; CRANE uses the '
         'letter-frequency follow-up rule; expected-remaining selects guesses that minimize the average number of '
         'candidates left after feedback. OATER is held fixed to compare the two adaptive policies.</p>'
         '<p class="metric-note"><strong>How the strategy works:</strong> after a guess, use the green, yellow, and '
@@ -485,7 +478,7 @@ def render_letter_overview_slide(overview, dialogs):
 def render_deck(statistics, rankings, simulation, comparison, total_words):
     solved_games = [row for row in simulation if row['solved']]
     solved_rate = len(solved_games) / len(simulation) * 100
-    average_guesses = sum(row['guesses_to_solve'] for row in solved_games) / len(solved_games)
+    average_guesses_all_games = sum(row['guesses_used'] for row in simulation) / len(simulation)
     overview = ''.join(
         f'<div class="overview-item">'
         f'<button type="button" class="overview-trigger" aria-haspopup="dialog" '
@@ -512,8 +505,9 @@ def render_deck(statistics, rankings, simulation, comparison, total_words):
         f'<div><span>OATER BASELINE · SOLVED WITHIN {MAX_SIMULATION_GUESSES}</span>'
         f'<strong>{solved_rate:.1f}%</strong>'
         f'<p>{len(solved_games):,} of {len(simulation):,} possible solutions</p></div>'
-        f'<div><span>OATER BASELINE · AVG. WHEN SOLVED</span><strong>{average_guesses:.2f}</strong>'
-        '<p>Among solutions reached within the guess limit</p></div>'
+        f'<div><span>OATER BASELINE · AVG. GUESSES PER ANSWER</span>'
+        f'<strong>{average_guesses_all_games:.2f}</strong>'
+        '<p>All possible solutions are included; games that reach the six-guess limit count as six.</p></div>'
         '</div>'
         '<p class="metric-note"><strong>What this result means:</strong> these headline values are the OATER '
         'letter-frequency baseline. The next section compares four deterministic policies on the same solution '
