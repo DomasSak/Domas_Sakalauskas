@@ -292,11 +292,11 @@ def render_guess_rater():
         for position in range(1, 6)
     )
     return (
-        '<section class="guess-rater" aria-labelledby="guess-rater-heading">'
-        '<div><p class="eyebrow">TRY YOUR OWN WORD</p>'
-        '<h3 id="guess-rater-heading">How strong is your opener?</h3>'
-        '<p class="strategy-subtitle">Enter a five-letter word to rate its distinct-letter coverage '
-        'against the possible solutions.</p></div>'
+        '<div class="guess-rater" aria-labelledby="guess-rater-heading">'
+        '<p class="eyebrow">TRY YOUR OWN WORD</p>'
+        '<h2 id="guess-rater-heading">How strong is your opener?</h2>'
+        '<p class="guess-rater-intro">Enter a five-letter word to rate its distinct-letter coverage '
+        'against the possible solutions.</p>'
         '<form id="guess-rater-form" class="guess-rater-form" novalidate>'
         f'<div class="guess-rater-tiles" aria-label="Five-letter guess">{tiles}</div>'
         '<button class="guess-rater-submit" type="submit">Rate guess</button>'
@@ -306,7 +306,7 @@ def render_guess_rater():
         '<p class="guess-rater-note">The score compares average distinct letters found per solution '
         'with the top score. OATER, ORATE, and ROATE score 100. It measures opener coverage, '
         'not your chance of winning or the strength of a complete strategy.</p>'
-        '</section>'
+        '</div>'
     )
 
 
@@ -333,7 +333,6 @@ def render_strategy_slide(statistics, rankings, total_words):
         '<p class="metric-note"><strong>How to read this:</strong> for each solution, count how many different '
         'letters from the guess appear anywhere in it, then average that count across the solution list. '
         'Repeated copies of a letter count once.</p>'
-        + render_guess_rater()
         + '<div class="strategy-tables">'
         + render_ranking_table(
             f'Top {TOP_OPENING_GUESSES} opening combinations by distinct letters found',
@@ -473,6 +472,16 @@ def render_letter_overview_slide(overview, dialogs):
     )
 
 
+def render_guess_rater_slide():
+    return (
+        '<section class="slide guess-rater-slide">'
+        '<div class="guess-rater-content">'
+        '<p class="eyebrow">WORDLE · OPENER LAB</p>'
+        + render_guess_rater()
+        + '</div></section>'
+    )
+
+
 def render_deck(statistics, rankings, simulation, comparison, valid_words, solutions, total_words):
     solved_games = [row for row in simulation if row['solved']]
     solved_rate = len(solved_games) / len(simulation) * 100
@@ -518,6 +527,7 @@ def render_deck(statistics, rankings, simulation, comparison, valid_words, solut
     slides.append(render_simulation_slide(simulation, total_words, comparison))
     slides.append(render_strategy_slide(statistics, rankings, total_words))
     slides.append(render_letter_overview_slide(overview, position_dialogs))
+    slides.append(render_guess_rater_slide())
 
     return f'''<!doctype html>
 <html lang="en">
@@ -615,27 +625,29 @@ h3 {{ margin: 0; font-size: 1.1rem; }}
 .strategy-baseline {{ margin: 20px 0 6px; }}
 .strategy-baseline strong {{ color: var(--text); }}
 .strategy-caveat {{ margin: 0; font-size: .8rem; }}
-.guess-rater {{ display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 12px 24px; align-items: center; margin: 24px 0; padding: 18px; border: 1px solid var(--tile); background: var(--panel); }}
-.guess-rater h3 {{ margin: 0; font-size: 1.25rem; }}
-.guess-rater .eyebrow {{ margin: 0 0 6px; }}
-.guess-rater .strategy-subtitle {{ margin-bottom: 0; }}
-.guess-rater-form {{ display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 12px; }}
-.guess-rater-tiles {{ display: flex; gap: 5px; }}
-.guess-rater-tile {{ width: 48px; height: 52px; border: 2px solid #565758; border-radius: 0; background: var(--bg); color: var(--text); font: inherit; font-size: 1.65rem; font-weight: 800; text-align: center; text-transform: uppercase; }}
+.guess-rater-slide {{ text-align: center; }}
+.guess-rater-content {{ width: min(900px, 100%); margin: 0 auto; }}
+.guess-rater {{ display: flex; flex-direction: column; align-items: center; gap: 20px; width: 100%; margin: 24px auto; padding: clamp(24px, 6vw, 64px); border: 1px solid #565758; background: var(--panel); }}
+.guess-rater .eyebrow {{ margin: 0; }}
+.guess-rater h2 {{ margin: 0; }}
+.guess-rater-intro {{ max-width: 620px; margin: 0; color: var(--muted); font-size: clamp(1.05rem, 2.2vw, 1.35rem); line-height: 1.5; }}
+.guess-rater-form {{ display: flex; flex-direction: column; align-items: center; gap: 22px; width: 100%; }}
+.guess-rater-tiles {{ display: flex; justify-content: center; gap: clamp(6px, 1.5vw, 12px); }}
+.guess-rater-tile {{ width: clamp(52px, 11vw, 82px); height: clamp(58px, 12vw, 88px); border: 2px solid #565758; border-radius: 0; background: var(--bg); color: var(--text); font: inherit; font-size: clamp(2rem, 6vw, 3.25rem); font-weight: 800; text-align: center; text-transform: uppercase; }}
 .guess-rater-tile:focus {{ border-color: var(--green); outline: none; }}
-.guess-rater-submit {{ min-height: 48px; padding: 0 16px; border: 0; background: var(--green); color: white; font: inherit; font-weight: 800; cursor: pointer; }}
+.guess-rater-submit {{ min-height: 58px; min-width: 180px; padding: 0 28px; border: 0; background: var(--green); color: white; font: inherit; font-size: 1.1rem; font-weight: 800; cursor: pointer; }}
 .guess-rater-submit:hover, .guess-rater-submit:focus-visible {{ background: #6aaa64; outline: 2px solid white; outline-offset: 2px; }}
-.guess-rater-result {{ grid-column: 1 / -1; display: flex; align-items: center; gap: 14px; padding: 14px; border-left: 4px solid var(--green); background: var(--bg); }}
+.guess-rater-result {{ display: flex; flex-direction: column; align-items: center; gap: 10px; width: min(620px, 100%); padding: 20px; border-top: 4px solid var(--green); background: var(--bg); }}
 .guess-rater-result[hidden] {{ display: none; }}
-.guess-rater-result p {{ margin: 4px 0 0; color: var(--muted); line-height: 1.45; }}
-.guess-rating-score {{ min-width: 62px; color: var(--green); font-size: 2.4rem; line-height: 1; text-align: center; }}
+.guess-rater-result p {{ margin: 8px 0 0; color: var(--muted); line-height: 1.5; }}
+.guess-rating-score {{ color: var(--green); font-size: clamp(3rem, 8vw, 5rem); line-height: 1; text-align: center; }}
 .guess-rating-strong {{ border-color: var(--green); }}
 .guess-rating-average {{ border-color: var(--yellow); }}
 .guess-rating-average .guess-rating-score {{ color: var(--yellow); }}
 .guess-rating-low {{ border-color: #b15a4a; }}
 .guess-rating-low .guess-rating-score, .guess-rating-error {{ color: #e27d6b; }}
-.guess-rating-error {{ display: block; border-color: #b15a4a; font-weight: 700; }}
-.guess-rater-note {{ grid-column: 1 / -1; margin: 0; color: var(--muted); font-size: .82rem; line-height: 1.45; }}
+.guess-rating-error {{ display: block; border-top-color: #b15a4a; color: #e27d6b; font-weight: 700; }}
+.guess-rater-note {{ max-width: 660px; margin: 0; color: var(--muted); font-size: .9rem; line-height: 1.5; }}
 @media (max-width: 700px) {{
     .slide {{ padding: 30px 20px; }}
   .overview {{ grid-template-columns: repeat(2, 1fr); }}
@@ -655,9 +667,7 @@ h3 {{ margin: 0; font-size: 1.1rem; }}
   .position-dialog .rank {{ font-size: .62rem; }}
   .strategy-tables, .strategy-highlights {{ grid-template-columns: 1fr; }}
   .strategy-highlights {{ gap: 8px; }}
-  .guess-rater {{ grid-template-columns: 1fr; }}
-  .guess-rater-form {{ justify-content: flex-start; }}
-  .guess-rater-tile {{ width: 44px; height: 48px; }}
+  .guess-rater {{ gap: 18px; }}
   .strategy-panel th, .strategy-panel td {{ padding: 6px 4px; }}
   .turn-row {{ grid-template-columns: 72px minmax(40px, 1fr) 42px; gap: 8px; }}
 }}
@@ -721,7 +731,7 @@ guessRaterForm.addEventListener('submit', event => {{
     return;
   }}
   if (!validWords.has(guess)) {{
-    guessRaterResult.textContent = 'That word is not in the supplied guess or solution lists, so it cannot be rated.';
+    guessRaterResult.textContent = 'This is not a valid word.';
     guessRaterResult.classList.add('guess-rating-error');
     return;
   }}

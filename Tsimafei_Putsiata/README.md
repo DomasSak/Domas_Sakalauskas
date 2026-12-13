@@ -48,7 +48,7 @@ After each guess, duplicate-aware green/yellow/gray feedback filters the remaini
 
 The app generator combines solution-list letter statistics, opening-guess rankings, and multi-turn strategy comparisons into `results/letter_position_visual_deck.html`. Open the HTML file in a browser and scroll through the analysis. In the solution-letter section, select a position tile to open its full frequency summary and chart.
 
-The opening-analysis section includes a five-letter guess rater. It scores a word by its average number of distinct letters present in a possible solution, normalized against the highest-scoring letter combination; OATER, ORATE, and ROATE each receive 100. It also reports how many solutions contain at least one of the guessed letters and gives a brief qualitative assessment. This is a relative letter-coverage score for opening guesses, not a win probability or a measure of a complete adaptive strategy. Only words in the supplied guess or solution lists can be rated.
+The final app section includes a centered five-letter guess rater. It scores a word by its average number of distinct letters present in a possible solution, normalized against the highest-scoring letter combination; OATER, ORATE, and ROATE each receive 100. It also reports how many solutions contain at least one of the guessed letters and gives a brief qualitative assessment. This is a relative letter-coverage score for opening guesses, not a win probability or a measure of a complete adaptive strategy. Only words in the supplied guess or solution lists can be rated.
 
 ## Project structure
 
