@@ -14,6 +14,7 @@ ALPHABET = set('abcdefghijklmnopqrstuvwxyz')
 BAR_WIDTH = 740
 ROW_HEIGHT = 32
 MAX_SIMULATION_GUESSES = 6
+TOP_OPENING_GUESSES = 5
 
 
 def load_statistics():
@@ -158,7 +159,7 @@ def load_simulation(answers, guesses):
 
 def render_ranking_table(title, subtitle, rows, score_key, score_label):
     table_rows = []
-    for row in rows[:10]:
+    for row in rows[:TOP_OPENING_GUESSES]:
         score = row[score_key]
         extra = (
             f'<span class="strategy-extra">{row["answer_coverage_pct"]:.1f}% of solutions contain '
@@ -210,7 +211,7 @@ def render_strategy_slide(statistics, rankings, total_words):
         'Repeated copies of a letter count once.</p>'
         '<div class="strategy-tables">'
         + render_ranking_table(
-            'Top guesses by distinct letters found',
+            f'Top {TOP_OPENING_GUESSES} guesses by distinct letters found',
             'Primary metric · the supporting percentage reports solutions with at least one matching letter.',
             coverage_order,
             'expected_distinct_letter_hits',
