@@ -9,6 +9,7 @@ RESULTS_DIR = ROOT / 'results'
 STATS_FILE = ROOT / 'data/processed/letter_position_statistics.csv'
 RANKINGS_FILE = ROOT / 'data/processed/opening_strategy_rankings.csv'
 SIMULATION_FILE = ROOT / 'data/processed/multi_turn_simulation.csv'
+STRATEGY_COMPARISON_FILE = ROOT / 'data/processed/strategy_comparison.csv'
 OUTPUT_FILE = RESULTS_DIR / 'letter_position_visual_deck.html'
 ALPHABET = set('abcdefghijklmnopqrstuvwxyz')
 BAR_WIDTH = 740
@@ -158,6 +159,57 @@ def load_simulation(answers, guesses):
     return simulation
 
 
+def load_strategy_comparison(answer_count):
+    with STRATEGY_COMPARISON_FILE.open(newline='', encoding='utf-8') as file:
+        reader = csv.DictReader(file)
+        expected_columns = {
+            'strategy',
+            'name',
+            'opening_guess',
+            'answer_count',
+            'solved_count',
+            'solve_rate_pct',
+            'average_guesses_solved',
+            'average_guesses_all_games',
+        }
+        if reader.fieldnames is None or not expected_columns.issubset(reader.fieldnames):
+            raise ValueError(
+                f'{STRATEGY_COMPARISON_FILE} is missing required comparison columns'
+            )
+        comparison = list(reader)
+
+    expected_strategies = {
+        'letter_frequency_oater',
+        'candidate_only',
+        'crane_frequency',
+        'expected_remaining_oater',
+    }
+    if {row['strategy'] for row in comparison} != expected_strategies:
+        raise ValueError(
+            f'{STRATEGY_COMPARISON_FILE} must include exactly one row for each strategy. '
+            'Run scripts/compare_opening_strategies.py again.'
+        )
+    if len(comparison) != len(expected_strategies):
+        raise ValueError(f'{STRATEGY_COMPARISON_FILE} contains duplicate strategy rows')
+
+    for row in comparison:
+        row['answer_count'] = int(row['answer_count'])
+        row['solved_count'] = int(row['solved_count'])
+        row['solve_rate_pct'] = float(row['solve_rate_pct'])
+        row['average_guesses_solved'] = float(row['average_guesses_solved'])
+        row['average_guesses_all_games'] = float(row['average_guesses_all_games'])
+        if row['answer_count'] != answer_count:
+            raise ValueError(
+                f'{STRATEGY_COMPARISON_FILE} has results for {row["answer_count"]} answers, '
+                f'but the current solution list contains {answer_count}. '
+                'Run scripts/compare_opening_strategies.py again.'
+            )
+        if not 0 <= row['solved_count'] <= answer_count:
+            raise ValueError(f'Invalid solved count for {row["strategy"]}')
+
+    return comparison
+
+
 def group_anagram_guesses(rankings):
     groups = {}
     for row in rankings:
@@ -215,6 +267,28 @@ def render_ranking_table(title, subtitle, rows, score_key, score_label):
     )
 
 
+def render_strategy_comparison_table(comparison):
+    rows = ''.join(
+        '<tr>'
+        f'<th scope="row">{html.escape(row["name"])}</th>'
+        f'<td>{html.escape(row["opening_guess"].upper())}</td>'
+        f'<td><strong>{row["solve_rate_pct"]:.1f}%</strong>'
+        f'<span class="strategy-extra">{row["solved_count"]:,} / {row["answer_count"]:,}</span></td>'
+        f'<td>{row["average_guesses_solved"]:.2f}</td>'
+        f'<td>{row["average_guesses_all_games"]:.2f}</td>'
+        '</tr>'
+        for row in comparison
+    )
+    return (
+        '<div class="comparison-table-wrap"><table class="comparison-table">'
+        '<caption>All strategies tested against the same possible solutions, with the same six-guess limit.</caption>'
+        '<thead><tr><th scope="col">STRATEGY</th><th scope="col">FIRST GUESS</th>'
+        '<th scope="col">SOLVED WITHIN 6</th><th scope="col">AVG. GUESSES WHEN SOLVED</th>'
+        '<th scope="col">AVG. GUESSES PER ANSWER</th></tr></thead>'
+        f'<tbody>{rows}</tbody></table></div>'
+    )
+
+
 def render_strategy_slide(statistics, rankings, total_words):
     coverage_order = group_anagram_guesses(rankings)
     best_coverage_score = coverage_order[0]['expected_distinct_letter_hits']
@@ -254,7 +328,7 @@ def render_strategy_slide(statistics, rankings, total_words):
     )
 
 
-def render_simulation_slide(simulation, answer_count):
+def render_simulation_slide(simulation, answer_count, comparison):
     solved_games = [row for row in simulation if row['solved']]
     opening_guess = simulation[0]['guess_sequence'].split(' > ')[0].upper()
     solved_rate = len(solved_games) / len(simulation) * 100
@@ -298,13 +372,21 @@ def render_simulation_slide(simulation, answer_count):
         f'<p class="slide-intro">Starting with {opening_guess}, we test the same feedback-driven strategy against '
         f'each of {answer_count:,} possible solutions, allowing up to {MAX_SIMULATION_GUESSES} guesses per game.</p>'
         '<div class="strategy-highlights">'
-        f'<div><span>SOLVED WITHIN {MAX_SIMULATION_GUESSES} GUESSES</span><strong>{solved_rate:.1f}%</strong>'
+        f'<div><span>OATER BASELINE · SOLVED WITHIN {MAX_SIMULATION_GUESSES}</span>'
+        f'<strong>{solved_rate:.1f}%</strong>'
         f'<p>{len(solved_games):,} of {len(simulation):,} possible solutions</p></div>'
-        f'<div><span>AVERAGE GUESSES PER SOLVED GAME</span><strong>{average_guesses:.2f}</strong>'
+        f'<div><span>OATER BASELINE · AVG. WHEN SOLVED</span><strong>{average_guesses:.2f}</strong>'
         f'<p>Across solved simulations; unsolved cases are also shown in the solve rate.</p></div>'
         '</div>'
         '<div class="simulation-chart"><h3>Guesses used to solve</h3>'
         f'{bars}</div>'
+        '<h3 class="comparison-heading">How do the strategies compare?</h3>'
+        + render_strategy_comparison_table(comparison)
+        + '<p class="strategy-caveat comparison-note"><strong>Comparison rules:</strong> “average guesses when '
+        'solved” excludes failures; “average guesses per answer” includes every test, with each unsolved game '
+        'counted as six guesses. Candidate-only chooses from the remaining possible answers; CRANE uses the '
+        'letter-frequency follow-up rule; expected-remaining selects guesses that minimize the average number of '
+        'candidates left after feedback. OATER is held fixed to compare the two adaptive policies.</p>'
         '<p class="metric-note"><strong>How the strategy works:</strong> after a guess, use the green, yellow, and '
         'gray feedback to remove solutions that do not fit. Then choose a word expected to reveal many distinct '
         'letters among the remaining candidates. Ties favor broader candidate coverage, then remaining solution '
@@ -400,7 +482,7 @@ def render_letter_overview_slide(overview, dialogs):
     )
 
 
-def render_deck(statistics, rankings, simulation, total_words):
+def render_deck(statistics, rankings, simulation, comparison, total_words):
     solved_games = [row for row in simulation if row['solved']]
     solved_rate = len(solved_games) / len(simulation) * 100
     average_guesses = sum(row['guesses_to_solve'] for row in solved_games) / len(solved_games)
@@ -424,20 +506,21 @@ def render_deck(statistics, rankings, simulation, total_words):
         '<section class="slide cover-slide"><div class="cover-content">'
         '<p class="eyebrow">WORDLE · STRATEGY ANALYSIS</p>'
         '<h1>Can each clue<br><span>improve the next guess?</span></h1>'
-        '<p class="cover-intro">We test a feedback-driven strategy across the full list of possible solutions: '
-        'use each result to narrow the candidates, then adapt the next guess.</p>'
+        '<p class="cover-intro">We compare four feedback-driven guessing policies across the same list of possible '
+        'solutions. Each uses Wordle feedback to narrow candidates and guide later guesses.</p>'
         '<div class="strategy-highlights">'
-        f'<div><span>SOLVED WITHIN {MAX_SIMULATION_GUESSES} GUESSES</span><strong>{solved_rate:.1f}%</strong>'
+        f'<div><span>OATER BASELINE · SOLVED WITHIN {MAX_SIMULATION_GUESSES}</span>'
+        f'<strong>{solved_rate:.1f}%</strong>'
         f'<p>{len(solved_games):,} of {len(simulation):,} possible solutions</p></div>'
-        f'<div><span>AVERAGE GUESSES WHEN SOLVED</span><strong>{average_guesses:.2f}</strong>'
+        f'<div><span>OATER BASELINE · AVG. WHEN SOLVED</span><strong>{average_guesses:.2f}</strong>'
         '<p>Among solutions reached within the guess limit</p></div>'
         '</div>'
-        '<p class="metric-note"><strong>What this result means:</strong> the same frequency-based heuristic is '
-        'tested once for every valid solution, starting from the same opener. These results describe this '
-        'simulation—not a proof of the optimal strategy or a comparison against every alternative.</p>'
+        '<p class="metric-note"><strong>What this result means:</strong> these headline values are the OATER '
+        'letter-frequency baseline. The next section compares four deterministic policies on the same solution '
+        'list and guess limit; none of the results proves a globally optimal strategy.</p>'
         '</div></section>'
     ]
-    slides.append(render_simulation_slide(simulation, total_words))
+    slides.append(render_simulation_slide(simulation, total_words, comparison))
     slides.append(render_strategy_slide(statistics, rankings, total_words))
     slides.append(render_letter_overview_slide(overview, position_dialogs))
 
@@ -515,6 +598,15 @@ h3 {{ margin: 0; font-size: 1.1rem; }}
 .metric-note {{ margin: 0 0 18px; padding: 12px 14px; border: 1px solid var(--tile); background: var(--panel); }}
 .metric-note strong, .strategy-caveat strong {{ color: var(--text); }}
 .strategy-tables {{ display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }}
+.comparison-heading {{ margin: 30px 0 10px; font-size: 1.25rem; }}
+.comparison-table-wrap {{ overflow-x: auto; margin: 12px 0; border: 1px solid var(--tile); }}
+.comparison-table {{ width: 100%; min-width: 760px; border-collapse: collapse; text-align: left; }}
+.comparison-table caption {{ padding: 10px; color: var(--muted); text-align: left; font-size: .82rem; }}
+.comparison-table th, .comparison-table td {{ padding: 10px; border-top: 1px solid var(--tile); vertical-align: top; }}
+.comparison-table thead {{ color: var(--muted); font-size: .68rem; letter-spacing: .06em; }}
+.comparison-table tbody tr:nth-child(even) {{ background: var(--panel); }}
+.comparison-table td strong {{ color: var(--green); }}
+.comparison-note {{ margin: 12px 0 20px; }}
 .strategy-panel h3 {{ font-size: 1.2rem; }}
 .strategy-subtitle {{ margin: 5px 0 12px; font-size: .88rem; }}
 .strategy-panel table {{ width: 100%; border-collapse: collapse; text-align: left; }}
@@ -592,9 +684,10 @@ if __name__ == '__main__':
         )
     rankings = load_strategy_rankings(valid_guesses)
     simulation = load_simulation(solutions, valid_guesses)
+    comparison = load_strategy_comparison(word_count)
     RESULTS_DIR.mkdir(exist_ok=True)
     OUTPUT_FILE.write_text(
-        render_deck(data, rankings, simulation, word_count),
+        render_deck(data, rankings, simulation, comparison, word_count),
         encoding='utf-8',
     )
     print(f'Visual deck saved to {OUTPUT_FILE.relative_to(ROOT)}')

@@ -1,6 +1,6 @@
 # Wordle Answer Research
 
-This project compares Wordle opening guesses and a feedback-driven multi-turn guessing heuristic against a list of possible solutions.
+This project compares deterministic Wordle guessing strategies by simulating each one against the same list of possible solutions.
 
 ## Word list
 
@@ -35,11 +35,18 @@ The opening-guess analysis scores every word in `data/raw/valid_guesses.csv` aga
 
 For this opening ranking, guesses with the same letters in different positions are grouped into one ranked combination, since their distinct-letter score and any-letter coverage are identical. Their spelling variants are shown together; the feedback-based multi-turn simulation still uses the actual word spellings because positions affect Wordle feedback.
 
-In addition, it simulates up to six guesses for every possible solution. After each guess, Wordle-style green/yellow/gray feedback filters the remaining solutions. The next guess is selected from the union of the valid guesses and valid solutions by maximizing average distinct-letter hits among the remaining candidates; ties are broken by any-letter coverage, preference for a remaining solution, number of unique letters, then alphabetical order. Each remaining solution is treated as equally likely. The union is necessary because the supplied valid-guesses and valid-solutions lists have no words in common.
+The multi-turn analysis simulates four strategies against every possible solution, with the same six-guess limit and equal probability assigned to each solution:
 
-The simulation evaluates this specific frequency heuristic, not an optimal Wordle solver. Its solve rate and average guesses are measured over the supplied answer list and a six-guess limit; they should not be generalized to other lists or strategies. Per-answer guess and feedback paths are written to `data/processed/multi_turn_simulation.csv`.
+1. **Letter-frequency heuristic (OATER opener):** starts with OATER, then selects guesses by expected distinct-letter frequency among the remaining candidates.
+2. **Candidate-only frequency:** uses the same frequency score but restricts every guess to the remaining possible answers.
+3. **CRANE opener + letter-frequency follow-ups:** starts with CRANE, then uses the same follow-up rule as the OATER heuristic.
+4. **Expected-remaining candidates (OATER opener):** starts with OATER, then chooses the guess that minimizes the expected number of candidates left after Wordle feedback. For each guess, feedback partitions the candidates into groups; the expected remainder is the sum of each group size squared divided by the number of current candidates.
 
-The visual-deck script combines the solution-list letter statistics, opening-guess rankings, and multi-turn simulation results into `results/letter_position_visual_deck.html`. Open the deck in a browser; use the finding buttons to jump to opening rankings, multi-turn results, or a letter position, or use keyboard arrows and scrolling to navigate. You can also print it to PDF.
+After each guess, duplicate-aware green/yellow/gray feedback filters the remaining solutions. The full guess pool combines the valid-guesses and valid-solutions lists, because the supplied lists have no words in common; this lets a strategy enter a possible answer once it is identified. These are deterministic heuristic comparisons, not a proof of the globally optimal strategy. Solve rate and guess counts apply only to the supplied solution list, the listed assumptions, and the six-guess limit.
+
+`data/processed/multi_turn_simulation.csv` contains the per-answer paths for the OATER letter-frequency strategy. `data/processed/strategy_comparison.csv` contains aggregate results for all four strategies. `data/processed/strategy_comparison_paths.csv` contains per-answer paths for every strategy. The app reports both average guesses among solved games and average guesses per answer; unsolved games use all six guesses in the latter metric.
+
+The app generator combines solution-list letter statistics, opening-guess rankings, and multi-turn strategy comparisons into `results/letter_position_visual_deck.html`. Open the HTML file in a browser and scroll through the analysis. In the solution-letter section, select a position tile to open its full frequency summary and chart.
 
 ## Project structure
 
@@ -49,6 +56,8 @@ data/
 │   ├── letter_position_statistics.csv
 │   ├── multi_turn_simulation.csv
 │   ├── opening_strategy_rankings.csv
+│   ├── strategy_comparison.csv
+│   ├── strategy_comparison_paths.csv
 │   └── valid_solutions_by_position.csv
 └── raw/
     ├── valid_guesses.csv
