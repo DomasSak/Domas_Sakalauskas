@@ -9,8 +9,8 @@
 :root { color-scheme: dark; --bg: #121213; --panel: #1a1a1b; --text: #f8f8f8; --muted: #a7a7a7; --accent: #538d4e; --green: #538d4e; --yellow: #b59f3b; --tile: #3a3a3c; --bar: #538d4e; }
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--bg); color: var(--text); font-family: "Clear Sans", "Helvetica Neue", Arial, sans-serif; }
-.deck { scroll-snap-type: y mandatory; height: 100vh; overflow-y: auto; }
-.slide { min-height: 100vh; scroll-snap-align: start; display: grid; align-items: center; padding: 84px max(5vw, 24px) 36px; border-bottom: 1px solid #303030; }
+.deck { height: auto; overflow: visible; }
+.slide { min-height: 100vh; display: grid; align-items: center; padding: 84px max(5vw, 24px) 36px; border-bottom: 1px solid #303030; }
 .slide-content, .cover-content { width: min(1180px, 100%); margin: 0 auto; }
 .cover-slide, .position-slide { background: transparent; }
 .eyebrow { color: var(--muted); font-size: .76rem; font-weight: 800; letter-spacing: .16em; }
@@ -155,18 +155,14 @@ function updateFindingButton() {
     });
 }
 updateFindingButton();
-document.addEventListener('keydown', event => {
-  if (['ArrowRight', 'PageDown', ' '].includes(event.key)) { event.preventDefault(); goTo(current + 1); }
-  if (['ArrowLeft', 'PageUp'].includes(event.key)) { event.preventDefault(); goTo(current - 1); }
-});
 let scrollTimer;
-deck.addEventListener('scroll', () => {
+window.addEventListener('scroll', () => {
   clearTimeout(scrollTimer);
   scrollTimer = setTimeout(() => {
     const nearest = slides.reduce((best, slide, index) =>
       Math.abs(slide.getBoundingClientRect().top) < Math.abs(slides[best].getBoundingClientRect().top) ? index : best, 0);
     current = nearest;
-        updateFindingButton();
+    updateFindingButton();
   }, 80);
 });
 </script>
