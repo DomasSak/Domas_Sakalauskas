@@ -11,6 +11,8 @@ The project has two parts:
 1. **Route tool** (`src/freehand.py`): a Streamlit app where I draw a route freehand on a map, a function Google Maps does not offer, or find one between places. It computes distance, elevation profile, total climb, estimated time and energy expenditure (kcal), and exports everything as GeoJSON.
 At first I treated the app itself as the project, but it is also a data collection tool: freehand drawing lets me create routes that standard routing services would not produce, and the exported data can be analysed.
 
+[Screen recording of the route tool](https://drive.google.com/file/d/19tlZl-T1e-DNZ0mKEmNPSqqhRxYZUjgR/view?usp=sharing)
+
 2. **Analysis** (`notebooks/analysis.ipynb`): loads the exported routes from `data/`, measures how hard each one is, and ranks them. It also compares route types and tests how sensitive the ranking is to my choice of weights, to check whether the conclusions hold up under a different definition of "hard".
 
 ## Data
