@@ -1,5 +1,5 @@
 category,routes,mean_distance_km,median_load_per_km,mean_score,median_score
 Park / Forest,1,5.3,23.3,68.9,68.9
-Hilly / Trail,3,1.2,97.8,56.2,58.5
-Urban,4,2.7,22.0,31.1,30.6
+Hilly / Trail,4,1.8,73.2,56.8,58.6
 Riverside,2,3.4,13.7,26.7,26.7
+Urban,3,2.4,16.6,21.9,22.0

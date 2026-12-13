@@ -5,7 +5,7 @@
       "type": "Feature",
       "properties": {
         "route_name": "Sakuros_Tauras_Gediminas",
-        "category": "Urban",
+        "category": "Hilly / Trail",
         "activity": "walk",
         "distance_km": 3.661,
         "estimated_time_min": 44,
@@ -3406,7 +3406,7 @@
       "type": "Feature",
       "properties": {
         "route_name": "Sakuros_Tauras_Gediminas",
-        "category": "Urban",
+        "category": "Hilly / Trail",
         "activity": "walk",
         "distance_km": 3.661,
         "estimated_time_min": 44,
