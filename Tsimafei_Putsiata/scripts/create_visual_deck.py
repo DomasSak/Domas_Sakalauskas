@@ -12,8 +12,6 @@ SIMULATION_FILE = ROOT / 'data/processed/multi_turn_simulation.csv'
 STRATEGY_COMPARISON_FILE = ROOT / 'data/processed/strategy_comparison.csv'
 OUTPUT_FILE = RESULTS_DIR / 'letter_position_visual_deck.html'
 ALPHABET = set('abcdefghijklmnopqrstuvwxyz')
-BAR_WIDTH = 740
-ROW_HEIGHT = 32
 MAX_SIMULATION_GUESSES = 6
 TOP_OPENING_GUESSES = 5
 TOP_POSITION_LETTERS = 5
@@ -399,44 +397,17 @@ def render_top_five_cards(rows):
     cards = []
     for rank, row in enumerate(rows[:5], start=1):
         cards.append(
-            f'<div class="top-card">'
+            f'<div class="top-card podium-place podium-rank-{rank}" role="listitem">'
             f'<span class="rank">#{rank}</span>'
+            '<span class="letter-pedestal">'
             f'<span class="top-letter">{html.escape(row["letter"].upper())}</span>'
-            f'<span class="top-value">{row["count"]} solutions</span>'
+            '<span class="pedestal-base" aria-hidden="true"></span>'
+            '</span>'
+            f'<span class="top-value">{row["count"]:,} solutions</span>'
             f'<span class="top-percent">{row["percentage"]:.1f}%</span>'
             f'</div>'
         )
     return ''.join(cards)
-
-
-def render_chart(position, rows, total_words):
-    chart_rows_to_show = rows[:TOP_POSITION_LETTERS]
-    height = 50 + len(chart_rows_to_show) * ROW_HEIGHT
-    chart_rows = []
-    max_count = max(row['count'] for row in chart_rows_to_show)
-
-    for index, row in enumerate(chart_rows_to_show):
-        y = 30 + index * ROW_HEIGHT
-        width = row['count'] / max_count * BAR_WIDTH if max_count else 0
-        top_class = ' top-five'
-        chart_rows.append(
-            f'<g class="chart-row{top_class}">'
-            f'<text class="letter-label" x="30" y="{y + 18}">{html.escape(row["letter"].upper())}</text>'
-            f'<rect class="bar" x="70" y="{y}" width="{width:.2f}" height="23" rx="5">'
-            f'<title>{row["count"]} solutions, {row["percentage"]:.2f}%</title></rect>'
-            f'<text class="count-label" x="835" y="{y + 18}">{row["count"]}</text>'
-            f'<text class="percent-label" x="910" y="{y + 18}">{row["percentage"]:.1f}%</text>'
-            '</g>'
-        )
-
-    return (
-        f'<svg class="chart" viewBox="0 0 1000 {height}" role="img" '
-        f'aria-label="Letter frequency at position {position}, out of {total_words} solutions">'
-        '<text class="axis-label" x="70" y="15">FREQUENCY</text>'
-        '<text class="axis-label" x="835" y="15">COUNT</text>'
-        '<text class="axis-label" x="910" y="15">SHARE</text>'
-        f'{"".join(chart_rows)}</svg>'
-    )
 
 
 def render_position_dialog(position, rows, total_words):
@@ -454,10 +425,9 @@ def render_position_dialog(position, rows, total_words):
         f'<strong>{html.escape(top_letter["letter"].upper())}</strong>, appearing in '
         f'{top_letter["count"]} of {total_words} possible solutions '
         f'({top_letter["percentage"]:.1f}%).</p>'
-        f'<div class="top-five">{render_top_five_cards(rows)}</div>'
-        f'<div class="chart-heading"><h3>Top {TOP_POSITION_LETTERS} letters</h3>'
-        '<p>Solution-list frequencies · sorted by frequency</p></div>'
-        f'<div class="dialog-chart">{render_chart(position, rows, total_words)}</div>'
+        f'<h3 class="podium-heading">Top {TOP_POSITION_LETTERS} letters by frequency</h3>'
+        f'<div class="top-five podium" role="list" aria-label="Top five letters by frequency">'
+        f'{render_top_five_cards(rows)}</div>'
         '</div></dialog>'
     )
 
@@ -543,7 +513,7 @@ h2 {{ margin: 6px 0 8px; font-size: clamp(2.4rem, 5vw, 4.5rem); letter-spacing: 
 .overview-item {{ min-width: 0; }}
 .overview-trigger {{ width: 100%; min-height: 146px; display: grid; justify-items: center; align-content: center; gap: 8px; padding: 14px 8px; border: 2px solid var(--tile); background: var(--panel); color: var(--text); font: inherit; cursor: pointer; transition: border-color .15s, transform .15s; }}
 .overview-trigger:hover, .overview-trigger:focus-visible {{ border-color: var(--green); transform: translateY(-2px); outline: none; }}
-.overview-position, .rank, .chart-heading p {{ color: var(--muted); font-size: .72rem; font-weight: 750; letter-spacing: .1em; }}
+.overview-position, .rank {{ color: var(--muted); font-size: .72rem; font-weight: 750; letter-spacing: .1em; }}
 .overview-letter {{ display: grid; place-items: center; width: 54px; height: 54px; border: 2px solid var(--green); background: var(--green); color: white; font-size: 2rem; font-weight: 800; }}
 .overview-frequency {{ color: var(--muted); font-size: .86rem; }}
 .position-dialog {{ position: fixed; inset: 50% auto auto 50%; transform: translate(-50%, -50%); width: min(920px, calc(100vw - 32px)); max-width: none; max-height: min(900px, calc(100vh - 32px)); max-height: min(900px, calc(100dvh - 32px)); margin: 0; overflow: auto; padding: 0; border: 1px solid #5a5a5c; background: var(--bg); color: var(--text); box-shadow: 0 16px 48px rgba(0,0,0,.65); }}
@@ -555,24 +525,23 @@ h2 {{ margin: 6px 0 8px; font-size: clamp(2.4rem, 5vw, 4.5rem); letter-spacing: 
 .dialog-close:hover, .dialog-close:focus-visible {{ border-color: var(--green); outline: 2px solid var(--green); outline-offset: 2px; }}
 .position-dialog h2 {{ padding-right: 36px; }}
 .position-dialog .slide-intro {{ font-size: 1.05rem; }}
-.position-dialog .top-five {{ grid-template-columns: repeat(5, minmax(0, 1fr)); }}
-.dialog-chart {{ overflow-x: auto; }}
-.position-dialog .chart {{ min-width: 600px; max-height: none; }}
-.top-five {{ display: grid; grid-template-columns: repeat(5, 1fr); gap: 10px; margin: 30px 0 28px; }}
-.top-card {{ position: relative; display: grid; gap: 5px; padding: 15px; border: 1px solid var(--tile); background: var(--panel); }}
+.top-five {{ display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); align-items: end; gap: 10px; margin: 24px 0 28px; }}
+.podium-place {{ min-width: 0; display: grid; justify-items: center; align-self: end; gap: 7px; padding: 8px 6px 12px; border: 1px solid var(--tile); background: var(--panel); text-align: center; }}
+.podium-rank-4 {{ grid-column: 1; grid-row: 1; }}
+.podium-rank-2 {{ grid-column: 2; grid-row: 1; }}
+.podium-rank-1 {{ grid-column: 3; grid-row: 1; }}
+.podium-rank-3 {{ grid-column: 4; grid-row: 1; }}
+.podium-rank-5 {{ grid-column: 5; grid-row: 1; }}
+.podium-heading {{ margin: 24px 0 0; font-size: 1.1rem; }}
 .rank {{ letter-spacing: 0; }}
-.top-letter {{ color: var(--green); font-size: 2.25rem; font-weight: 800; line-height: 1.05; }}
-.top-value {{ font-weight: 700; font-variant-numeric: tabular-nums; }}
-.top-percent {{ color: var(--muted); font-size: .88rem; }}
-.chart-heading {{ display: flex; justify-content: space-between; align-items: baseline; gap: 16px; margin: 8px 0 2px; }}
+.letter-pedestal {{ display: grid; justify-items: center; width: min(100%, 96px); margin: 3px 0 4px; }}
+.top-letter {{ display: grid; place-items: center; width: 54px; height: 54px; border: 2px solid #6aaa64; background: var(--green); color: #fff; font-size: 2.1rem; font-weight: 800; line-height: 1; box-shadow: inset 0 2px 0 rgba(255,255,255,.14), 0 5px 0 #386438; }}
+.pedestal-base {{ display: block; width: min(100%, 72px); height: 34px; margin-top: 5px; border: 1px solid #547f50; background: linear-gradient(180deg, #5f9a58 0%, #3f713b 100%); box-shadow: 0 4px 0 #2c492a; }}
+.podium-rank-1 .pedestal-base {{ height: 88px; }}
+.podium-rank-2 .pedestal-base, .podium-rank-3 .pedestal-base {{ height: 60px; }}
+.top-value {{ max-width: 100%; font-size: .82rem; font-weight: 700; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }}
+.top-percent {{ color: var(--muted); font-size: .82rem; }}
 h3 {{ margin: 0; font-size: 1.1rem; }}
-.chart-heading p {{ margin: 0; letter-spacing: .02em; }}
-.chart {{ display: block; width: 100%; max-height: 62vh; overflow: visible; margin-top: 12px; }}
-.axis-label {{ fill: var(--muted); font-size: 10px; font-weight: 700; letter-spacing: .1em; }}
-.letter-label {{ fill: var(--muted); font-size: 15px; font-weight: 700; }}
-.bar {{ fill: var(--tile); }}
-.top-five .bar {{ fill: var(--green); }}
-.count-label, .percent-label {{ fill: var(--text); font-size: 14px; font-variant-numeric: tabular-nums; }}
 .simulation-chart {{ max-width: 720px; margin: 20px 0; }}
 .simulation-chart h3 {{ margin-bottom: 12px; }}
 .turn-row {{ display: grid; grid-template-columns: 90px minmax(80px, 1fr) 56px; gap: 12px; align-items: center; margin: 8px 0; color: var(--muted); font-size: .9rem; }}
@@ -617,17 +586,21 @@ h3 {{ margin: 0; font-size: 1.1rem; }}
 .strategy-caveat {{ margin: 0; font-size: .8rem; }}
 @media (max-width: 700px) {{
     .slide {{ padding: 30px 20px; }}
-  .overview, .top-five {{ grid-template-columns: repeat(2, 1fr); }}
-  .overview-item:last-child, .top-card:last-child {{ grid-column: span 2; }}
+  .overview {{ grid-template-columns: repeat(2, 1fr); }}
+  .overview-item:last-child {{ grid-column: span 2; }}
   .overview {{ margin: 18px 0; }}
   .overview-trigger {{ min-height: 122px; }}
-  .chart-heading {{ align-items: flex-start; flex-direction: column; gap: 4px; }}
-  .chart {{ max-height: 55vh; }} .slide-content {{ overflow: auto; max-height: calc(100vh - 100px); }}
+  .slide-content {{ overflow: auto; max-height: calc(100vh - 100px); }}
   .overview-slide .slide-content {{ overflow: visible; max-height: none; }}
   .position-dialog {{ width: calc(100vw - 20px); max-height: calc(100vh - 20px); max-height: calc(100dvh - 20px); }}
-  .position-dialog .top-five {{ grid-template-columns: repeat(2, minmax(0, 1fr)); }}
-  .position-dialog .top-card:last-child {{ grid-column: span 2; }}
-  .position-dialog .chart {{ max-height: none; }}
+  .position-dialog .top-five {{ grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 4px; }}
+  .position-dialog .podium-place {{ padding: 7px 2px 10px; gap: 6px; }}
+  .position-dialog .top-letter {{ width: 38px; height: 38px; font-size: 1.55rem; }}
+  .position-dialog .pedestal-base {{ width: min(100%, 52px); height: 28px; }}
+  .position-dialog .podium-rank-1 .pedestal-base {{ height: 72px; }}
+  .position-dialog .podium-rank-2 .pedestal-base, .position-dialog .podium-rank-3 .pedestal-base {{ height: 50px; }}
+  .position-dialog .top-value, .position-dialog .top-percent {{ font-size: .65rem; }}
+  .position-dialog .rank {{ font-size: .62rem; }}
   .strategy-tables, .strategy-highlights {{ grid-template-columns: 1fr; }}
   .strategy-highlights {{ gap: 8px; }}
   .strategy-panel th, .strategy-panel td {{ padding: 6px 4px; }}
