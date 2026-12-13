@@ -420,7 +420,6 @@ def render_deck(statistics, rankings, simulation, total_words):
     )
     slides = [
         '<section class="slide cover-slide"><div class="cover-content">'
-        '<p class="eyebrow">WORDLE · OPENING-GUESS RESEARCH</p>'
         '<h1>Which opener<br><span>reveals more?</span></h1>'
         '<p class="cover-intro">How much can an opening guess reveal, and how should later guesses adapt to feedback?</p>'
         '<div class="cover-result">'
