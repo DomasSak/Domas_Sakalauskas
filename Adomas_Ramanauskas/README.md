@@ -4,7 +4,7 @@ Semester project for "Best Research and Data Analysis Practices from CERN" (Autu
 
 ## Question
 
-Differences in irregular entries and exits of leadership posts across continents by decade
+Differences in irregular entries and exits of leadership posts across continents by decade in the 20th century.
 
 ## Data
 
@@ -22,11 +22,13 @@ Differences in irregular entries and exits of leadership posts across continents
 - `data/raw/`: the original download, never edited
 - `data/processed/`: tables written by scripts
 - `scripts/`: one script per step
-- `results/`: figures and numbers written by scripts
+- `results/`: tables (CSV) and figures (PNG) of irregular entry and exit shares by continent and decade, written by `scripts/3_analyze.py`
 
 ## Pre-registration (decisions made before the analysis)
 
-**decades.** the 1870s and 2010s will be discarded from decade calculations as they are not full decades
+**Period and decades.** The decade analysis covers 1900-1999 (the 20th century), decided before looking at any decade results. Earlier decades are left out because several continents have almost no independent states in the data before 1900 (Oceania has none before 1901). The 2000s and 2010s are left out to keep the question to one closed century. An entry is placed in the decade the term started (`decadestart`) and an exit in the decade it ended (`decadeend`), so one term can count in two different decades.
+
+**Small cells.** There is no minimum N. Every continent-decade cell is shown with its N and a standard error, sqrt(share * (1 - share) / N), so small cells are visible as uncertain instead of being hidden.
 
 **Continents.** Archigos has no continent column, so I derive one from the
 country code (`ccode`) using the number blocks of the dataset: North America
@@ -57,4 +59,24 @@ I will repeat the analysis with Russia in Asia and the Middle East outside of As
 
 ## How to rebuild
 
-info on this later
+From this folder, written and tested with Python 3.14:
+
+```zsh
+pip install -r requirements.txt
+python scripts/1_txt_to_csv.py   # raw txt -> data/processed/Archigos_4.1.csv
+python scripts/2_clean_data.py   # adds continent, flags, decades -> data/processed/Archigos_4.1_clean.csv
+python scripts/3_analyze.py      # shares by continent and decade -> results/by_decade.csv
+```
+
+`scripts/explore.py` is for exploration only and is not part of the rebuild.
+
+To check the raw file is untouched: `md5 data/raw/Archigos_4.1.txt` (macOS) or `certutil -hashfile data\raw\Archigos_4.1.txt MD5` (Windows)
+should print 9cb7d50e8dc52f8d0740c04bda8f370c.
+
+## Limitations
+
+- The unit is a leader term (spell), not a person, so a leader with several terms counts several times.
+- Archigos covers independent states only, so Africa, the Middle East and Oceania have very few terms before the 1950s and their early decade shares rest on small N.
+- The standard error formula is an approximation. It gives 0 when a share is exactly 0 or 1, even for tiny N, so such cells should be read together with their N.
+- Terms of the same country or leader are not fully independent, so the standard errors are likely somewhat too small.
+- Exit shares exclude leaders still in office, who mostly entered regularly, which pushes exit shares up slightly.

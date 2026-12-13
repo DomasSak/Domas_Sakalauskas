@@ -1,0 +1,66 @@
+import pandas as pd
+from pathlib import Path
+
+
+root = Path(__file__).parent.parent
+pathprocessed = root / "data" / "processed"
+inputcsv = pathprocessed / "Archigos_4.1_clean.csv"
+resultsfolder = root / "results"
+outputcsv = resultsfolder / "by_decade.csv"
+resultsfolder.mkdir(exist_ok=True)
+
+
+df = pd.read_csv(inputcsv)
+
+
+df["startmask"] = (df["decadestart"] >= 1900) & (df["decadestart"] <= 1999)
+df["endmask"] = (df["decadeend"] >= 1900) & (df["decadeend"] <= 1999)
+
+
+dfentry = df[df["startmask"]]
+dfexit = df[df["endmask"]]
+
+
+print('\ntotal rows and columns (should print "(3409, 19)")')
+print(df.shape)
+
+
+print("\nvalue counts of irregular entries:")
+print("\n", dfentry["irregular_entry"].value_counts(dropna = False), sep = "")
+
+
+print("\nirregular entries by continent")
+print("\n", dfentry.groupby("continent")["irregular_entry"].agg(["count", "sum", "mean"]), sep = "")
+print(f'\nsum of irregular entries (should be 507):')
+print(dfentry["irregular_entry"].agg(["count", "sum", "mean"]))
+
+
+print("\nvalue counts of irregular exits:")
+print("\n", dfexit["irregular_exit"].value_counts(dropna = False), sep = "")
+
+
+print("\nirregular exits by continent")
+print("\n", dfexit.groupby("continent")["irregular_exit"].agg(["count", "sum", "mean"]), sep = "")
+print(f'\nsum of irregular exits (should be 556):')
+print(dfexit["irregular_exit"].agg(["count", "sum", "mean"]))
+
+
+print(f"\nnumber of irregular entries per decade:")
+irregular_entries = dfentry.groupby(["continent", "decadestart"])["irregular_entry"].agg(["count", "sum", "mean"])
+irregular_entries = irregular_entries.reset_index()
+irregular_entries = irregular_entries.rename(columns={"decadestart": "decade", "count": "n_entry", "sum": "irregular_entries", "mean": "share_entry"})
+irregular_entries["se_entry"] = (irregular_entries["share_entry"] * (1 - irregular_entries["share_entry"]) / irregular_entries["n_entry"]) ** 0.5
+print("\n", irregular_entries.to_string(), sep = "")
+
+
+print(f"\nnumber of irregular exits per decade:")
+irregular_exits = dfexit.groupby(["continent", "decadeend"])["irregular_exit"].agg(["count", "sum", "mean"])
+irregular_exits = irregular_exits.reset_index()
+irregular_exits = irregular_exits.rename(columns={"decadeend": "decade", "count": "n_exit", "sum": "irregular_exits", "mean": "share_exit"})
+irregular_exits["se_exit"] = (irregular_exits["share_exit"] * (1 - irregular_exits["share_exit"]) / irregular_exits["n_exit"]) ** 0.5
+print("\n", irregular_exits.to_string(), sep = "")
+
+
+results_table = pd.merge(irregular_entries, irregular_exits, on = ["continent", "decade"], how ="outer")
+print("\n", results_table.to_string(), sep = "")
+results_table.to_csv(outputcsv, index = False, encoding = "utf-8")

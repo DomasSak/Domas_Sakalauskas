@@ -31,6 +31,8 @@ dateend = pd.to_datetime(df["enddate"])
 df["endyear"] = dateend.dt.year
 df["decadeend"] = df["endyear"] // 10 * 10
 
+
+
 df = df[["obsid", "leadid", "ccode", "idacr", "leader", "startdate", "startyear", "decadestart", "enddate", "endyear", "decadeend", "entry", "exit", "exitcode", "prevtimesinoffice", "gender", "continent", "irregular_entry", "irregular_exit"]]
 
 cleanfile = pathprocessed / "Archigos_4.1_clean.csv"
