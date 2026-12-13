@@ -15,6 +15,7 @@ BAR_WIDTH = 740
 ROW_HEIGHT = 32
 MAX_SIMULATION_GUESSES = 6
 TOP_OPENING_GUESSES = 5
+TOP_POSITION_LETTERS = 5
 
 
 def load_statistics():
@@ -332,7 +333,7 @@ def render_top_five_cards(rows):
 
 
 def render_chart(position, rows, total_words):
-    chart_rows_to_show = rows[:10]
+    chart_rows_to_show = rows[:TOP_POSITION_LETTERS]
     height = 50 + len(chart_rows_to_show) * ROW_HEIGHT
     chart_rows = []
     max_count = max(row['count'] for row in chart_rows_to_show)
@@ -340,7 +341,7 @@ def render_chart(position, rows, total_words):
     for index, row in enumerate(chart_rows_to_show):
         y = 30 + index * ROW_HEIGHT
         width = row['count'] / max_count * BAR_WIDTH if max_count else 0
-        top_class = ' top-five' if index < 5 else ''
+        top_class = ' top-five'
         chart_rows.append(
             f'<g class="chart-row{top_class}">'
             f'<text class="letter-label" x="30" y="{y + 18}">{html.escape(row["letter"].upper())}</text>'
@@ -373,8 +374,8 @@ def render_position_slide(position, rows, total_words):
         f'{top_letter["count"]} of {total_words} possible solutions '
         f'({top_letter["percentage"]:.1f}%).</p>'
         f'<div class="top-five">{render_top_five_cards(rows)}</div>'
-        '<div class="chart-heading"><h3>Top 10 letters</h3>'
-        '<p>Sorted by frequency · top five highlighted</p></div>'
+        f'<div class="chart-heading"><h3>Top {TOP_POSITION_LETTERS} letters</h3>'
+        '<p>Sorted by frequency</p></div>'
         f'{render_chart(position, rows, total_words)}'
         '</div></section>'
     )
