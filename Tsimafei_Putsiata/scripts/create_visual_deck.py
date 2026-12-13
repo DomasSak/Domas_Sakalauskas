@@ -223,14 +223,15 @@ def render_strategy_slide(statistics, rankings, total_words):
     best_guess_coverage = best_group['answer_coverage_pct']
     return (
         '<section class="slide strategy-slide"><div class="slide-content">'
-        '<p class="eyebrow">OPENING-GUESS ANALYSIS</p>'
-        '<h2>Which opener reveals more letters?</h2>'
-        f'<p class="slide-intro">We score {len(rankings):,} valid guesses against {total_words:,} possible solutions. '
-        'The primary score counts distinct guessed letters found anywhere in each solution.</p>'
+        '<p class="eyebrow">SUPPORTING ANALYSIS · FIRST GUESS</p>'
+        '<h2>A strong opener is only one part of a strategy</h2>'
+        f'<p class="slide-intro">We compare {len(rankings):,} valid guesses against {total_words:,} possible solutions '
+        'using a letter-discovery score. This helps describe the first guess, but does not measure how well a '
+        'complete strategy solves Wordle.</p>'
         '<div class="strategy-highlights">'
-        f'<div><span>TOP LETTER COMBINATION</span><strong>{html.escape(best_guess_names)}</strong>'
+        f'<div><span>TOP OPENING LETTER COMBINATION</span><strong>{html.escape(best_guess_names)}</strong>'
         f'<p>{best_coverage_score:.3f} distinct letters found per solution</p></div>'
-        f'<div><span>SECONDARY CONTEXT</span><strong>{best_guess_coverage:.1f}%</strong>'
+        f'<div><span>SECONDARY CONTEXT · SAME COMBINATION</span><strong>{best_guess_coverage:.1f}%</strong>'
         '<p>of solutions contain at least one distinct guessed letter. This percentage is shown as context, '
         'not used as a separate ranking.</p></div>'
         '</div>'
@@ -239,15 +240,16 @@ def render_strategy_slide(statistics, rankings, total_words):
         'Repeated copies of a letter count once.</p>'
         '<div class="strategy-tables">'
         + render_ranking_table(
-            f'Top {TOP_OPENING_GUESSES} letter combinations by distinct letters found',
+            f'Top {TOP_OPENING_GUESSES} opening combinations by distinct letters found',
             'Guesses made from the same letters share one rank because their distinct-letter scores are identical.',
             coverage_order,
             'expected_distinct_letter_hits',
             'AVG. LETTERS / SOLUTION',
         )
         + '</div>'
-        '<p class="strategy-caveat"><strong>Scope:</strong> this table ranks opening guesses by a one-turn letter '
-        'discovery proxy. The next slide evaluates feedback-driven multi-turn attempts.</p>'
+        '<p class="strategy-caveat"><strong>How this fits:</strong> this is a one-guess comparison, not a ranking '
+        'of complete strategies. The adaptive simulation starts with OATER and evaluates how the heuristic uses '
+        'feedback to choose later guesses.</p>'
         '</div></section>'
     )
 
@@ -291,27 +293,27 @@ def render_simulation_slide(simulation, answer_count):
 
     return (
         '<section class="slide simulation-slide"><div class="slide-content">'
-        '<p class="eyebrow">ADAPTIVE MULTI-TURN SIMULATION</p>'
-        '<h2>Each clue changes the next guess</h2>'
-        f'<p class="slide-intro">Each run starts with {opening_guess}. The simulation tests each of '
-        f'{answer_count:,} possible solutions as the hidden answer, with up to {MAX_SIMULATION_GUESSES} guesses.</p>'
+        '<p class="eyebrow">THE STRATEGY · ADAPTIVE MULTI-TURN TEST</p>'
+        '<h2>Use each clue to choose what to try next</h2>'
+        f'<p class="slide-intro">Starting with {opening_guess}, we test the same feedback-driven strategy against '
+        f'each of {answer_count:,} possible solutions, allowing up to {MAX_SIMULATION_GUESSES} guesses per game.</p>'
         '<div class="strategy-highlights">'
-        f'<div><span>SOLVED WITHIN SIX GUESSES</span><strong>{solved_rate:.1f}%</strong>'
+        f'<div><span>SOLVED WITHIN {MAX_SIMULATION_GUESSES} GUESSES</span><strong>{solved_rate:.1f}%</strong>'
         f'<p>{len(solved_games):,} of {len(simulation):,} possible solutions</p></div>'
-        f'<div><span>AVERAGE GUESSES WHEN SOLVED</span><strong>{average_guesses:.2f}</strong>'
+        f'<div><span>AVERAGE GUESSES PER SOLVED GAME</span><strong>{average_guesses:.2f}</strong>'
         f'<p>Across solved simulations; unsolved cases are also shown in the solve rate.</p></div>'
         '</div>'
         '<div class="simulation-chart"><h3>Guesses used to solve</h3>'
         f'{bars}</div>'
-        '<p class="metric-note"><strong>How the next guess is chosen:</strong> after each guess, keep only solutions '
-        'that match the exact green, yellow, and gray feedback. From the valid guesses and possible solutions, choose '
-        'the word with the highest average number of distinct letters present in the remaining candidates. '
-        'Ties favor broader candidate coverage, then remaining solution words, then more unique letters. '
-        'Alphabetical order breaks any remaining tie. Each remaining solution is treated '
-        'as equally likely.</p>'
+        '<p class="metric-note"><strong>How the strategy works:</strong> after a guess, use the green, yellow, and '
+        'gray feedback to remove solutions that do not fit. Then choose a word expected to reveal many distinct '
+        'letters among the remaining candidates. Ties favor broader candidate coverage, then remaining solution '
+        'words, then more unique letters; alphabetical order breaks any remaining tie. Each remaining solution is '
+        'treated as equally likely.</p>'
         + example
-        + '<p class="strategy-caveat"><strong>Interpretation:</strong> this is one frequency-based heuristic, not an '
-        'optimal solver. The guess pool combines <code>valid_guesses.csv</code> and '
+        + '<p class="strategy-caveat"><strong>Interpretation:</strong> this evaluates one frequency-based heuristic; '
+        'it does not establish the best possible strategy or compare every alternative. The guess pool combines '
+        '<code>valid_guesses.csv</code> and '
         '<code>valid_solutions.csv</code>, because the supplied lists have no words in common; this lets the solver '
         'eventually enter a possible answer.</p>'
         '</div></section>'
@@ -369,23 +371,34 @@ def render_position_slide(position, rows, total_words):
         '<div class="slide-content">'
         f'<p class="eyebrow">SOLUTION LIST · POSITION {position} OF 5</p>'
         f'<h2>Letter {position}</h2>'
-        f'<p class="slide-intro">The most common letter is '
+        f'<p class="slide-intro">In the possible-solution list, the most common letter at this position is '
         f'<strong>{html.escape(top_letter["letter"].upper())}</strong>, appearing in '
         f'{top_letter["count"]} of {total_words} possible solutions '
         f'({top_letter["percentage"]:.1f}%).</p>'
         f'<div class="top-five">{render_top_five_cards(rows)}</div>'
         f'<div class="chart-heading"><h3>Top {TOP_POSITION_LETTERS} letters</h3>'
-        '<p>Sorted by frequency</p></div>'
+        '<p>Solution-list frequencies · sorted by frequency</p></div>'
         f'{render_chart(position, rows, total_words)}'
         '</div></section>'
     )
 
 
+def render_letter_overview_slide(overview):
+    return (
+        '<section class="slide overview-slide"><div class="slide-content overview-content">'
+        '<p class="eyebrow">SUPPORTING EVIDENCE · SOLUTION LETTERS</p>'
+        '<h2>What letter patterns does the strategy work with?</h2>'
+        '<p class="slide-intro">These frequencies describe the possible-solution list, not strategy performance. '
+        'Hover over or focus a tile to see the five most common letters in that position.</p>'
+        f'<div class="overview">{overview}</div>'
+        '</div></section>'
+    )
+
+
 def render_deck(statistics, rankings, simulation, total_words):
-    letter_groups = group_anagram_guesses(rankings)
-    best_group = letter_groups[0]
-    best_score = best_group['expected_distinct_letter_hits']
-    top_guess_names = ' / '.join(guess.upper() for guess in best_group['guesses'])
+    solved_games = [row for row in simulation if row['solved']]
+    solved_rate = len(solved_games) / len(simulation) * 100
+    average_guesses = sum(row['guesses_to_solve'] for row in solved_games) / len(solved_games)
     overview = ''.join(
         f'<div class="overview-item">'
         f'<button type="button" class="overview-trigger" aria-describedby="letter-tip-{position}" '
@@ -409,20 +422,24 @@ def render_deck(statistics, rankings, simulation, total_words):
     )
     slides = [
         '<section class="slide cover-slide"><div class="cover-content">'
-        '<h1>Which opener<br><span>reveals more?</span></h1>'
-        '<p class="cover-intro">How much can an opening guess reveal, and how should later guesses adapt to feedback?</p>'
-        '<div class="cover-result">'
-        '<span class="result-label">TOP LETTER COMBINATION</span>'
-        f'<strong>{html.escape(top_guess_names)}</strong>'
-        f'<span class="result-score">{best_score:.3f} distinct letters found per solution</span>'
+        '<p class="eyebrow">WORDLE · STRATEGY ANALYSIS</p>'
+        '<h1>Can each clue<br><span>improve the next guess?</span></h1>'
+        '<p class="cover-intro">We test a feedback-driven strategy across the full list of possible solutions: '
+        'use each result to narrow the candidates, then adapt the next guess.</p>'
+        '<div class="strategy-highlights">'
+        f'<div><span>SOLVED WITHIN {MAX_SIMULATION_GUESSES} GUESSES</span><strong>{solved_rate:.1f}%</strong>'
+        f'<p>{len(solved_games):,} of {len(simulation):,} possible solutions</p></div>'
+        f'<div><span>AVERAGE GUESSES WHEN SOLVED</span><strong>{average_guesses:.2f}</strong>'
+        '<p>Among solutions reached within the guess limit</p></div>'
         '</div>'
-        '<h2 class="supporting-heading">Letter patterns in the solution list</h2>'
-        '<p class="overview-hint">Hover over or focus a green letter tile to see the top five letters for that position.</p>'
-        f'<div class="overview">{overview}</div>'
+        '<p class="metric-note"><strong>What this result means:</strong> the same frequency-based heuristic is '
+        'tested once for every valid solution, starting from the same opener. These results describe this '
+        'simulation—not a proof of the optimal strategy or a comparison against every alternative.</p>'
         '</div></section>'
     ]
-    slides.append(render_strategy_slide(statistics, rankings, total_words))
     slides.append(render_simulation_slide(simulation, total_words))
+    slides.append(render_strategy_slide(statistics, rankings, total_words))
+    slides.append(render_letter_overview_slide(overview))
     slides.extend(
         render_position_slide(position, rows, total_words)
         for position, rows in sorted(statistics.items())
@@ -433,8 +450,8 @@ def render_deck(statistics, rankings, simulation, total_words):
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="An analysis of Wordle opening guesses and a feedback-driven multi-turn guessing heuristic.">
-<title>Wordle Guess Strategy Analysis</title>
+<meta name="description" content="A Wordle strategy analysis testing a feedback-driven guessing heuristic across the valid solution list.">
+<title>Wordle Strategy Analysis</title>
 <style>
 :root {{ color-scheme: dark; --bg: #121213; --panel: #1a1a1b; --text: #f8f8f8; --muted: #a7a7a7; --accent: #538d4e; --green: #538d4e; --yellow: #b59f3b; --tile: #3a3a3c; --bar: #538d4e; }}
 * {{ box-sizing: border-box; }}
@@ -448,13 +465,7 @@ h1 {{ margin: 28px 0 18px; font-size: clamp(3.2rem, 9vw, 7rem); line-height: .96
 h1 span {{ color: var(--accent); }}
 h2 {{ margin: 6px 0 8px; font-size: clamp(2.4rem, 5vw, 4.5rem); letter-spacing: -.05em; }}
 .cover-intro, .slide-intro {{ max-width: 720px; color: var(--muted); font-size: clamp(1.05rem, 2vw, 1.35rem); line-height: 1.55; }}
-.cover-result {{ display: grid; gap: 7px; width: fit-content; max-width: 100%; margin: 22px 0 12px; padding: 18px 22px; border: 1px solid var(--tile); background: var(--panel); }}
-.result-label, .metric-note {{ color: var(--muted); line-height: 1.5; }}
-.result-label {{ font-size: .72rem; font-weight: 800; letter-spacing: .1em; }}
-.cover-result strong {{ color: var(--green); font-size: clamp(1.6rem, 3.2vw, 2.6rem); letter-spacing: .04em; overflow-wrap: anywhere; }}
-.result-score {{ font-size: 1.05rem; font-weight: 700; }}
-.supporting-heading {{ margin-top: 24px; font-size: clamp(1.35rem, 2vw, 1.8rem); letter-spacing: -.02em; }}
-.overview-hint {{ margin: 5px 0 -12px; color: var(--muted); font-size: .88rem; }}
+.metric-note {{ color: var(--muted); line-height: 1.5; }}
 .overview {{ display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 14px; margin: 28px 0; }}
 .overview-item {{ position: relative; min-width: 0; }}
 .overview-trigger {{ width: 100%; min-height: 146px; display: grid; justify-items: center; align-content: center; gap: 8px; padding: 14px 8px; border: 2px solid var(--tile); background: var(--panel); color: var(--text); font: inherit; cursor: pointer; transition: border-color .15s, transform .15s; }}
@@ -531,6 +542,7 @@ h3 {{ margin: 0; font-size: 1.1rem; }}
   .overview-item:hover .letter-tooltip, .overview-trigger:focus + .letter-tooltip {{ transform: translate(-50%, 0); }}
   .chart-heading {{ align-items: flex-start; flex-direction: column; gap: 4px; }}
   .chart {{ max-height: 55vh; }} .slide-content {{ overflow: auto; max-height: calc(100vh - 100px); }}
+  .overview-slide .slide-content {{ overflow: visible; max-height: none; }}
   .strategy-tables, .strategy-highlights {{ grid-template-columns: 1fr; }}
   .strategy-highlights {{ gap: 8px; }}
   .strategy-panel th, .strategy-panel td {{ padding: 6px 4px; }}
