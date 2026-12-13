@@ -1,0 +1,34 @@
+{
+  "1_rows_downloaded": 6378,
+  "2_after_removing_duplicates": 6136,
+  "3_with_a_name": 6090,
+  "4_with_kcal_sugar_fat_protein": 5689,
+  "5_impossible_values_removed": 15,
+  "6_final_products": 5674,
+  "final_by_category_and_group": {
+    "bars": {
+      "light": 7,
+      "protein": 495,
+      "regular": 437,
+      "zero": 6
+    },
+    "breakfast-cereals": {
+      "light": 6,
+      "protein": 581,
+      "regular": 541,
+      "zero": 6
+    },
+    "sodas": {
+      "light": 0,
+      "protein": 0,
+      "regular": 740,
+      "zero": 872
+    },
+    "yogurts": {
+      "light": 516,
+      "protein": 660,
+      "regular": 622,
+      "zero": 185
+    }
+  }
+}
