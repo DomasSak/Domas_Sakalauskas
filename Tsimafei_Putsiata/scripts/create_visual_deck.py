@@ -1,5 +1,6 @@
 import csv
 import html
+import json
 from collections import Counter, defaultdict
 
 from word_lists import ROOT, VALID_GUESSES_FILE, VALID_SOLUTIONS_FILE, load_word_list
@@ -283,6 +284,32 @@ def render_strategy_comparison_table(comparison):
     )
 
 
+def render_guess_rater():
+    tiles = ''.join(
+        f'<input class="guess-rater-tile" type="text" maxlength="1" '
+        f'aria-label="Letter {position}" autocomplete="off" autocapitalize="characters" '
+        f'spellcheck="false" inputmode="text">'
+        for position in range(1, 6)
+    )
+    return (
+        '<section class="guess-rater" aria-labelledby="guess-rater-heading">'
+        '<div><p class="eyebrow">TRY YOUR OWN WORD</p>'
+        '<h3 id="guess-rater-heading">How strong is your opener?</h3>'
+        '<p class="strategy-subtitle">Enter a five-letter word to rate its distinct-letter coverage '
+        'against the possible solutions.</p></div>'
+        '<form id="guess-rater-form" class="guess-rater-form" novalidate>'
+        f'<div class="guess-rater-tiles" aria-label="Five-letter guess">{tiles}</div>'
+        '<button class="guess-rater-submit" type="submit">Rate guess</button>'
+        '</form>'
+        '<div id="guess-rater-result" class="guess-rater-result" role="status" '
+        'aria-live="polite" aria-atomic="true" hidden></div>'
+        '<p class="guess-rater-note">The score compares average distinct letters found per solution '
+        'with the top score. OATER, ORATE, and ROATE score 100. It measures opener coverage, '
+        'not your chance of winning or the strength of a complete strategy.</p>'
+        '</section>'
+    )
+
+
 def render_strategy_slide(statistics, rankings, total_words):
     coverage_order = group_anagram_guesses(rankings)
     best_coverage_score = coverage_order[0]['expected_distinct_letter_hits']
@@ -306,7 +333,8 @@ def render_strategy_slide(statistics, rankings, total_words):
         '<p class="metric-note"><strong>How to read this:</strong> for each solution, count how many different '
         'letters from the guess appear anywhere in it, then average that count across the solution list. '
         'Repeated copies of a letter count once.</p>'
-        '<div class="strategy-tables">'
+        + render_guess_rater()
+        + '<div class="strategy-tables">'
         + render_ranking_table(
             f'Top {TOP_OPENING_GUESSES} opening combinations by distinct letters found',
             'Guesses made from the same letters share one rank because their distinct-letter scores are identical.',
@@ -445,7 +473,7 @@ def render_letter_overview_slide(overview, dialogs):
     )
 
 
-def render_deck(statistics, rankings, simulation, comparison, total_words):
+def render_deck(statistics, rankings, simulation, comparison, valid_words, solutions, total_words):
     solved_games = [row for row in simulation if row['solved']]
     solved_rate = len(solved_games) / len(simulation) * 100
     average_guesses_all_games = sum(row['guesses_used'] for row in simulation) / len(simulation)
@@ -465,6 +493,9 @@ def render_deck(statistics, rankings, simulation, comparison, total_words):
         render_position_dialog(position, rows, total_words)
         for position, rows in sorted(statistics.items())
     ]
+    valid_words_json = json.dumps(sorted(valid_words))
+    solutions_json = json.dumps(solutions)
+    best_letter_score = max(row['expected_distinct_letter_hits'] for row in rankings)
     slides = [
         '<section class="slide cover-slide"><div class="cover-content">'
         '<p class="eyebrow">WORDLE · STRATEGY ANALYSIS</p>'
@@ -584,6 +615,27 @@ h3 {{ margin: 0; font-size: 1.1rem; }}
 .strategy-baseline {{ margin: 20px 0 6px; }}
 .strategy-baseline strong {{ color: var(--text); }}
 .strategy-caveat {{ margin: 0; font-size: .8rem; }}
+.guess-rater {{ display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 12px 24px; align-items: center; margin: 24px 0; padding: 18px; border: 1px solid var(--tile); background: var(--panel); }}
+.guess-rater h3 {{ margin: 0; font-size: 1.25rem; }}
+.guess-rater .eyebrow {{ margin: 0 0 6px; }}
+.guess-rater .strategy-subtitle {{ margin-bottom: 0; }}
+.guess-rater-form {{ display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 12px; }}
+.guess-rater-tiles {{ display: flex; gap: 5px; }}
+.guess-rater-tile {{ width: 48px; height: 52px; border: 2px solid #565758; border-radius: 0; background: var(--bg); color: var(--text); font: inherit; font-size: 1.65rem; font-weight: 800; text-align: center; text-transform: uppercase; }}
+.guess-rater-tile:focus {{ border-color: var(--green); outline: none; }}
+.guess-rater-submit {{ min-height: 48px; padding: 0 16px; border: 0; background: var(--green); color: white; font: inherit; font-weight: 800; cursor: pointer; }}
+.guess-rater-submit:hover, .guess-rater-submit:focus-visible {{ background: #6aaa64; outline: 2px solid white; outline-offset: 2px; }}
+.guess-rater-result {{ grid-column: 1 / -1; display: flex; align-items: center; gap: 14px; padding: 14px; border-left: 4px solid var(--green); background: var(--bg); }}
+.guess-rater-result[hidden] {{ display: none; }}
+.guess-rater-result p {{ margin: 4px 0 0; color: var(--muted); line-height: 1.45; }}
+.guess-rating-score {{ min-width: 62px; color: var(--green); font-size: 2.4rem; line-height: 1; text-align: center; }}
+.guess-rating-strong {{ border-color: var(--green); }}
+.guess-rating-average {{ border-color: var(--yellow); }}
+.guess-rating-average .guess-rating-score {{ color: var(--yellow); }}
+.guess-rating-low {{ border-color: #b15a4a; }}
+.guess-rating-low .guess-rating-score, .guess-rating-error {{ color: #e27d6b; }}
+.guess-rating-error {{ display: block; border-color: #b15a4a; font-weight: 700; }}
+.guess-rater-note {{ grid-column: 1 / -1; margin: 0; color: var(--muted); font-size: .82rem; line-height: 1.45; }}
 @media (max-width: 700px) {{
     .slide {{ padding: 30px 20px; }}
   .overview {{ grid-template-columns: repeat(2, 1fr); }}
@@ -603,6 +655,9 @@ h3 {{ margin: 0; font-size: 1.1rem; }}
   .position-dialog .rank {{ font-size: .62rem; }}
   .strategy-tables, .strategy-highlights {{ grid-template-columns: 1fr; }}
   .strategy-highlights {{ gap: 8px; }}
+  .guess-rater {{ grid-template-columns: 1fr; }}
+  .guess-rater-form {{ justify-content: flex-start; }}
+  .guess-rater-tile {{ width: 44px; height: 48px; }}
   .strategy-panel th, .strategy-panel td {{ padding: 6px 4px; }}
   .turn-row {{ grid-template-columns: 72px minmax(40px, 1fr) 42px; gap: 8px; }}
 }}
@@ -622,6 +677,96 @@ h3 {{ margin: 0; font-size: 1.1rem; }}
 {"".join(slides)}
 </main>
 <script>
+const validWords = new Set({valid_words_json});
+const possibleAnswers = {solutions_json};
+const bestLetterScore = {best_letter_score};
+const guessRaterForm = document.getElementById('guess-rater-form');
+const guessRaterTiles = [...document.querySelectorAll('.guess-rater-tile')];
+const guessRaterResult = document.getElementById('guess-rater-result');
+
+guessRaterTiles.forEach((tile, index) => {{
+  tile.addEventListener('input', () => {{
+    tile.value = tile.value.replace(/[^a-z]/gi, '').slice(-1).toUpperCase();
+    if (tile.value && index < guessRaterTiles.length - 1) guessRaterTiles[index + 1].focus();
+  }});
+  tile.addEventListener('keydown', event => {{
+    if (event.key === 'Backspace' && !tile.value && index > 0) {{
+      guessRaterTiles[index - 1].focus();
+    }} else if (event.key === 'ArrowLeft' && index > 0) {{
+      guessRaterTiles[index - 1].focus();
+    }} else if (event.key === 'ArrowRight' && index < guessRaterTiles.length - 1) {{
+      guessRaterTiles[index + 1].focus();
+    }}
+  }});
+  tile.addEventListener('paste', event => {{
+    const pasted = event.clipboardData.getData('text').trim().toUpperCase();
+    if (!/^[A-Z]{{2,5}}$/.test(pasted)) return;
+    event.preventDefault();
+    guessRaterTiles.forEach((input, pastedIndex) => {{
+      input.value = pasted[pastedIndex] || '';
+    }});
+    guessRaterTiles[Math.min(pasted.length, guessRaterTiles.length - 1)].focus();
+  }});
+}});
+
+guessRaterForm.addEventListener('submit', event => {{
+  event.preventDefault();
+  const guess = guessRaterTiles.map(tile => tile.value.trim()).join('').toLowerCase();
+  guessRaterResult.hidden = false;
+  guessRaterResult.className = 'guess-rater-result';
+
+  if (!/^[a-z]{{5}}$/.test(guess)) {{
+    guessRaterResult.textContent = 'Enter five letters to rate your guess.';
+    guessRaterResult.classList.add('guess-rating-error');
+    return;
+  }}
+  if (!validWords.has(guess)) {{
+    guessRaterResult.textContent = 'That word is not in the supplied guess or solution lists, so it cannot be rated.';
+    guessRaterResult.classList.add('guess-rating-error');
+    return;
+  }}
+
+  const guessedLetters = new Set(guess);
+  let distinctLetterHits = 0;
+  let answersCovered = 0;
+  for (const answer of possibleAnswers) {{
+    const answerLetters = new Set(answer);
+    let hits = 0;
+    for (const letter of guessedLetters) {{
+      if (answerLetters.has(letter)) hits += 1;
+    }}
+    distinctLetterHits += hits;
+    if (hits > 0) answersCovered += 1;
+  }}
+
+  const averageHits = distinctLetterHits / possibleAnswers.length;
+  const coverage = answersCovered / possibleAnswers.length * 100;
+  const rating = Math.min(100, Math.max(1, Math.round(averageHits / bestLetterScore * 100)));
+  let quickFeedback;
+  let ratingClass;
+  if (rating >= 95) {{
+    quickFeedback = 'Excellent opener: it is very close to the strongest letter-coverage score.';
+    ratingClass = 'guess-rating-excellent';
+  }} else if (rating >= 85) {{
+    quickFeedback = 'Strong opener: it is likely to reveal a broad set of solution letters.';
+    ratingClass = 'guess-rating-strong';
+  }} else if (rating >= 70) {{
+    quickFeedback = 'Decent coverage, though a different mix of letters could reveal more.';
+    ratingClass = 'guess-rating-average';
+  }} else {{
+    quickFeedback = 'There is room to improve: try a word with more distinct, common letters.';
+    ratingClass = 'guess-rating-low';
+  }}
+  const uniqueNote = guessedLetters.size < 5
+    ? ` It uses ${{guessedLetters.size}} distinct letters, so repeated letters reduce its breadth.`
+    : ' It uses five distinct letters.';
+  guessRaterResult.innerHTML = `<strong class="guess-rating-score">${{rating}}</strong>`
+    + `<div><strong>${{quickFeedback}}</strong>`
+    + `<p>Average: ${{averageHits.toFixed(2)}} distinct letters per solution; at least one appears in `
+    + `${{coverage.toFixed(1)}}% of solutions.${{uniqueNote}}</p></div>`;
+  guessRaterResult.classList.add(ratingClass);
+}});
+
 document.querySelectorAll('.overview-trigger').forEach(button => {{
   button.addEventListener('click', () => {{
     const dialog = document.getElementById(button.getAttribute('aria-controls'));
@@ -654,7 +799,15 @@ if __name__ == '__main__':
     comparison = load_strategy_comparison(word_count)
     RESULTS_DIR.mkdir(exist_ok=True)
     OUTPUT_FILE.write_text(
-        render_deck(data, rankings, simulation, comparison, word_count),
+        render_deck(
+            data,
+            rankings,
+            simulation,
+            comparison,
+            set(valid_guesses) | set(solutions),
+            solutions,
+            word_count,
+        ),
         encoding='utf-8',
     )
     print(f'Visual deck saved to {OUTPUT_FILE.relative_to(ROOT)}')
