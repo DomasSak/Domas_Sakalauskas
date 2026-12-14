@@ -1,0 +1,11 @@
+Fatal share, Daylight: 4.96 ± 0.04 % of 254512 crashes
+Outside towns, Daylight: 36 % of crashes
+Fatal share, Dusk/dawn: 6.39 ± 0.15 % of 25205 crashes
+Outside towns, Dusk/dawn: 41 % of crashes
+Fatal share, Night, lit: 3.59 ± 0.08 % of 59470 crashes
+Outside towns, Night, lit: 9 % of crashes
+Fatal share, Night, unlit: 12.98 ± 0.16 % of 43525 crashes
+Outside towns, Night, unlit: 78 % of crashes
+Fatal share, Dry road: 5.69 ± 0.04 % of 306808 crashes
+Fatal share, Wet road: 5.87 ± 0.09 % of 70757 crashes
+Fatal share, Snow or ice road: 7.99 ± 0.61 % of 1991 crashes

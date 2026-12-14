@@ -7,3 +7,4 @@ Evening peak, Weekends: 17.65 ± 0.30 h
 Crashes per day, All days: 153.0 ± 0.7, width 30.4 ± 0.5 (chance alone 12.4), chi2/ndf = 27/17
 Crashes per day, Tue-Thu in October: 171.8 ± 3.5, width 25.5 ± 3.4 (chance alone 13.1), chi2/ndf = 8/7
 Season: 152.1 ± 0.3 crashes/day, swing ± 15.0 ± 0.4, chi2/ndf = 1643/9
+Times on :00 or :30: 27 % of crashes (would be 3 % if times were exact)

@@ -33,3 +33,13 @@ def fit(function, x, y, y_errors, start):
 def yearly_cycle(month, mean, amplitude, peak):
     """Cosine with a 12-month period: highest at month = peak."""
     return mean + amplitude * np.cos(2 * np.pi * (month - peak) / 12)
+
+def share_with_error(hits, total):
+    """Fraction hits/total with its standard error sqrt(p(1-p)/n)."""
+    share = hits / total
+    error = np.sqrt(share * (1 - share) / total)
+    return share, error
+
+def straight_line(x, value_2019, slope):
+    """Straight line through the 2019 value, changing by slope each year."""
+    return value_2019 + slope * (x - 2019)
