@@ -1,0 +1,2316 @@
+answer,solved,guesses_used,guesses_to_solve,guess_sequence,feedback_sequence
+aback,True,5,5,oater > slain > whack > quack > aback,-Y--- > --G-- > --GGG > --GGG > GGGGG
+abase,True,4,4,oater > dales > phase > abase,-Y-Y- > -Y-YY > --GGG > GGGGG
+abate,True,4,4,oater > least > begat > abate,-YYY- > -YG-Y > YY-YY > GGGGG
+abbey,True,3,3,oater > elans > abbey,-Y-G- > Y-Y-- > GGGGG
+abbot,True,3,3,oater > bloat > abbot,YYY-- > Y-YYG > GGGGG
+abhor,True,3,3,oater > molar > abhor,YY--G > -Y-YG > GGGGG
+abide,True,3,3,oater > dales > abide,-Y-Y- > YY-Y- > GGGGG
+abled,True,3,3,oater > elans > abled,-Y-G- > YYY-- > GGGGG
+abode,True,2,2,oater > abode,YY-Y- > GGGGG
+abort,True,2,2,oater > abort,YYY-Y > GGGGG
+about,True,3,3,oater > bloat > about,YYY-- > Y-GYG > GGGGG
+above,True,3,3,oater > abode > above,YY-Y- > GGG-G > GGGGG
+abuse,True,4,4,oater > dales > phase > abuse,-Y-Y- > -Y-YY > --YGG > GGGGG
+abyss,True,3,3,oater > slain > abyss,-Y--- > Y-Y-- > GGGGG
+acorn,True,2,2,oater > acorn,YY--Y > GGGGG
+acrid,True,3,3,oater > cards > acrid,-Y--Y > YYGY- > GGGGG
+actor,True,2,2,oater > actor,YYG-G > GGGGG
+acute,True,3,3,oater > least > acute,-YYY- > -YY-Y > GGGGG
+adage,True,4,4,oater > dales > abide > adage,-Y-Y- > YY-Y- > G--YG > GGGGG
+adapt,True,3,3,oater > slant > adapt,-YY-- > --G-G > GGGGG
+adept,True,4,4,oater > least > cheat > adept,-YYY- > -YY-G > --GYG > GGGGG
+admin,True,3,3,oater > slain > admin,-Y--- > --YGG > GGGGG
+admit,True,3,3,oater > slant > admit,-YY-- > --Y-G > GGGGG
+adobe,True,3,3,oater > abode > adobe,YY-Y- > GYGYG > GGGGG
+adopt,True,3,3,oater > bloat > adopt,YYY-- > --GYG > GGGGG
+adore,True,2,2,oater > adore,YY-YY > GGGGG
+adorn,True,3,3,oater > acorn > adorn,YY--Y > G-GGG > GGGGG
+adult,True,3,3,oater > slant > adult,-YY-- > -YY-G > GGGGG
+affix,True,4,4,oater > slain > aphid > affix,-Y--- > --YG- > G--G- > GGGGG
+afire,True,4,4,oater > carle > agers > afire,-Y-YY > -YY-G > G-YG- > GGGGG
+afoot,True,4,4,oater > bloat > adopt > afoot,YYY-- > --GYG > G-G-G > GGGGG
+afoul,True,3,3,oater > monal > afoul,YY--- > -Y-YG > GGGGG
+after,True,2,2,oater > after,-YGGG > GGGGG
+again,True,4,4,oater > slain > chain > again,-Y--- > --GGG > --GGG > GGGGG
+agape,True,5,5,oater > dales > caneh > image > agape,-Y-Y- > -Y-Y- > -Y-Y- > --GYG > GGGGG
+agate,True,4,4,oater > least > begat > agate,-YYY- > -YG-Y > -YYYY > GGGGG
+agent,True,5,5,oater > least > cheat > adept > agent,-YYY- > -YY-G > --GYG > G-G-G > GGGGG
+agile,True,4,4,oater > dales > gleam > agile,-Y-Y- > -YYY- > YYYY- > GGGGG
+aging,True,4,4,oater > slain > aping > aging,-Y--- > --YYY > G-GGG > GGGGG
+aglow,True,3,3,oater > monal > aglow,YY--- > -Y-YY > GGGGG
+agony,True,4,4,oater > monal > axion > agony,YY--- > -YYY- > G--YY > GGGGG
+agora,True,3,3,oater > acorn > agora,YY--Y > G-GG- > GGGGG
+agree,True,2,2,oater > agree,-Y-GY > GGGGG
+ahead,True,5,5,oater > dales > abide > amend > ahead,-Y-Y- > YY-Y- > G--YY > G-G-G > GGGGG
+aider,True,2,2,oater > aider,-Y-GG > GGGGG
+aisle,True,4,4,oater > dales > leash > aisle,-Y-Y- > -YYYY > YYYY- > GGGGG
+alarm,True,6,6,oater > cards > brain > quark > wharf > alarm,-Y--Y > -YY-- > -YG-- > --GG- > --GG- > GGGGG
+album,True,3,3,oater > slain > album,-Y--- > -GY-- > GGGGG
+alert,True,3,3,oater > crate > alert,-YYYY > -YYYY > GGGGG
+algae,True,4,4,oater > dales > gleam > algae,-Y-Y- > -YYY- > YGYG- > GGGGG
+alibi,True,3,3,oater > slain > alibi,-Y--- > -GYY- > GGGGG
+alien,True,3,3,oater > elans > alien,-Y-G- > YGYY- > GGGGG
+align,True,3,3,oater > slain > align,-Y--- > -GYYG > GGGGG
+alike,True,4,4,oater > dales > gleam > alike,-Y-Y- > -YYY- > -GYY- > GGGGG
+alive,True,5,5,oater > dales > gleam > alike > alive,-Y-Y- > -YYY- > -GYY- > GGG-G > GGGGG
+allay,True,5,5,oater > slain > album > haply > allay,-Y--- > -GY-- > GG--- > -Y-YG > GGGGG
+alley,True,3,3,oater > elans > alley,-Y-G- > YGY-- > GGGGG
+allot,True,3,3,oater > bloat > allot,YYY-- > -GYYG > GGGGG
+allow,True,4,4,oater > monal > aglow > allow,YY--- > -Y-YY > G-GGG > GGGGG
+alloy,True,4,4,oater > monal > aglow > alloy,YY--- > -Y-YY > G-GG- > GGGGG
+aloft,True,3,3,oater > bloat > aloft,YYY-- > -GGYG > GGGGG
+alone,True,3,3,oater > abode > alone,YY-Y- > G-G-G > GGGGG
+along,True,3,3,oater > monal > along,YY--- > -YYYY > GGGGG
+aloof,True,4,4,oater > monal > aglow > aloof,YY--- > -Y-YY > G-YG- > GGGGG
+aloud,True,4,4,oater > monal > aglow > aloud,YY--- > -Y-YY > G-YY- > GGGGG
+alpha,True,5,5,oater > slain > album > haply > alpha,-Y--- > -GY-- > GG--- > YYGY- > GGGGG
+altar,True,2,2,oater > altar,-YG-G > GGGGG
+alter,True,3,3,oater > after > alter,-YGGG > G-GGG > GGGGG
+amass,True,4,4,oater > slain > chasm > amass,-Y--- > Y-G-- > --GGY > GGGGG
+amaze,True,5,5,oater > dales > caneh > image > amaze,-Y-Y- > -Y-Y- > -Y-Y- > -GG-G > GGGGG
+amber,True,3,3,oater > aider > amber,-Y-GG > G--GG > GGGGG
+amble,True,4,4,oater > dales > gleam > amble,-Y-Y- > -YYY- > -YYYY > GGGGG
+amend,True,4,4,oater > dales > abide > amend,-Y-Y- > YY-Y- > G--YY > GGGGG
+amiss,True,3,3,oater > slain > amiss,-Y--- > Y-YY- > GGGGG
+amity,True,3,3,oater > slant > amity,-YY-- > --Y-Y > GGGGG
+among,True,3,3,oater > monal > among,YY--- > YYYY- > GGGGG
+ample,True,5,5,oater > dales > gleam > amble > ample,-Y-Y- > -YYY- > -YYYY > GG-GG > GGGGG
+amply,True,4,4,oater > slain > layup > amply,-Y--- > -YY-- > YYY-Y > GGGGG
+amuse,True,5,5,oater > dales > phase > abuse > amuse,-Y-Y- > -Y-YY > --YGG > G-GGG > GGGGG
+angel,True,3,3,oater > elans > angel,-Y-G- > YYYY- > GGGGG
+anger,True,4,4,oater > aider > amber > anger,-Y-GG > G--GG > G--GG > GGGGG
+angle,True,5,5,oater > dales > gleam > agile > angle,-Y-Y- > -YYY- > YYYY- > GY-GG > GGGGG
+angry,True,4,4,oater > cards > brain > angry,-Y--Y > -YY-- > -YY-Y > GGGGG
+angst,True,3,3,oater > slant > angst,-YY-- > Y-YYG > GGGGG
+anime,True,4,4,oater > dales > caneh > anime,-Y-Y- > -Y-Y- > -YYY- > GGGGG
+ankle,True,5,5,oater > dales > gleam > leaky > ankle,-Y-Y- > -YYY- > -YYY- > YYYY- > GGGGG
+annex,True,3,3,oater > elans > annex,-Y-G- > Y-YY- > GGGGG
+annoy,True,3,3,oater > monal > annoy,YY--- > -YGY- > GGGGG
+annul,True,3,3,oater > slain > annul,-Y--- > -YY-Y > GGGGG
+anode,True,3,3,oater > abode > anode,YY-Y- > G-GGG > GGGGG
+antic,True,2,2,oater > antic,-YG-- > GGGGG
+anvil,True,3,3,oater > slain > anvil,-Y--- > -YYGY > GGGGG
+aorta,True,3,3,oater > abort > aorta,YYY-Y > G-YYY > GGGGG
+apart,True,3,3,oater > airts > apart,-YY-Y > G-YY- > GGGGG
+aphid,True,3,3,oater > slain > aphid,-Y--- > --YG- > GGGGG
+aping,True,3,3,oater > slain > aping,-Y--- > --YYY > GGGGG
+apnea,True,4,4,oater > elans > annex > apnea,-Y-G- > Y-YY- > G-GG- > GGGGG
+apple,True,5,5,oater > dales > gleam > leaky > apple,-Y-Y- > -YYY- > -YYY- > YYY-- > GGGGG
+apply,True,5,5,oater > slain > layup > amply > apply,-Y--- > -YY-- > YYY-Y > G-GGG > GGGGG
+apron,True,3,3,oater > acorn > apron,YY--Y > G-YYG > GGGGG
+aptly,True,3,3,oater > antic > aptly,-YG-- > G-G-- > GGGGG
+arbor,True,4,4,oater > molar > abhor > arbor,YY--G > -Y-YG > GY-GG > GGGGG
+ardor,True,4,4,oater > molar > abhor > ardor,YY--G > -Y-YG > G--GG > GGGGG
+arena,True,5,5,oater > carle > beard > freak > arena,-Y-YY > -YY-Y > -YYY- > -GGY- > GGGGG
+argue,True,4,4,oater > carle > agers > argue,-Y-YY > -YY-G > GYYY- > GGGGG
+arise,True,4,4,oater > carle > agers > arise,-Y-YY > -YY-G > G-YYY > GGGGG
+armor,True,3,3,oater > molar > armor,YY--G > YY-YG > GGGGG
+aroma,True,3,3,oater > acorn > aroma,YY--Y > G-GY- > GGGGG
+arose,True,3,3,oater > adore > arose,YY-YY > G-GYG > GGGGG
+array,True,4,4,oater > cards > mural > array,-Y--Y > -YG-- > --GG- > GGGGG
+arrow,True,3,3,oater > acorn > arrow,YY--Y > G-YY- > GGGGG
+arson,True,4,4,oater > acorn > apron > arson,YY--Y > G-YYG > G-YGG > GGGGG
+artsy,True,2,2,oater > artsy,-YG-Y > GGGGG
+ascot,True,3,3,oater > bloat > ascot,YYY-- > --YYG > GGGGG
+ashen,True,3,3,oater > elans > ashen,-Y-G- > Y-YYY > GGGGG
+aside,True,3,3,oater > dales > aside,-Y-Y- > YY-YY > GGGGG
+askew,True,3,3,oater > elans > askew,-Y-G- > Y-Y-Y > GGGGG
+assay,True,4,4,oater > slain > abyss > assay,-Y--- > Y-Y-- > G-YYY > GGGGG
+asset,True,2,2,oater > asset,-YYG- > GGGGG
+atoll,True,3,3,oater > bloat > atoll,YYY-- > -YGYY > GGGGG
+atone,True,2,2,oater > atone,YYYY- > GGGGG
+attic,True,3,3,oater > antic > attic,-YG-- > G-GGG > GGGGG
+audio,True,3,3,oater > monal > audio,YY--- > -Y-Y- > GGGGG
+audit,True,4,4,oater > slant > admit > audit,-YY-- > --Y-G > GY-GG > GGGGG
+augur,True,3,3,oater > cigar > augur,-Y--G > --GYG > GGGGG
+aunty,True,3,3,oater > slant > aunty,-YY-- > --YYY > GGGGG
+avail,True,4,4,oater > slain > quail > avail,-Y--- > -YGG- > --GGG > GGGGG
+avert,True,4,4,oater > crate > alert > avert,-YYYY > -YYYY > G-GGG > GGGGG
+avian,True,3,3,oater > slain > avian,-Y--- > --YYG > GGGGG
+avoid,True,4,4,oater > monal > audio > avoid,YY--- > -Y-Y- > G-YGY > GGGGG
+await,True,4,4,oater > slant > adapt > await,-YY-- > --G-G > G-G-G > GGGGG
+awake,True,6,6,oater > dales > caneh > image > quake > awake,-Y-Y- > -Y-Y- > -Y-Y- > --G-G > --GGG > GGGGG
+award,True,4,4,oater > cards > drawn > award,-Y--Y > -YYY- > YYGY- > GGGGG
+aware,True,6,6,oater > carle > agers > afire > azure > aware,-Y-YY > -YY-G > G-YG- > G--GG > G--GG > GGGGG
+awash,True,5,5,oater > slain > chasm > quash > awash,-Y--- > Y-G-- > -YGG- > --GGG > GGGGG
+awful,True,4,4,oater > slain > layup > awful,-Y--- > -YY-- > YY-G- > GGGGG
+awoke,True,4,4,oater > abode > alone > awoke,YY-Y- > G-G-G > G-G-G > GGGGG
+axial,True,4,4,oater > slain > calix > axial,-Y--- > -YYY- > -YYYY > GGGGG
+axiom,True,3,3,oater > monal > axiom,YY--- > YY-Y- > GGGGG
+axion,True,3,3,oater > monal > axion,YY--- > -YYY- > GGGGG
+azure,True,5,5,oater > carle > agers > afire > azure,-Y-YY > -YY-G > G-YG- > G--GG > GGGGG
+bacon,True,3,3,oater > ascon > bacon,YG--- > Y-GGG > GGGGG
+badge,True,4,4,oater > value > mange > badge,-G-Y- > -G--G > -G-GG > GGGGG
+badly,True,3,3,oater > inlay > badly,-G--- > --YYG > GGGGG
+bagel,True,3,3,oater > navel > bagel,-G-G- > -G-GG > GGGGG
+baggy,True,4,4,oater > inlay > cadgy > baggy,-G--- > ---YG > -G-GG > GGGGG
+baker,True,3,3,oater > gaper > baker,-G-GG > -G-GG > GGGGG
+baler,True,4,4,oater > gaper > baker > baler,-G-GG > -G-GG > GG-GG > GGGGG
+balmy,True,4,4,oater > inlay > palsy > balmy,-G--- > --GYG > -GG-G > GGGGG
+banal,True,4,4,oater > inlay > clans > banal,-G--- > -YYG- > -YYY- > GGGGG
+banjo,True,3,3,oater > ascon > banjo,YG--- > Y--YY > GGGGG
+barge,True,3,3,oater > large > barge,-G-YY > -GGGG > GGGGG
+baron,True,3,3,oater > acorn > baron,YG--Y > Y-YYG > GGGGG
+basal,True,3,3,oater > inlay > basal,-G--- > --YG- > GGGGG
+basic,True,4,4,oater > inlay > bimas > basic,-G--- > Y--Y- > GY-YY > GGGGG
+basil,True,3,3,oater > inlay > basil,-G--- > Y-YY- > GGGGG
+basin,True,4,4,oater > inlay > cabin > basin,-G--- > YY-Y- > -GYGG > GGGGG
+basis,True,4,4,oater > inlay > bimas > basis,-G--- > Y--Y- > GY-YG > GGGGG
+baste,True,2,2,oater > baste,-GYY- > GGGGG
+batch,True,3,3,oater > yacht > batch,-GG-- > -GYYY > GGGGG
+bathe,True,3,3,oater > lathe > bathe,-GGY- > -GGGG > GGGGG
+baton,True,2,2,oater > baton,YGG-- > GGGGG
+batty,True,4,4,oater > yacht > patsy > batty,-GG-- > YG--Y > -GG-G > GGGGG
+bawdy,True,4,4,oater > inlay > cadgy > bawdy,-G--- > ---YG > -GY-G > GGGGG
+bayou,True,3,3,oater > ascon > bayou,YG--- > Y--G- > GGGGG
+beach,True,4,4,oater > dales > caneh > beach,-Y-Y- > -Y-Y- > YY-YG > GGGGG
+beady,True,4,4,oater > dales > abide > beady,-Y-Y- > YY-Y- > YY-GY > GGGGG
+beard,True,3,3,oater > carle > beard,-Y-YY > -YY-Y > GGGGG
+beast,True,3,3,oater > least > beast,-YYY- > -GGGG > GGGGG
+beech,True,4,4,oater > elsin > budge > beech,---Y- > Y---- > G---Y > GGGGG
+beefy,True,5,5,oater > elsin > budge > beech > beefy,---Y- > Y---- > G---Y > GGG-- > GGGGG
+befit,True,4,4,oater > islet > debit > befit,--YY- > Y--YG > -GYGG > GGGGG
+began,True,5,5,oater > dales > caneh > anime > began,-Y-Y- > -Y-Y- > -YYY- > YY--Y > GGGGG
+begat,True,3,3,oater > least > begat,-YYY- > -GY-G > GGGGG
+beget,True,4,4,oater > islet > unmet > beget,--YG- > ---GG > ---GG > GGGGG
+begin,True,3,3,oater > elsin > begin,---Y- > Y--GG > GGGGG
+begun,True,3,3,oater > elsin > begun,---Y- > Y---G > GGGGG
+being,True,4,4,oater > elsin > hinge > being,---Y- > Y--YY > -YYYY > GGGGG
+belch,True,3,3,oater > elsin > belch,---Y- > YY--- > GGGGG
+belie,True,5,5,oater > elsin > devil > helix > belie,---Y- > YY-G- > -G-GY > -GGG- > GGGGG
+belle,True,5,5,oater > elsin > belch > belly > belle,---Y- > YY--- > GGG-- > GGGG- > GGGGG
+belly,True,4,4,oater > elsin > belch > belly,---Y- > YY--- > GGG-- > GGGGG
+below,True,3,3,oater > enols > below,Y--Y- > Y-YY- > GGGGG
+bench,True,4,4,oater > elsin > dunce > bench,---Y- > Y---Y > --GGY > GGGGG
+beret,True,4,4,oater > ither > egret > beret,--YGY > -Y-GY > Y-GGG > GGGGG
+berry,True,5,5,oater > spire > decry > beryl > berry,---YY > ---GY > -G-GG > GGGY- > GGGGG
+berth,True,3,3,oater > trice > berth,--YYY > YY--Y > GGGGG
+beset,True,4,4,oater > islet > unset > beset,--YG- > -Y-GG > --GGG > GGGGG
+betel,True,2,2,oater > betel,--GG- > GGGGG
+bevel,True,3,3,oater > eldin > bevel,---G- > YY--- > GGGGG
+bezel,True,4,4,oater > eldin > bevel > bezel,---G- > YY--- > GG-GG > GGGGG
+bible,True,5,5,oater > elsin > gelid > while > bible,---Y- > YY-Y- > -YYY- > --YGG > GGGGG
+bicep,True,3,3,oater > eldin > bicep,---G- > Y--Y- > GGGGG
+biddy,True,4,4,oater > sulci > dingy > biddy,----- > ----Y > YG--G > GGGGG
+bigot,True,4,4,oater > shout > point > bigot,Y-Y-- > --Y-G > -YY-G > GGGGG
+bilge,True,4,4,oater > elsin > gelid > bilge,---Y- > YY-Y- > YYGY- > GGGGG
+billy,True,4,4,oater > sulci > filmy > billy,----- > --G-Y > -GG-G > GGGGG
+binge,True,4,4,oater > elsin > hinge > binge,---Y- > Y--YY > -GGGG > GGGGG
+bingo,True,3,3,oater > sonly > bingo,Y---- > -YG-- > GGGGG
+biome,True,3,3,oater > enols > biome,Y--Y- > Y-G-- > GGGGG
+birch,True,3,3,oater > cursi > birch,----Y > Y-G-Y > GGGGG
+birth,True,4,4,oater > fruit > third > birth,--Y-Y > -Y-YY > YYYY- > GGGGG
+bison,True,3,3,oater > sonly > bison,Y---- > YYY-- > GGGGG
+bitty,True,3,3,oater > itchy > bitty,--G-- > YY--G > GGGGG
+black,True,4,4,oater > slain > flack > black,-Y--- > -GG-- > -GGGG > GGGGG
+blade,True,4,4,oater > dales > pedal > blade,-Y-Y- > YYYY- > -YYYY > GGGGG
+blame,True,4,4,oater > dales > gleam > blame,-Y-Y- > -YYY- > -GYYY > GGGGG
+bland,True,4,4,oater > slain > blank > bland,-Y--- > -GG-Y > GGGG- > GGGGG
+blank,True,3,3,oater > slain > blank,-Y--- > -GG-Y > GGGGG
+blare,True,3,3,oater > carle > blare,-Y-YY > -YYYG > GGGGG
+blast,True,3,3,oater > slant > blast,-YY-- > YGG-G > GGGGG
+blaze,True,6,6,oater > dales > gleam > alike > place > blaze,-Y-Y- > -YYY- > -GYY- > YG--G > -GG-G > GGGGG
+bleak,True,4,4,oater > dales > gleam > bleak,-Y-Y- > -YYY- > -GGG- > GGGGG
+bleat,True,4,4,oater > least > cleat > bleat,-YYY- > YYY-G > -GGGG > GGGGG
+bleed,True,4,4,oater > eldin > clued > bleed,---G- > YGY-- > -G-GG > GGGGG
+bleep,True,4,4,oater > eldin > kelps > bleep,---G- > YG--- > -YYY- > GGGGG
+blend,True,3,3,oater > elsin > blend,---Y- > YG--Y > GGGGG
+bless,True,4,4,oater > elsin > flesh > bless,---Y- > YGY-- > -GGG- > GGGGG
+blimp,True,4,4,oater > sulci > lindy > blimp,----- > --Y-Y > YY--- > GGGGG
+blind,True,4,4,oater > sulci > lindy > blind,----- > --Y-Y > YYYY- > GGGGG
+blink,True,4,4,oater > sulci > lindy > blink,----- > --Y-Y > YYY-- > GGGGG
+bliss,True,3,3,oater > sulci > bliss,----- > Y-Y-Y > GGGGG
+blitz,True,4,4,oater > inust > filth > blitz,--Y-- > Y---Y > -YYG- > GGGGG
+bloat,True,2,2,oater > bloat,YYY-- > GGGGG
+block,True,3,3,oater > sonly > block,Y---- > -Y-Y- > GGGGG
+bloke,True,4,4,oater > enols > globe > bloke,Y--Y- > Y-GY- > -GGYG > GGGGG
+blond,True,4,4,oater > sonly > blown > blond,Y---- > -YYY- > GGG-Y > GGGGG
+blood,True,4,4,oater > sonly > block > blood,Y---- > -Y-Y- > GGG-- > GGGGG
+bloom,True,5,5,oater > sonly > block > blood > bloom,Y---- > -Y-Y- > GGG-- > GGGG- > GGGGG
+blown,True,3,3,oater > sonly > blown,Y---- > -YYY- > GGGGG
+bluer,True,3,3,oater > idler > bluer,---GG > --YGG > GGGGG
+bluff,True,4,4,oater > sulci > flunk > bluff,----- > -YY-- > YGG-- > GGGGG
+blunt,True,3,3,oater > inust > blunt,--Y-- > -YG-G > GGGGG
+blurb,True,4,4,oater > cursi > wrung > blurb,----Y > -YY-- > -YG-- > GGGGG
+blurt,True,3,3,oater > fruit > blurt,--Y-Y > -YG-G > GGGGG
+blush,True,3,3,oater > sulci > blush,----- > YYY-- > GGGGG
+board,True,3,3,oater > acorn > board,YY--Y > Y-YG- > GGGGG
+boast,True,3,3,oater > bloat > boast,YYY-- > G-YYG > GGGGG
+bobby,True,6,6,oater > sonly > howdy > boyfs > boozy > bobby,Y---- > -G--G > -G--G > GGY-- > GG--G > GGGGG
+boney,True,4,4,oater > novel > money > boney,Y--G- > YG-G- > -GGGG > GGGGG
+bongo,True,4,4,oater > sonly > chino > bongo,Y---- > -GG-- > ---YG > GGGGG
+bonus,True,3,3,oater > sonly > bonus,Y---- > YGG-- > GGGGG
+booby,True,6,6,oater > sonly > howdy > boyfs > boozy > booby,Y---- > -G--G > -G--G > GGY-- > GGG-G > GGGGG
+boost,True,3,3,oater > shout > boost,Y-Y-- > Y-G-G > GGGGG
+booth,True,4,4,oater > shout > cloth > booth,Y-Y-- > -YG-Y > --GGG > GGGGG
+booty,True,3,3,oater > shout > booty,Y-Y-- > --G-Y > GGGGG
+booze,True,4,4,oater > enols > biome > booze,Y--Y- > Y-G-- > G-G-G > GGGGG
+boozy,True,5,5,oater > sonly > howdy > boyfs > boozy,Y---- > -G--G > -G--G > GGY-- > GGGGG
+borax,True,4,4,oater > acorn > royal > borax,YY--Y > Y-YY- > YG-G- > GGGGG
+borne,True,4,4,oater > prose > forge > borne,Y--YY > -YY-G > -GG-G > GGGGG
+bosom,True,4,4,oater > sonly > focus > bosom,Y---- > YG--- > -G--Y > GGGGG
+bossy,True,3,3,oater > sonly > bossy,Y---- > YG--G > GGGGG
+botch,True,2,2,oater > botch,Y-G-- > GGGGG
+bough,True,4,4,oater > sonly > cough > bough,Y---- > -G--- > -GGGG > GGGGG
+boule,True,3,3,oater > enols > boule,Y--Y- > Y-YG- > GGGGG
+bound,True,4,4,oater > sonly > ungod > bound,Y---- > -GY-- > YY-YG > GGGGG
+bowel,True,4,4,oater > novel > dowel > bowel,Y--G- > -G-GG > -GGGG > GGGGG
+boxer,True,5,5,oater > vower > poser > goner > boxer,Y--GG > -G-GG > -G-GG > -G-GG > GGGGG
+brace,True,3,3,oater > carle > brace,-Y-YY > YYY-G > GGGGG
+braid,True,4,4,oater > cards > drawn > braid,-Y--Y > -YYY- > YGG-- > GGGGG
+brain,True,3,3,oater > cards > brain,-Y--Y > -YY-- > GGGGG
+brake,True,4,4,oater > carle > agers > brake,-Y-YY > -YY-G > Y-YY- > GGGGG
+brand,True,4,4,oater > cards > drawn > brand,-Y--Y > -YYY- > YGG-Y > GGGGG
+brash,True,4,4,oater > cards > sharp > brash,-Y--Y > -YY-Y > YYGY- > GGGGG
+brass,True,4,4,oater > cards > brags > brass,-Y--Y > -YY-G > GGG-G > GGGGG
+brave,True,5,5,oater > carle > agers > brake > brave,-Y-YY > -YY-G > Y-YY- > GGG-G > GGGGG
+bravo,True,4,4,oater > acorn > royal > bravo,YY--Y > Y-YY- > YY-Y- > GGGGG
+brawl,True,4,4,oater > cards > brain > brawl,-Y--Y > -YY-- > GGG-- > GGGGG
+brawn,True,4,4,oater > cards > brain > brawn,-Y--Y > -YY-- > GGG-G > GGGGG
+bread,True,4,4,oater > carle > beard > bread,-Y-YY > -YY-Y > GYYYG > GGGGG
+break,True,4,4,oater > carle > beard > break,-Y-YY > -YY-Y > GYYY- > GGGGG
+breed,True,3,3,oater > pried > breed,---GY > -G-GG > GGGGG
+briar,True,4,4,oater > cigar > barfi > briar,-Y--G > -Y-GG > GYY-Y > GGGGG
+bribe,True,5,5,oater > spire > bride > brine > bribe,---YY > --GYG > GGG-G > GGG-G > GGGGG
+brick,True,3,3,oater > cursi > brick,----Y > Y-Y-Y > GGGGG
+bride,True,3,3,oater > spire > bride,---YY > --GYG > GGGGG
+brief,True,3,3,oater > pried > brief,---GY > -GGG- > GGGGG
+brine,True,4,4,oater > spire > bride > brine,---YY > --GYG > GGG-G > GGGGG
+bring,True,4,4,oater > cursi > grind > bring,----Y > --Y-Y > YGGG- > GGGGG
+brink,True,4,4,oater > cursi > grind > brink,----Y > --Y-Y > -GGG- > GGGGG
+briny,True,5,5,oater > cursi > grind > brink > briny,----Y > --Y-Y > -GGG- > GGGG- > GGGGG
+brisk,True,3,3,oater > cursi > brisk,----Y > --YGY > GGGGG
+broad,True,3,3,oater > acorn > broad,YY--Y > Y-GY- > GGGGG
+broil,True,4,4,oater > drown > brock > broil,Y---Y > -GG-- > GGG-- > GGGGG
+broke,True,4,4,oater > prose > drone > broke,Y--YY > -GG-G > -GG-G > GGGGG
+brood,True,4,4,oater > drown > proud > brood,Y---Y > YGG-- > -GG-G > GGGGG
+brook,True,4,4,oater > drown > brock > brook,Y---Y > -GG-- > GGG-G > GGGGG
+broom,True,5,5,oater > drown > brock > broil > broom,Y---Y > -GG-- > GGG-- > GGG-- > GGGGG
+broth,True,3,3,oater > short > broth,Y-Y-Y > -YGYY > GGGGG
+brown,True,3,3,oater > drown > brown,Y---Y > -GGGG > GGGGG
+brunt,True,4,4,oater > fruit > runts > brunt,--Y-Y > -GG-G > YYYY- > GGGGG
+brush,True,3,3,oater > cursi > brush,----Y > -YYG- > GGGGG
+brute,True,3,3,oater > trice > brute,--YYY > YG--G > GGGGG
+buddy,True,4,4,oater > sulci > dumpy > buddy,----- > -G--- > YG--G > GGGGG
+budge,True,3,3,oater > elsin > budge,---Y- > Y---- > GGGGG
+buggy,True,5,5,oater > sulci > dumpy > funky > buggy,----- > -G--- > -G--G > -G--G > GGGGG
+bugle,True,4,4,oater > elsin > belch > bugle,---Y- > YY--- > GYY-- > GGGGG
+build,True,3,3,oater > sulci > build,----- > -GY-Y > GGGGG
+built,True,3,3,oater > inust > built,--Y-- > Y-Y-G > GGGGG
+bulge,True,4,4,oater > elsin > belch > bulge,---Y- > YY--- > GYG-- > GGGGG
+bulky,True,3,3,oater > sulci > bulky,----- > -GG-- > GGGGG
+bully,True,4,4,oater > sulci > bulky > bully,----- > -GG-- > GGG-G > GGGGG
+bunch,True,3,3,oater > sulci > bunch,----- > -G-G- > GGGGG
+bunny,True,5,5,oater > sulci > dumpy > funky > bunny,----- > -G--- > -G--G > -GG-G > GGGGG
+burly,True,3,3,oater > cursi > burly,----Y > -GG-- > GGGGG
+burnt,True,4,4,oater > fruit > burst > burnt,--Y-Y > -YY-G > GGG-G > GGGGG
+burst,True,3,3,oater > fruit > burst,--Y-Y > -YY-G > GGGGG
+bused,True,3,3,oater > eldin > bused,---G- > Y-Y-- > GGGGG
+bushy,True,4,4,oater > sulci > husky > bushy,----- > YG--- > YGG-G > GGGGG
+butch,True,3,3,oater > itchy > butch,--G-- > -YYY- > GGGGG
+butte,True,3,3,oater > cutie > butte,--GY- > -GG-G > GGGGG
+buxom,True,4,4,oater > sonly > himbo > buxom,Y---- > -Y--- > --YYY > GGGGG
+buyer,True,4,4,oater > idler > super > buyer,---GG > ---GG > -G-GG > GGGGG
+bylaw,True,4,4,oater > slain > layup > bylaw,-Y--- > -YY-- > YYY-- > GGGGG
+cabal,True,4,4,oater > inlay > basal > cabal,-G--- > --YG- > YG-GG > GGGGG
+cabby,True,4,4,oater > inlay > cadgy > cabby,-G--- > ---YG > GG--G > GGGGG
+cabin,True,3,3,oater > inlay > cabin,-G--- > YY-Y- > GGGGG
+cable,True,3,3,oater > value > cable,-G-Y- > -GY-G > GGGGG
+cacao,True,4,4,oater > ascon > macho > cacao,YG--- > Y-GY- > -GG-G > GGGGG
+cache,True,4,4,oater > value > mange > cache,-G-Y- > -G--G > -G--G > GGGGG
+cacti,True,4,4,oater > aunty > faith > cacti,-GY-- > Y--G- > -GYG- > GGGGG
+caddy,True,4,4,oater > inlay > cadgy > caddy,-G--- > ---YG > GGG-G > GGGGG
+cadet,True,2,2,oater > cadet,-GYG- > GGGGG
+cagey,True,3,3,oater > navel > cagey,-G-G- > -G-G- > GGGGG
+cairn,True,3,3,oater > hairy > cairn,-G--Y > -GGG- > GGGGG
+camel,True,4,4,oater > navel > bagel > camel,-G-G- > -G-GG > -G-GG > GGGGG
+cameo,True,2,2,oater > cameo,YG-G- > GGGGG
+canal,True,4,4,oater > inlay > clans > canal,-G--- > -YYG- > GYYY- > GGGGG
+candy,True,3,3,oater > inlay > candy,-G--- > -Y-YG > GGGGG
+canny,True,4,4,oater > inlay > candy > canny,-G--- > -Y-YG > GGG-G > GGGGG
+canoe,True,2,2,oater > canoe,YG-Y- > GGGGG
+canon,True,3,3,oater > ascon > canon,YG--- > Y-YGG > GGGGG
+caper,True,3,3,oater > gaper > caper,-G-GG > -GGGG > GGGGG
+caput,True,4,4,oater > aunty > fault > caput,-GY-- > YY-Y- > -GY-G > GGGGG
+carat,True,3,3,oater > party > carat,-GY-Y > -GGY- > GGGGG
+cargo,True,3,3,oater > acorn > cargo,YG--Y > YYYY- > GGGGG
+carol,True,4,4,oater > acorn > cargo > carol,YG--Y > YYYY- > GGG-Y > GGGGG
+carry,True,4,4,oater > hairy > crapy > carry,-G--Y > -G-GG > GYY-G > GGGGG
+carve,True,3,3,oater > large > carve,-G-YY > -GG-G > GGGGG
+caste,True,3,3,oater > baste > caste,-GYY- > -GGGG > GGGGG
+catch,False,6,,oater > yacht > batch > latch > match > patch,-GG-- > -GYYY > -GGGG > -GGGG > -GGGG > -GGGG
+cater,True,2,2,oater > cater,-GGGG > GGGGG
+catty,True,3,3,oater > yacht > catty,-GG-- > YGY-Y > GGGGG
+caulk,True,3,3,oater > inlay > caulk,-G--- > --YY- > GGGGG
+cause,True,3,3,oater > value > cause,-G-Y- > -G-YG > GGGGG
+cavil,True,4,4,oater > inlay > basil > cavil,-G--- > Y-YY- > -G-GG > GGGGG
+cease,True,5,5,oater > dales > phase > abase > cease,-Y-Y- > -Y-YY > --GGG > --GGG > GGGGG
+cedar,True,3,3,oater > abers > cedar,-Y-YG > Y-YY- > GGGGG
+cello,True,5,5,oater > enols > boule > loche > cello,Y--Y- > Y-YG- > -Y-GY > YYY-Y > GGGGG
+chafe,True,4,4,oater > dales > caneh > chafe,-Y-Y- > -Y-Y- > GY-YY > GGGGG
+chaff,True,5,5,oater > slain > whack > champ > chaff,-Y--- > --G-- > -GGY- > GGG-- > GGGGG
+chain,True,3,3,oater > slain > chain,-Y--- > --GGG > GGGGG
+chair,True,3,3,oater > cigar > chair,-Y--G > GY-YG > GGGGG
+chalk,True,3,3,oater > slain > chalk,-Y--- > -YG-- > GGGGG
+champ,True,4,4,oater > slain > whack > champ,-Y--- > --G-- > -GGY- > GGGGG
+chant,True,3,3,oater > slant > chant,-YY-- > --GGG > GGGGG
+chaos,True,4,4,oater > monal > audio > chaos,YY--- > -Y-Y- > Y---Y > GGGGG
+chard,True,3,3,oater > cards > chard,-Y--Y > GYYY- > GGGGG
+charm,True,3,3,oater > cards > charm,-Y--Y > GYY-- > GGGGG
+chart,True,4,4,oater > airts > craft > chart,-YY-Y > Y-YY- > GYG-G > GGGGG
+chase,True,4,4,oater > dales > phase > chase,-Y-Y- > -Y-YY > -GGGG > GGGGG
+chasm,True,3,3,oater > slain > chasm,-Y--- > Y-G-- > GGGGG
+cheap,True,5,5,oater > dales > caneh > chafe > cheap,-Y-Y- > -Y-Y- > GY-YY > GGY-Y > GGGGG
+cheat,True,3,3,oater > least > cheat,-YYY- > -YY-G > GGGGG
+check,True,4,4,oater > elsin > budge > check,---Y- > Y---- > ----Y > GGGGG
+cheek,True,4,4,oater > eldin > pechs > cheek,---G- > Y---- > -YYY- > GGGGG
+cheer,True,6,6,oater > idler > super > ferny > merch > cheer,---GG > ---GG > ---GG > -YY-- > -YYYY > GGGGG
+chess,True,4,4,oater > elsin > degus > chess,---Y- > Y-Y-- > -Y--G > GGGGG
+chest,True,4,4,oater > islet > scent > chest,--YY- > -Y-YG > YYG-G > GGGGG
+chick,True,4,4,oater > sulci > winch > chick,----- > ---GY > -Y-GY > GGGGG
+chide,True,3,3,oater > elsin > chide,---Y- > Y--Y- > GGGGG
+chief,True,4,4,oater > eldin > bicep > chief,---G- > Y--Y- > -YYG- > GGGGG
+child,True,4,4,oater > sulci > linch > child,----- > --YYY > YY-YY > GGGGG
+chili,True,3,3,oater > sulci > chili,----- > --YYG > GGGGG
+chill,True,5,5,oater > sulci > linch > child > chill,----- > --YYY > YY-YY > GGGG- > GGGGG
+chime,True,4,4,oater > elsin > chide > chime,---Y- > Y--Y- > GGG-G > GGGGG
+china,True,4,4,oater > slain > aping > china,-Y--- > --YYY > Y-GG- > GGGGG
+chirp,True,3,3,oater > cursi > chirp,----Y > G-Y-Y > GGGGG
+chock,True,5,5,oater > sonly > himbo > chowk > chock,Y---- > -Y--- > Y---Y > GGG-G > GGGGG
+choir,True,3,3,oater > curio > choir,Y---G > G-YGY > GGGGG
+choke,True,4,4,oater > enols > biome > choke,Y--Y- > Y-G-- > --G-G > GGGGG
+chord,True,3,3,oater > drown > chord,Y---Y > YYG-- > GGGGG
+chore,True,3,3,oater > prose > chore,Y--YY > -YG-G > GGGGG
+chose,True,3,3,oater > enols > chose,Y--Y- > Y-G-Y > GGGGG
+chuck,True,3,3,oater > sulci > chuck,----- > -Y-G- > GGGGG
+chump,True,3,3,oater > sulci > chump,----- > -Y-Y- > GGGGG
+chunk,True,4,4,oater > sulci > chump > chunk,----- > -Y-Y- > GGG-- > GGGGG
+churn,True,4,4,oater > cursi > crumb > churn,----Y > GYY-- > GYG-- > GGGGG
+chute,True,4,4,oater > islet > thyme > chute,--YY- > ---YY > YG--G > GGGGG
+cider,True,3,3,oater > idler > cider,---GG > YY-GG > GGGGG
+cigar,True,2,2,oater > cigar,-Y--G > GGGGG
+cinch,True,6,6,oater > sulci > winch > finch > pinch > cinch,----- > ---GY > -GGGG > -GGGG > -GGGG > GGGGG
+circa,True,3,3,oater > cards > circa,-Y--Y > GYG-- > GGGGG
+civic,True,4,4,oater > sulci > mincy > civic,----- > ---YY > -G-Y- > GGGGG
+civil,True,4,4,oater > sulci > linch > civil,----- > --YYY > YG-Y- > GGGGG
+clack,True,5,5,oater > slain > flack > black > clack,-Y--- > -GG-- > -GGGG > -GGGG > GGGGG
+claim,True,3,3,oater > slain > claim,-Y--- > -GGG- > GGGGG
+clamp,True,4,4,oater > slain > flack > clamp,-Y--- > -GG-- > -GGY- > GGGGG
+clang,True,4,4,oater > slain > blank > clang,-Y--- > -GG-Y > -GGG- > GGGGG
+clank,True,4,4,oater > slain > blank > clank,-Y--- > -GG-Y > -GGGG > GGGGG
+clash,True,3,3,oater > slain > clash,-Y--- > YGG-- > GGGGG
+clasp,True,4,4,oater > slain > clash > clasp,-Y--- > YGG-- > GGGG- > GGGGG
+class,True,5,5,oater > slain > clash > clasp > class,-Y--- > YGG-- > GGGG- > GGGG- > GGGGG
+clean,True,5,5,oater > dales > gleam > bleak > clean,-Y-Y- > -YYY- > -GGG- > -GGG- > GGGGG
+clear,True,3,3,oater > abers > clear,-Y-YG > Y-GY- > GGGGG
+cleat,True,3,3,oater > least > cleat,-YYY- > YYY-G > GGGGG
+cleft,True,3,3,oater > islet > cleft,--YY- > --YYG > GGGGG
+clerk,True,4,4,oater > spire > decry > clerk,---YY > ---GY > -YYG- > GGGGG
+click,True,4,4,oater > sulci > flick > click,----- > --YGY > -GGGG > GGGGG
+cliff,True,5,5,oater > sulci > linch > climb > cliff,----- > --YYY > YY-Y- > GGG-- > GGGGG
+climb,True,4,4,oater > sulci > linch > climb,----- > --YYY > YY-Y- > GGGGG
+cling,True,4,4,oater > sulci > linch > cling,----- > --YYY > YYYY- > GGGGG
+clink,True,5,5,oater > sulci > linch > cling > clink,----- > --YYY > YYYY- > GGGG- > GGGGG
+cloak,True,3,3,oater > monal > cloak,YY--- > -Y-GY > GGGGG
+clock,True,5,5,oater > sonly > block > flock > clock,Y---- > -Y-Y- > -GGGG > -GGGG > GGGGG
+clone,True,3,3,oater > enols > clone,Y--Y- > YYGY- > GGGGG
+close,True,3,3,oater > enols > close,Y--Y- > Y-GYY > GGGGG
+cloth,True,3,3,oater > shout > cloth,Y-Y-- > -YG-Y > GGGGG
+cloud,True,4,4,oater > sonly > block > cloud,Y---- > -Y-Y- > -GGY- > GGGGG
+clout,True,3,3,oater > shout > clout,Y-Y-- > --GGG > GGGGG
+clove,True,4,4,oater > enols > globe > clove,Y--Y- > Y-GY- > -GG-G > GGGGG
+clown,True,4,4,oater > sonly > blown > clown,Y---- > -YYY- > -GGGG > GGGGG
+cluck,True,4,4,oater > sulci > pluck > cluck,----- > -YYG- > -GGGG > GGGGG
+clued,True,3,3,oater > eldin > clued,---G- > YGY-- > GGGGG
+clump,True,3,3,oater > sulci > clump,----- > -YYY- > GGGGG
+clung,True,4,4,oater > sulci > clump > clung,----- > -YYY- > GGG-- > GGGGG
+coach,True,4,4,oater > monal > capos > coach,YY--- > -G-Y- > GY-Y- > GGGGG
+coast,True,4,4,oater > bloat > ascot > coast,YYY-- > --YYG > YYYYG > GGGGG
+cobra,True,3,3,oater > acorn > cobra,YY--Y > YYYG- > GGGGG
+cocoa,True,4,4,oater > monal > capos > cocoa,YY--- > -G-Y- > GY-G- > GGGGG
+colon,True,4,4,oater > sonly > login > colon,Y---- > -GYY- > YG--G > GGGGG
+color,True,3,3,oater > curio > color,Y---G > G-Y-Y > GGGGG
+comet,True,2,2,oater > comet,Y-YG- > GGGGG
+comfy,True,5,5,oater > sonly > howdy > boyfs > comfy,Y---- > -G--G > -G--G > -GYG- > GGGGG
+comic,True,4,4,oater > sonly > cough > comic,Y---- > -G--- > GG--- > GGGGG
+comma,True,4,4,oater > monal > dogma > comma,YY--- > YG-Y- > -G-GG > GGGGG
+conch,True,4,4,oater > sonly > chino > conch,Y---- > -GG-- > GY-YY > GGGGG
+condo,True,4,4,oater > sonly > chino > condo,Y---- > -GG-- > G--YG > GGGGG
+conic,True,4,4,oater > sonly > chino > conic,Y---- > -GG-- > G-YYY > GGGGG
+copse,True,3,3,oater > enols > copse,Y--Y- > Y-Y-Y > GGGGG
+coral,True,3,3,oater > acorn > coral,YY--Y > YYYY- > GGGGG
+corer,False,6,,oater > vower > poser > goner > boxer > foyer,Y--GG > -G-GG > -G-GG > -G-GG > -G-GG > -G-GG
+corny,True,4,4,oater > drown > horny > corny,Y---Y > -YY-Y > -GGGG > GGGGG
+couch,True,4,4,oater > sonly > cough > couch,Y---- > -G--- > GGG-G > GGGGG
+cough,True,3,3,oater > sonly > cough,Y---- > -G--- > GGGGG
+could,True,3,3,oater > sonly > could,Y---- > -G-G- > GGGGG
+count,True,4,4,oater > shout > mount > count,Y-Y-- > --YYG > -GGGG > GGGGG
+coupe,True,4,4,oater > enols > cogue > coupe,Y--Y- > Y-Y-- > GG-YG > GGGGG
+court,True,3,3,oater > short > court,Y-Y-Y > --YGG > GGGGG
+coven,True,3,3,oater > novel > coven,Y--G- > YGGG- > GGGGG
+cover,True,3,3,oater > vower > cover,Y--GG > YG-GG > GGGGG
+covet,True,3,3,oater > comet > covet,Y-YG- > GG-GG > GGGGG
+covey,True,3,3,oater > novel > covey,Y--G- > -GGG- > GGGGG
+cower,True,3,3,oater > vower > cower,Y--GG > -GGGG > GGGGG
+coyly,True,5,5,oater > sonly > godly > jowly > coyly,Y---- > -G-GG > -G-GG > -G-GG > GGGGG
+crack,True,5,5,oater > cards > charm > crank > crack,-Y--Y > GYY-- > G-GY- > GGG-G > GGGGG
+craft,True,3,3,oater > airts > craft,-YY-Y > Y-YY- > GGGGG
+cramp,True,4,4,oater > cards > charm > cramp,-Y--Y > GYY-- > G-GYY > GGGGG
+crane,True,3,3,oater > carle > crane,-Y-YY > GYY-G > GGGGG
+crank,True,4,4,oater > cards > charm > crank,-Y--Y > GYY-- > G-GY- > GGGGG
+crash,True,3,3,oater > cards > crash,-Y--Y > GYY-Y > GGGGG
+crass,True,3,3,oater > cards > crass,-Y--Y > GYY-G > GGGGG
+crate,True,2,2,oater > crate,-YYYY > GGGGG
+crave,True,4,4,oater > carle > crane > crave,-Y-YY > GYY-G > GGG-G > GGGGG
+crawl,True,5,5,oater > cards > charm > crank > crawl,-Y--Y > GYY-- > G-GY- > GGG-- > GGGGG
+craze,True,5,5,oater > carle > crane > crave > craze,-Y-YY > GYY-G > GGG-G > GGG-G > GGGGG
+crazy,True,6,6,oater > cards > charm > crank > crawl > crazy,-Y--Y > GYY-- > G-GY- > GGG-- > GGG-- > GGGGG
+creak,True,3,3,oater > carle > creak,-Y-YY > GYY-Y > GGGGG
+cream,True,4,4,oater > carle > creak > cream,-Y-YY > GYY-Y > GGGG- > GGGGG
+credo,True,3,3,oater > prose > credo,Y--YY > -GY-Y > GGGGG
+creed,True,4,4,oater > pried > breed > creed,---GY > -G-GG > -GGGG > GGGGG
+creek,True,4,4,oater > pried > cruel > creek,---GY > -G-G- > GG-G- > GGGGG
+creep,True,3,3,oater > pried > creep,---GY > YG-G- > GGGGG
+creme,True,4,4,oater > spire > curve > creme,---YY > ---YG > G-Y-G > GGGGG
+crepe,True,4,4,oater > spire > prude > crepe,---YY > -Y-YG > YG--G > GGGGG
+crept,True,3,3,oater > trice > crept,--YYY > YG-YY > GGGGG
+cress,True,5,5,oater > spire > fresh > creds > cress,---YY > Y--YY > -GGG- > GGG-G > GGGGG
+crest,True,4,4,oater > trice > crept > crest,--YYY > YG-YY > GGG-G > GGGGG
+crick,True,4,4,oater > cursi > chirp > crick,----Y > G-Y-Y > G-GY- > GGGGG
+cried,True,3,3,oater > pried > cried,---GY > -GGGG > GGGGG
+crier,True,5,5,oater > idler > epris > finer > crier,---GG > Y--GG > Y-YY- > -Y-GG > GGGGG
+crime,True,4,4,oater > spire > bride > crime,---YY > --GYG > -GG-G > GGGGG
+crimp,True,4,4,oater > cursi > chirp > crimp,----Y > G-Y-Y > G-GYG > GGGGG
+crisp,True,3,3,oater > cursi > crisp,----Y > G-YGY > GGGGG
+croak,True,3,3,oater > acorn > croak,YY--Y > YYGY- > GGGGG
+crock,True,5,5,oater > drown > brock > frock > crock,Y---Y > -GG-- > -GGGG > -GGGG > GGGGG
+crone,True,4,4,oater > prose > drone > crone,Y--YY > -GG-G > -GGGG > GGGGG
+crony,True,3,3,oater > drown > crony,Y---Y > -GG-Y > GGGGG
+crook,True,4,4,oater > drown > brock > crook,Y---Y > -GG-- > -GGYG > GGGGG
+cross,True,5,5,oater > drown > brock > croup > cross,Y---Y > -GG-- > -GGY- > GGG-- > GGGGG
+croup,True,4,4,oater > drown > brock > croup,Y---Y > -GG-- > -GGY- > GGGGG
+crowd,True,3,3,oater > drown > crowd,Y---Y > YGGG- > GGGGG
+crown,True,4,4,oater > drown > brown > crown,Y---Y > -GGGG > -GGGG > GGGGG
+crude,True,4,4,oater > spire > curve > crude,---YY > ---YG > GYY-G > GGGGG
+cruel,True,3,3,oater > pried > cruel,---GY > -G-G- > GGGGG
+crumb,True,3,3,oater > cursi > crumb,----Y > GYY-- > GGGGG
+crump,True,4,4,oater > cursi > crumb > crump,----Y > GYY-- > GGGG- > GGGGG
+crush,True,3,3,oater > cursi > crush,----Y > GYYG- > GGGGG
+crust,True,4,4,oater > fruit > runts > crust,--Y-Y > -GG-G > YY-YY > GGGGG
+crypt,True,3,3,oater > fruit > crypt,--Y-Y > -G--G > GGGGG
+cubic,True,4,4,oater > sulci > pubic > cubic,----- > -G-YY > -GGGG > GGGGG
+cumin,True,4,4,oater > sulci > pubic > cumin,----- > -G-YY > -G-GY > GGGGG
+curio,True,4,4,oater > drown > mucor > curio,Y---Y > -YY-- > -GYYY > GGGGG
+curly,True,3,3,oater > cursi > curly,----Y > GGG-- > GGGGG
+curry,True,5,5,oater > cursi > curly > curvy > curry,----Y > GGG-- > GGG-G > GGG-G > GGGGG
+curse,True,3,3,oater > spire > curse,---YY > Y--YG > GGGGG
+curve,True,3,3,oater > spire > curve,---YY > ---YG > GGGGG
+curvy,True,4,4,oater > cursi > curly > curvy,----Y > GGG-- > GGG-G > GGGGG
+cutie,True,2,2,oater > cutie,--GY- > GGGGG
+cyber,True,5,5,oater > idler > super > ferny > cyber,---GG > ---GG > ---GG > -YY-Y > GGGGG
+cycle,True,4,4,oater > elsin > belch > cycle,---Y- > YY--- > -YYY- > GGGGG
+cynic,True,4,4,oater > sulci > mincy > cynic,----- > ---YY > -YGYY > GGGGG
+daddy,True,5,5,oater > inlay > cadgy > paddy > daddy,-G--- > ---YG > -GG-G > -GGGG > GGGGG
+daily,True,3,3,oater > inlay > daily,-G--- > Y-YYG > GGGGG
+dairy,True,3,3,oater > hairy > dairy,-G--Y > -GGGG > GGGGG
+daisy,True,3,3,oater > inlay > daisy,-G--- > Y--YG > GGGGG
+dally,True,5,5,oater > inlay > palsy > balmy > dally,-G--- > --GYG > -GG-G > -GG-G > GGGGG
+dance,True,4,4,oater > value > mange > dance,-G-Y- > -G--G > -GG-G > GGGGG
+dandy,True,6,6,oater > inlay > candy > handy > sandy > dandy,-G--- > -Y-YG > -GGGG > -GGGG > -GGGG > GGGGG
+datum,True,4,4,oater > yacht > lants > datum,-GG-- > -G--Y > -G-Y- > GGGGG
+daunt,True,3,3,oater > aunty > daunt,-GY-- > YYYY- > GGGGG
+dealt,True,3,3,oater > least > dealt,-YYY- > YGG-G > GGGGG
+death,True,3,3,oater > least > death,-YYY- > -GG-Y > GGGGG
+debar,True,3,3,oater > abers > debar,-Y-YG > YYYY- > GGGGG
+debit,True,3,3,oater > islet > debit,--YY- > Y--YG > GGGGG
+debug,True,4,4,oater > elsin > budge > debug,---Y- > Y---- > YYYYY > GGGGG
+debut,True,3,3,oater > islet > debut,--YY- > ---YG > GGGGG
+decal,True,3,3,oater > dales > decal,-Y-Y- > GYYY- > GGGGG
+decay,True,3,3,oater > dales > decay,-Y-Y- > GY-Y- > GGGGG
+decor,True,2,2,oater > decor,Y--YG > GGGGG
+decoy,True,4,4,oater > enols > cogue > decoy,Y--Y- > Y-Y-- > YY--Y > GGGGG
+decry,True,3,3,oater > spire > decry,---YY > ---GY > GGGGG
+defer,True,4,4,oater > idler > under > defer,---GG > -Y-GG > --YGG > GGGGG
+deign,True,3,3,oater > elsin > deign,---Y- > Y--YG > GGGGG
+deity,True,4,4,oater > islet > twice > deity,--YY- > Y--YY > Y-G-Y > GGGGG
+delay,True,3,3,oater > dales > delay,-Y-Y- > GYGY- > GGGGG
+delta,True,3,3,oater > least > delta,-YYY- > YGY-Y > GGGGG
+delve,True,4,4,oater > elsin > belch > delve,---Y- > YY--- > -GG-- > GGGGG
+demon,True,3,3,oater > enols > demon,Y--Y- > YYY-- > GGGGG
+demur,True,2,2,oater > demur,---YG > GGGGG
+denim,True,3,3,oater > elsin > denim,---Y- > Y--GY > GGGGG
+dense,True,4,4,oater > elsin > spend > dense,---Y- > Y-Y-Y > Y-YYY > GGGGG
+depot,True,3,3,oater > pesto > depot,Y-YY- > YG-YY > GGGGG
+depth,True,4,4,oater > islet > thyme > depth,--YY- > ---YY > YY--Y > GGGGG
+derby,True,4,4,oater > spire > nerdy > derby,---YY > ---YY > -GGYG > GGGGG
+deter,True,4,4,oater > inter > drest > deter,--GGG > --GGG > GYY-Y > GGGGG
+detox,True,2,2,oater > detox,Y-GY- > GGGGG
+deuce,True,4,4,oater > elsin > budge > deuce,---Y- > Y---- > -YY-G > GGGGG
+devil,True,3,3,oater > elsin > devil,---Y- > YY-G- > GGGGG
+diary,True,4,4,oater > cards > drawn > diary,-Y--Y > -YYY- > GYG-- > GGGGG
+dicey,True,4,4,oater > eldin > shied > dicey,---G- > Y-YY- > --YGY > GGGGG
+digit,True,4,4,oater > inust > light > digit,--Y-- > Y---G > -GG-G > GGGGG
+dilly,True,5,5,oater > sulci > filmy > billy > dilly,----- > --G-Y > -GG-G > -GGGG > GGGGG
+dimly,True,4,4,oater > sulci > lindy > dimly,----- > --Y-Y > YG-YG > GGGGG
+diner,True,4,4,oater > idler > cider > diner,---GG > YY-GG > -GYGG > GGGGG
+dingo,True,4,4,oater > sonly > bingo > dingo,Y---- > -YG-- > -GGGG > GGGGG
+dingy,True,3,3,oater > sulci > dingy,----- > ----Y > GGGGG
+diode,True,4,4,oater > enols > biome > diode,Y--Y- > Y-G-- > -GG-G > GGGGG
+dirge,True,3,3,oater > spire > dirge,---YY > --YYG > GGGGG
+dirty,True,4,4,oater > fruit > third > dirty,--Y-Y > -Y-YY > Y-YYY > GGGGG
+disco,True,3,3,oater > sonly > disco,Y---- > YY--- > GGGGG
+ditch,True,3,3,oater > itchy > ditch,--G-- > YYYY- > GGGGG
+ditto,True,3,3,oater > botch > ditto,Y-G-- > -YG-- > GGGGG
+ditty,True,4,4,oater > itchy > bitty > ditty,--G-- > YY--G > -GGGG > GGGGG
+diver,True,5,5,oater > idler > cider > diner > diver,---GG > YY-GG > -GYGG > GG-GG > GGGGG
+dizzy,True,4,4,oater > sulci > dingy > dizzy,----- > ----Y > GG--G > GGGGG
+dodge,True,4,4,oater > enols > cogue > dodge,Y--Y- > Y-Y-- > -GY-G > GGGGG
+dodgy,True,4,4,oater > sonly > howdy > dodgy,Y---- > -G--G > -G-YG > GGGGG
+dogma,True,3,3,oater > monal > dogma,YY--- > YG-Y- > GGGGG
+doing,True,4,4,oater > sonly > ungod > doing,Y---- > -GY-- > -YYYY > GGGGG
+dolly,True,4,4,oater > sonly > godly > dolly,Y---- > -G-GG > -GYGG > GGGGG
+donor,True,4,4,oater > curio > frond > donor,Y---G > --Y-Y > -YYYY > GGGGG
+donut,True,3,3,oater > shout > donut,Y-Y-- > --YGG > GGGGG
+dopey,True,3,3,oater > novel > dopey,Y--G- > -G-G- > GGGGG
+doubt,True,4,4,oater > shout > mount > doubt,Y-Y-- > --YYG > -GG-G > GGGGG
+dough,True,5,5,oater > sonly > cough > bough > dough,Y---- > -G--- > -GGGG > -GGGG > GGGGG
+dowdy,True,4,4,oater > sonly > howdy > dowdy,Y---- > -G--G > -GGGG > GGGGG
+dowel,True,3,3,oater > novel > dowel,Y--G- > -G-GG > GGGGG
+downy,True,3,3,oater > sonly > downy,Y---- > -GY-G > GGGGG
+dowry,True,3,3,oater > drown > dowry,Y---Y > GYYY- > GGGGG
+dozen,True,4,4,oater > novel > money > dozen,Y--G- > YG-G- > -GYG- > GGGGG
+draft,True,4,4,oater > airts > craft > draft,-YY-Y > Y-YY- > -GGGG > GGGGG
+drain,True,4,4,oater > cards > drawn > drain,-Y--Y > -YYY- > GGG-G > GGGGG
+drake,True,5,5,oater > carle > agers > brake > drake,-Y-YY > -YY-G > Y-YY- > -GGGG > GGGGG
+drama,True,4,4,oater > cards > drawn > drama,-Y--Y > -YYY- > GGG-- > GGGGG
+drank,True,4,4,oater > cards > drawn > drank,-Y--Y > -YYY- > GGG-Y > GGGGG
+drape,True,5,5,oater > carle > agers > brake > drape,-Y-YY > -YY-G > Y-YY- > -GG-G > GGGGG
+drawl,True,4,4,oater > cards > drawn > drawl,-Y--Y > -YYY- > GGGG- > GGGGG
+drawn,True,3,3,oater > cards > drawn,-Y--Y > -YYY- > GGGGG
+dread,True,4,4,oater > carle > beard > dread,-Y-YY > -YY-Y > -YYYG > GGGGG
+dream,True,4,4,oater > carle > beard > dream,-Y-YY > -YY-Y > -YYYY > GGGGG
+dress,True,5,5,oater > spire > fresh > creds > dress,---YY > Y--YY > -GGG- > -GGYG > GGGGG
+dried,True,5,5,oater > pried > cried > fried > dried,---GY > -GGGG > -GGGG > -GGGG > GGGGG
+drier,True,4,4,oater > idler > cider > drier,---GG > YY-GG > -YYGG > GGGGG
+drift,True,3,3,oater > fruit > drift,--Y-Y > YG-YG > GGGGG
+drill,True,4,4,oater > cursi > grind > drill,----Y > --Y-Y > -GG-Y > GGGGG
+drink,True,4,4,oater > cursi > grind > drink,----Y > --Y-Y > -GGGY > GGGGG
+drive,True,4,4,oater > spire > bride > drive,---YY > --GYG > -GGYG > GGGGG
+droit,True,4,4,oater > short > grout > droit,Y-Y-Y > --GYG > -GG-G > GGGGG
+droll,True,4,4,oater > drown > lords > droll,Y---Y > GGG-- > YYYY- > GGGGG
+drone,True,3,3,oater > prose > drone,Y--YY > -GG-G > GGGGG
+drool,True,5,5,oater > drown > lords > droll > drool,Y---Y > GGG-- > YYYY- > GGG-G > GGGGG
+droop,True,4,4,oater > drown > lords > droop,Y---Y > GGG-- > -YYY- > GGGGG
+dross,True,4,4,oater > drown > lords > dross,Y---Y > GGG-- > -YYYG > GGGGG
+drove,True,4,4,oater > prose > drone > drove,Y--YY > -GG-G > GGG-G > GGGGG
+drown,True,2,2,oater > drown,Y---Y > GGGGG
+druid,True,3,3,oater > cursi > druid,----Y > -YY-Y > GGGGG
+drunk,True,4,4,oater > cursi > wrung > drunk,----Y > -YY-- > -GGG- > GGGGG
+dryer,True,5,5,oater > idler > under > defer > dryer,---GG > -Y-GG > --YGG > G--GG > GGGGG
+dryly,True,3,3,oater > cursi > dryly,----Y > --Y-- > GGGGG
+duchy,True,3,3,oater > sulci > duchy,----- > -G-Y- > GGGGG
+dully,True,5,5,oater > sulci > bulky > duply > dully,----- > -GG-- > -GG-G > GG-GG > GGGGG
+dummy,True,4,4,oater > sulci > dumpy > dummy,----- > -G--- > GGG-G > GGGGG
+dumpy,True,3,3,oater > sulci > dumpy,----- > -G--- > GGGGG
+dunce,True,3,3,oater > elsin > dunce,---Y- > Y---Y > GGGGG
+dusky,True,4,4,oater > sulci > husky > dusky,----- > YG--- > -GGGG > GGGGG
+dusty,True,3,3,oater > inust > dusty,--Y-- > --YYY > GGGGG
+dutch,True,4,4,oater > itchy > butch > dutch,--G-- > -YYY- > -GGGG > GGGGG
+duvet,True,4,4,oater > islet > unmet > duvet,--YG- > ---GG > Y--GG > GGGGG
+dwarf,True,4,4,oater > cards > drawn > dwarf,-Y--Y > -YYY- > GYGY- > GGGGG
+dwell,True,4,4,oater > elsin > belch > dwell,---Y- > YY--- > -YY-- > GGGGG
+dwelt,True,4,4,oater > islet > cleft > dwelt,--YY- > --YYG > -YG-G > GGGGG
+dying,True,4,4,oater > sulci > dingy > dying,----- > ----Y > GYYYY > GGGGG
+eager,True,5,5,oater > gaper > lager > wager > eager,-G-GG > YG-GG > -GGGG > -GGGG > GGGGG
+eagle,True,6,6,oater > value > cable > maple > galed > eagle,-G-Y- > -GY-G > -G-GG > -G-GG > YGYY- > GGGGG
+early,True,3,3,oater > large > early,-G-YY > YGG-Y > GGGGG
+earth,True,2,2,oater > earth,-GYYY > GGGGG
+easel,False,6,,oater > navel > bagel > camel > hazel > lapse,-G-G- > -G-GG > -G-GG > -G-GG > -G-GG > YG-YY
+eaten,True,3,3,oater > matey > eaten,-GGG- > -GGG- > GGGGG
+eater,True,6,6,oater > cater > hater > later > water > eater,-GGGG > -GGGG > -GGGG > -GGGG > -GGGG > GGGGG
+ebony,True,3,3,oater > enols > ebony,Y--Y- > GYG-- > GGGGG
+eclat,True,4,4,oater > least > cleat > eclat,-YYY- > YYY-G > YYYGG > GGGGG
+edict,True,4,4,oater > islet > debit > edict,--YY- > Y--YG > YY-YG > GGGGG
+edify,True,3,3,oater > elsin > edify,---Y- > G--Y- > GGGGG
+eerie,True,4,4,oater > spire > dirge > eerie,---YY > --YYG > -YG-G > GGGGG
+egret,True,3,3,oater > ither > egret,--YGY > -Y-GY > GGGGG
+eight,True,4,4,oater > islet > debit > eight,--YY- > Y--YG > -Y-YG > GGGGG
+eject,True,5,5,oater > islet > debut > fecht > eject,--YY- > ---YG > -Y--G > -YY-G > GGGGG
+eking,True,3,3,oater > elsin > eking,---Y- > G--YY > GGGGG
+elate,True,4,4,oater > least > plate > elate,-YYY- > YYG-Y > -GGGG > GGGGG
+elbow,True,3,3,oater > enols > elbow,Y--Y- > G-YY- > GGGGG
+elder,True,3,3,oater > idler > elder,---GG > -YYGG > GGGGG
+elect,True,4,4,oater > islet > cleft > elect,--YY- > --YYG > YGG-G > GGGGG
+elegy,True,4,4,oater > elsin > glued > elegy,---Y- > GG--- > YG-Y- > GGGGG
+elfin,True,3,3,oater > elsin > elfin,---Y- > GG-GG > GGGGG
+elide,True,3,3,oater > elsin > elide,---Y- > GG-Y- > GGGGG
+elite,True,4,4,oater > islet > utile > elite,--YY- > Y-YYY > -YGYG > GGGGG
+elope,True,3,3,oater > enols > elope,Y--Y- > G-GY- > GGGGG
+elude,True,4,4,oater > elsin > glued > elude,---Y- > GG--- > -GGYY > GGGGG
+email,True,5,5,oater > dales > gleam > amble > email,-Y-Y- > -YYY- > -YYYY > YG-YY > GGGGG
+embed,True,3,3,oater > eldin > embed,---G- > G-Y-- > GGGGG
+ember,True,6,6,oater > idler > super > ferny > merch > ember,---GG > ---GG > ---GG > -YY-- > YYY-- > GGGGG
+emcee,True,3,3,oater > eldin > emcee,---G- > G---- > GGGGG
+empty,True,4,4,oater > islet > thyme > empty,--YY- > ---YY > Y-YYY > GGGGG
+enact,True,3,3,oater > least > enact,-YYY- > -YG-G > GGGGG
+endow,True,4,4,oater > enols > enjoy > endow,Y--Y- > GGY-- > GG-G- > GGGGG
+enema,True,5,5,oater > dales > caneh > anime > enema,-Y-Y- > -Y-Y- > -YYY- > YG-GY > GGGGG
+enemy,True,3,3,oater > elsin > enemy,---Y- > G---Y > GGGGG
+enjoy,True,3,3,oater > enols > enjoy,Y--Y- > GGY-- > GGGGG
+ennui,True,4,4,oater > elsin > eking > ennui,---Y- > G--YY > G-YY- > GGGGG
+ensue,True,3,3,oater > elsin > ensue,---Y- > G-G-Y > GGGGG
+enter,True,3,3,oater > inter > enter,--GGG > -GGGG > GGGGG
+entry,True,2,2,oater > entry,--GYY > GGGGG
+envoy,True,4,4,oater > enols > enjoy > envoy,Y--Y- > GGY-- > GG-GG > GGGGG
+epoch,True,3,3,oater > enols > epoch,Y--Y- > G-G-- > GGGGG
+epoxy,True,4,4,oater > enols > epoch > epoxy,Y--Y- > G-G-- > GGG-- > GGGGG
+equal,True,4,4,oater > dales > gleam > equal,-Y-Y- > -YYY- > -YYG- > GGGGG
+equip,True,3,3,oater > elsin > equip,---Y- > G--G- > GGGGG
+erase,True,4,4,oater > carle > agers > erase,-Y-YY > -YY-G > Y-YYY > GGGGG
+erect,True,3,3,oater > trice > erect,--YYY > YG-GY > GGGGG
+erode,True,4,4,oater > prose > drone > erode,Y--YY > -GG-G > YGG-G > GGGGG
+error,True,3,3,oater > decor > error,Y--YG > -Y-GG > GGGGG
+erupt,True,3,3,oater > trice > erupt,--YYY > YG--Y > GGGGG
+essay,True,5,5,oater > dales > phase > sneak > essay,-Y-Y- > -Y-YY > --YYY > Y-YG- > GGGGG
+ester,True,4,4,oater > inter > drest > ester,--GGG > --GGG > -YYYY > GGGGG
+ether,True,4,4,oater > urite > tehrs > ether,--YGG > -Y-YY > YYGY- > GGGGG
+ethic,True,4,4,oater > islet > twice > ethic,--YY- > Y--YY > Y-YYY > GGGGG
+ethos,True,3,3,oater > pesto > ethos,Y-YY- > -YYYY > GGGGG
+etude,True,4,4,oater > islet > thyme > etude,--YY- > ---YY > Y---G > GGGGG
+evade,True,4,4,oater > dales > abide > evade,-Y-Y- > YY-Y- > Y--GG > GGGGG
+event,True,5,5,oater > islet > debut > fecht > event,--YY- > ---YG > -Y--G > -Y--G > GGGGG
+every,True,5,5,oater > spire > decry > query > every,---YY > ---GY > -Y-GG > --GGG > GGGGG
+evict,True,5,5,oater > islet > debit > eight > evict,--YY- > Y--YG > -Y-YG > GY--G > GGGGG
+evoke,True,4,4,oater > enols > epoch > evoke,Y--Y- > G-G-- > G-G-- > GGGGG
+exact,True,4,4,oater > least > enact > exact,-YYY- > -YG-G > G-GGG > GGGGG
+exalt,True,3,3,oater > least > exalt,-YYY- > YYG-G > GGGGG
+excel,True,3,3,oater > eldin > excel,---G- > GY--- > GGGGG
+exert,True,5,5,oater > trice > berth > stern > exert,--YYY > YY--Y > -YYY- > -YGG- > GGGGG
+exile,True,3,3,oater > elsin > exile,---Y- > GY-Y- > GGGGG
+exist,True,3,3,oater > islet > exist,--YY- > YY-YG > GGGGG
+expel,True,4,4,oater > eldin > excel > expel,---G- > GY--- > GG-GG > GGGGG
+extol,True,3,3,oater > detox > extol,Y-GY- > -YGGY > GGGGG
+extra,True,2,2,oater > extra,-YGYY > GGGGG
+exult,True,4,4,oater > islet > cleft > exult,--YY- > --YYG > -YY-G > GGGGG
+eying,True,4,4,oater > elsin > eking > eying,---Y- > G--YY > G-GGG > GGGGG
+fable,True,4,4,oater > value > cable > fable,-G-Y- > -GY-G > -GGGG > GGGGG
+facet,True,3,3,oater > cadet > facet,-GYG- > YG-GG > GGGGG
+faint,True,3,3,oater > aunty > faint,-GY-- > Y-YY- > GGGGG
+fairy,True,4,4,oater > hairy > dairy > fairy,-G--Y > -GGGG > -GGGG > GGGGG
+faith,True,3,3,oater > aunty > faith,-GY-- > Y--G- > GGGGG
+false,True,3,3,oater > value > false,-G-Y- > -GG-G > GGGGG
+fancy,True,4,4,oater > inlay > candy > fancy,-G--- > -Y-YG > YGG-G > GGGGG
+fanny,True,6,6,oater > inlay > candy > mangy > pansy > fanny,-G--- > -Y-YG > -GG-G > -GG-G > -GG-G > GGGGG
+farce,True,4,4,oater > large > carve > farce,-G-YY > -GG-G > YGG-G > GGGGG
+fatal,True,4,4,oater > yacht > lants > fatal,-GG-- > -G--Y > YG-Y- > GGGGG
+fatty,True,5,5,oater > yacht > patsy > batty > fatty,-GG-- > YG--Y > -GG-G > -GGGG > GGGGG
+fault,True,3,3,oater > aunty > fault,-GY-- > YY-Y- > GGGGG
+fauna,True,4,4,oater > inlay > fanum > fauna,-G--- > -Y-Y- > GGYY- > GGGGG
+favor,True,3,3,oater > valor > favor,YG--G > YG-GG > GGGGG
+feast,True,4,4,oater > least > beast > feast,-YYY- > -GGGG > -GGGG > GGGGG
+fecal,True,5,5,oater > dales > gleam > equal > fecal,-Y-Y- > -YYY- > -YYG- > Y--GG > GGGGG
+feign,True,4,4,oater > elsin > deign > feign,---Y- > Y--YG > -GGGG > GGGGG
+fella,True,3,3,oater > dales > fella,-Y-Y- > -YGY- > GGGGG
+felon,True,4,4,oater > enols > lemon > felon,Y--Y- > YYYY- > YG-GG > GGGGG
+femme,True,4,4,oater > elsin > budge > femme,---Y- > Y---- > ----G > GGGGG
+femur,True,3,3,oater > demur > femur,---YG > -GGGG > GGGGG
+fence,True,4,4,oater > elsin > dunce > fence,---Y- > Y---Y > --GGG > GGGGG
+feral,True,3,3,oater > carle > feral,-Y-YY > -YGYY > GGGGG
+ferry,True,5,5,oater > spire > decry > beryl > ferry,---YY > ---GY > -G-GG > -GGY- > GGGGG
+fetal,True,2,2,oater > fetal,-YGY- > GGGGG
+fetch,True,3,3,oater > cutie > fetch,--GY- > Y-G-Y > GGGGG
+fetid,True,3,3,oater > cutie > fetid,--GY- > --GGY > GGGGG
+fetus,True,3,3,oater > cutie > fetus,--GY- > -YG-Y > GGGGG
+fever,True,5,5,oater > idler > super > ferny > fever,---GG > ---GG > ---GG > GGY-- > GGGGG
+fewer,True,6,6,oater > idler > super > ferny > fever > fewer,---GG > ---GG > ---GG > GGY-- > GG-GG > GGGGG
+fiber,True,5,5,oater > idler > epris > finer > fiber,---GG > Y--GG > Y-YY- > GG-GG > GGGGG
+fibre,True,3,3,oater > spire > fibre,---YY > --YGG > GGGGG
+ficus,True,3,3,oater > sulci > ficus,----- > YY-YY > GGGGG
+field,True,4,4,oater > elsin > gelid > field,---Y- > YY-Y- > -YYYG > GGGGG
+fiend,True,4,4,oater > elsin > hinge > fiend,---Y- > Y--YY > -GY-Y > GGGGG
+fiery,True,3,3,oater > spire > fiery,---YY > --YGY > GGGGG
+fifth,True,4,4,oater > inust > filth > fifth,--Y-- > Y---Y > GG-GG > GGGGG
+fifty,True,4,4,oater > inust > filth > fifty,--Y-- > Y---Y > GG-G- > GGGGG
+fight,True,4,4,oater > inust > light > fight,--Y-- > Y---G > -GGGG > GGGGG
+filer,True,3,3,oater > idler > filer,---GG > Y-GGG > GGGGG
+filet,True,3,3,oater > islet > filet,--YG- > Y-GGG > GGGGG
+filly,True,4,4,oater > sulci > filmy > filly,----- > --G-Y > GGG-G > GGGGG
+filmy,True,3,3,oater > sulci > filmy,----- > --G-Y > GGGGG
+filth,True,3,3,oater > inust > filth,--Y-- > Y---Y > GGGGG
+final,True,3,3,oater > slain > final,-Y--- > -YYYY > GGGGG
+finch,True,4,4,oater > sulci > winch > finch,----- > ---GY > -GGGG > GGGGG
+finer,True,4,4,oater > idler > epris > finer,---GG > Y--GG > Y-YY- > GGGGG
+first,True,3,3,oater > fruit > first,--Y-Y > GY-YG > GGGGG
+fishy,True,4,4,oater > sulci > wispy > fishy,----- > Y---Y > -GG-G > GGGGG
+fixer,True,6,6,oater > idler > epris > finer > fiber > fixer,---GG > Y--GG > Y-YY- > GG-GG > GG-GG > GGGGG
+fizzy,True,5,5,oater > sulci > dingy > wimpy > fizzy,----- > ----Y > -G--G > -G--G > GGGGG
+fjord,True,4,4,oater > drown > chord > fjord,Y---Y > YYG-- > --GGG > GGGGG
+flack,True,3,3,oater > slain > flack,-Y--- > -GG-- > GGGGG
+flail,True,5,5,oater > slain > claim > plaid > flail,-Y--- > -GGG- > -GGG- > -GGG- > GGGGG
+flair,True,3,3,oater > cigar > flair,-Y--G > -Y-YG > GGGGG
+flake,True,5,5,oater > dales > gleam > alike > flake,-Y-Y- > -YYY- > -GYY- > YG-GG > GGGGG
+flaky,True,4,4,oater > slain > flack > flaky,-Y--- > -GG-- > GGG-Y > GGGGG
+flame,True,5,5,oater > dales > gleam > blame > flame,-Y-Y- > -YYY- > -GYYY > -GGGG > GGGGG
+flank,True,5,5,oater > slain > blank > clank > flank,-Y--- > -GG-Y > -GGGG > -GGGG > GGGGG
+flare,True,4,4,oater > carle > blare > flare,-Y-YY > -YYYG > -GGGG > GGGGG
+flash,True,4,4,oater > slain > clash > flash,-Y--- > YGG-- > -GGGG > GGGGG
+flask,True,4,4,oater > slain > clash > flask,-Y--- > YGG-- > -GGG- > GGGGG
+fleck,True,4,4,oater > elsin > fluke > fleck,---Y- > YG--- > GG-YY > GGGGG
+fleet,True,3,3,oater > islet > fleet,--YG- > --YGG > GGGGG
+flesh,True,3,3,oater > elsin > flesh,---Y- > YGY-- > GGGGG
+flick,True,3,3,oater > sulci > flick,----- > --YGY > GGGGG
+flier,True,3,3,oater > idler > flier,---GG > Y-YGG > GGGGG
+fling,True,5,5,oater > sulci > lindy > blink > fling,----- > --Y-Y > YYY-- > -GGG- > GGGGG
+flint,True,4,4,oater > inust > glint > flint,--Y-- > YY--G > -GGGG > GGGGG
+flirt,True,4,4,oater > fruit > first > flirt,--Y-Y > GY-YG > GYY-G > GGGGG
+float,True,3,3,oater > bloat > float,YYY-- > -GGGG > GGGGG
+flock,True,4,4,oater > sonly > block > flock,Y---- > -Y-Y- > -GGGG > GGGGG
+flood,True,4,4,oater > sonly > block > flood,Y---- > -Y-Y- > -GG-- > GGGGG
+floor,True,4,4,oater > curio > frond > floor,Y---G > --Y-Y > GYG-- > GGGGG
+flora,True,3,3,oater > acorn > flora,YY--Y > Y-GG- > GGGGG
+floss,True,4,4,oater > sonly > flogs > floss,Y---- > YY-Y- > GGG-G > GGGGG
+flour,True,3,3,oater > curio > flour,Y---G > -YY-Y > GGGGG
+flout,True,4,4,oater > shout > clout > flout,Y-Y-- > --GGG > -GGGG > GGGGG
+flown,True,5,5,oater > sonly > blown > clown > flown,Y---- > -YYY- > -GGGG > -GGGG > GGGGG
+fluff,True,4,4,oater > sulci > flunk > fluff,----- > -YY-- > GGG-- > GGGGG
+fluid,True,3,3,oater > sulci > fluid,----- > -YY-Y > GGGGG
+fluke,True,3,3,oater > elsin > fluke,---Y- > YG--- > GGGGG
+flume,True,4,4,oater > elsin > fluke > flume,---Y- > YG--- > GGG-G > GGGGG
+flung,True,4,4,oater > sulci > flunk > flung,----- > -YY-- > GGGG- > GGGGG
+flunk,True,3,3,oater > sulci > flunk,----- > -YY-- > GGGGG
+flush,True,4,4,oater > sulci > blush > flush,----- > YYY-- > -GGGG > GGGGG
+flute,True,3,3,oater > islet > flute,--YY- > --YYY > GGGGG
+flyer,True,4,4,oater > idler > bluer > flyer,---GG > --YGG > -G-GG > GGGGG
+foamy,True,4,4,oater > monal > dogma > foamy,YY--- > YG-Y- > -G-GY > GGGGG
+focal,True,3,3,oater > monal > focal,YY--- > -G-GG > GGGGG
+focus,True,3,3,oater > sonly > focus,Y---- > YG--- > GGGGG
+foggy,True,5,5,oater > sonly > howdy > boyfs > foggy,Y---- > -G--G > -G--G > -GYY- > GGGGG
+foist,True,3,3,oater > shout > foist,Y-Y-- > Y-Y-G > GGGGG
+folio,True,4,4,oater > sonly > logic > folio,Y---- > -G-Y- > YG-G- > GGGGG
+folly,True,6,6,oater > sonly > godly > jowly > coyly > folly,Y---- > -G-GG > -G-GG > -G-GG > -G-GG > GGGGG
+foray,True,4,4,oater > acorn > royal > foray,YY--Y > Y-YY- > YGYG- > GGGGG
+force,True,4,4,oater > prose > forge > force,Y--YY > -YY-G > GGG-G > GGGGG
+forge,True,3,3,oater > prose > forge,Y--YY > -YY-G > GGGGG
+forgo,True,5,5,oater > drown > mucor > flory > forgo,Y---Y > -YY-- > ---YY > G-YY- > GGGGG
+forte,True,2,2,oater > forte,Y-YYY > GGGGG
+forth,True,3,3,oater > short > forth,Y-Y-Y > -YYYY > GGGGG
+forty,True,3,3,oater > short > forty,Y-Y-Y > --YYY > GGGGG
+forum,True,4,4,oater > drown > mucor > forum,Y---Y > -YY-- > YY-YY > GGGGG
+found,True,5,5,oater > sonly > ungod > bound > found,Y---- > -GY-- > YY-YG > -GGGG > GGGGG
+foyer,True,6,6,oater > vower > poser > goner > boxer > foyer,Y--GG > -G-GG > -G-GG > -G-GG > -G-GG > GGGGG
+frail,True,4,4,oater > cards > brain > frail,-Y--Y > -YY-- > -GGG- > GGGGG
+frame,True,6,6,oater > carle > agers > brake > drape > frame,-Y-YY > -YY-G > Y-YY- > -GG-G > -GG-G > GGGGG
+frank,True,4,4,oater > cards > brain > frank,-Y--Y > -YY-- > -GG-Y > GGGGG
+fraud,True,5,5,oater > cards > drawn > braid > fraud,-Y--Y > -YYY- > YGG-- > -GG-G > GGGGG
+freak,True,4,4,oater > carle > beard > freak,-Y-YY > -YY-Y > -YYY- > GGGGG
+freed,True,5,5,oater > pried > breed > creed > freed,---GY > -G-GG > -GGGG > -GGGG > GGGGG
+freer,True,5,5,oater > idler > super > ferny > freer,---GG > ---GG > ---GG > GYY-- > GGGGG
+fresh,True,3,3,oater > spire > fresh,---YY > Y--YY > GGGGG
+friar,True,4,4,oater > cigar > barfi > friar,-Y--G > -Y-GG > -YYYY > GGGGG
+fried,True,4,4,oater > pried > cried > fried,---GY > -GGGG > -GGGG > GGGGG
+frill,True,5,5,oater > cursi > grind > privy > frill,----Y > --Y-Y > -GG-- > -GG-- > GGGGG
+frisk,True,4,4,oater > cursi > brisk > frisk,----Y > --YGY > -GGGG > GGGGG
+fritz,True,3,3,oater > fruit > fritz,--Y-Y > GG-YY > GGGGG
+frock,True,4,4,oater > drown > brock > frock,Y---Y > -GG-- > -GGGG > GGGGG
+frond,True,3,3,oater > drown > frond,Y---Y > YGG-Y > GGGGG
+front,True,5,5,oater > short > grout > droit > front,Y-Y-Y > --GYG > -GG-G > -GG-G > GGGGG
+frost,True,3,3,oater > short > frost,Y-Y-Y > Y-GYG > GGGGG
+froth,True,4,4,oater > short > broth > froth,Y-Y-Y > -YGYY > -GGGG > GGGGG
+frown,True,5,5,oater > drown > brown > crown > frown,Y---Y > -GGGG > -GGGG > -GGGG > GGGGG
+froze,True,5,5,oater > prose > drone > broke > froze,Y--YY > -GG-G > -GG-G > -GG-G > GGGGG
+fruit,True,2,2,oater > fruit,--Y-Y > GGGGG
+fudge,True,4,4,oater > elsin > budge > fudge,---Y- > Y---- > -GGGG > GGGGG
+fugue,True,4,4,oater > elsin > budge > fugue,---Y- > Y---- > -G-YG > GGGGG
+fully,True,6,6,oater > sulci > bulky > duply > fugly > fully,----- > -GG-- > -GG-G > -G-GG > GG-GG > GGGGG
+fungi,True,3,3,oater > sulci > fungi,----- > -G--G > GGGGG
+funky,True,4,4,oater > sulci > dumpy > funky,----- > -G--- > -G--G > GGGGG
+funny,True,5,5,oater > sulci > dumpy > funky > funny,----- > -G--- > -G--G > GGG-G > GGGGG
+furor,True,3,3,oater > curio > furor,Y---G > -GG-Y > GGGGG
+furry,True,5,5,oater > cursi > burly > murky > furry,----Y > -GG-- > -GG-G > -GG-G > GGGGG
+fussy,True,4,4,oater > sulci > husky > fussy,----- > YG--- > -GG-G > GGGGG
+fuzzy,True,5,5,oater > sulci > dumpy > funky > fuzzy,----- > -G--- > -G--G > GG--G > GGGGG
+gaffe,True,4,4,oater > value > mange > gaffe,-G-Y- > -G--G > -G-YG > GGGGG
+gaily,True,4,4,oater > inlay > daily > gaily,-G--- > Y-YYG > -GGGG > GGGGG
+gamer,True,3,3,oater > gaper > gamer,-G-GG > GG-GG > GGGGG
+gamma,True,4,4,oater > inlay > gamps > gamma,-G--- > ---Y- > GGG-- > GGGGG
+gamut,True,5,5,oater > aunty > fault > caput > gamut,-GY-- > YY-Y- > -GY-G > -G-GG > GGGGG
+gassy,True,5,5,oater > inlay > cadgy > gawky > gassy,-G--- > ---YG > -G-YG > GG--G > GGGGG
+gaudy,True,4,4,oater > inlay > cadgy > gaudy,-G--- > ---YG > -GYYG > GGGGG
+gauge,True,5,5,oater > value > cause > gauze > gauge,-G-Y- > -G-YG > -GG-G > GGG-G > GGGGG
+gaunt,True,4,4,oater > aunty > daunt > gaunt,-GY-- > YYYY- > -GGGG > GGGGG
+gauze,True,4,4,oater > value > cause > gauze,-G-Y- > -G-YG > -GG-G > GGGGG
+gavel,True,3,3,oater > navel > gavel,-G-G- > -GGGG > GGGGG
+gawky,True,4,4,oater > inlay > cadgy > gawky,-G--- > ---YG > -G-YG > GGGGG
+gayer,True,4,4,oater > gaper > gamer > gayer,-G-GG > GG-GG > GG-GG > GGGGG
+gayly,True,4,4,oater > inlay > badly > gayly,-G--- > --YYG > -G-GG > GGGGG
+gazer,True,5,5,oater > gaper > gamer > gayer > gazer,-G-GG > GG-GG > GG-GG > GG-GG > GGGGG
+gecko,True,4,4,oater > enols > cogue > gecko,Y--Y- > Y-Y-- > YYY-Y > GGGGG
+geeky,True,4,4,oater > elsin > budge > geeky,---Y- > Y---- > ---YY > GGGGG
+geese,True,4,4,oater > elsin > degus > geese,---Y- > Y-Y-- > -GY-Y > GGGGG
+genie,True,4,4,oater > elsin > denim > genie,---Y- > Y--GY > -GGG- > GGGGG
+genre,True,3,3,oater > spire > genre,---YY > ---GG > GGGGG
+ghost,True,3,3,oater > shout > ghost,Y-Y-- > YGG-G > GGGGG
+ghoul,True,4,4,oater > sonly > block > ghoul,Y---- > -Y-Y- > -YG-- > GGGGG
+giant,True,4,4,oater > slant > chant > giant,-YY-- > --GGG > --GGG > GGGGG
+giddy,True,4,4,oater > sulci > dingy > giddy,----- > ----Y > YG-YG > GGGGG
+gipsy,True,4,4,oater > sulci > wispy > gipsy,----- > Y---Y > -GYYG > GGGGG
+girly,True,3,3,oater > cursi > girly,----Y > --G-Y > GGGGG
+girth,True,5,5,oater > fruit > third > birth > girth,--Y-Y > -Y-YY > YYYY- > -GGGG > GGGGG
+given,True,3,3,oater > eldin > given,---G- > Y--YG > GGGGG
+giver,True,5,5,oater > idler > epris > finer > giver,---GG > Y--GG > Y-YY- > -G-GG > GGGGG
+glade,True,5,5,oater > dales > pedal > blade > glade,-Y-Y- > YYYY- > -YYYY > -GGGG > GGGGG
+gland,True,5,5,oater > slain > blank > clang > gland,-Y--- > -GG-Y > -GGG- > -GGGY > GGGGG
+glare,True,5,5,oater > carle > blare > flare > glare,-Y-YY > -YYYG > -GGGG > -GGGG > GGGGG
+glass,True,5,5,oater > slain > clash > flask > glass,-Y--- > YGG-- > -GGG- > -GGG- > GGGGG
+glaze,True,4,4,oater > dales > gleam > glaze,-Y-Y- > -YYY- > GGYY- > GGGGG
+gleam,True,3,3,oater > dales > gleam,-Y-Y- > -YYY- > GGGGG
+glean,True,4,4,oater > dales > gleam > glean,-Y-Y- > -YYY- > GGGG- > GGGGG
+glide,True,3,3,oater > elsin > glide,---Y- > YG-Y- > GGGGG
+glint,True,3,3,oater > inust > glint,--Y-- > YY--G > GGGGG
+gloat,True,4,4,oater > bloat > float > gloat,YYY-- > -GGGG > -GGGG > GGGGG
+globe,True,3,3,oater > enols > globe,Y--Y- > Y-GY- > GGGGG
+gloom,True,5,5,oater > sonly > block > flood > gloom,Y---- > -Y-Y- > -GG-- > -GGG- > GGGGG
+glory,True,3,3,oater > drown > glory,Y---Y > -YG-- > GGGGG
+gloss,True,4,4,oater > sonly > flogs > gloss,Y---- > YY-Y- > -GGYG > GGGGG
+glove,True,4,4,oater > enols > globe > glove,Y--Y- > Y-GY- > GGG-G > GGGGG
+glyph,True,3,3,oater > sulci > glyph,----- > --Y-- > GGGGG
+gnash,True,3,3,oater > slain > gnash,-Y--- > Y-G-Y > GGGGG
+gnome,True,3,3,oater > enols > gnome,Y--Y- > YGG-- > GGGGG
+godly,True,3,3,oater > sonly > godly,Y---- > -G-GG > GGGGG
+going,True,4,4,oater > sonly > ungod > going,Y---- > -GY-- > -YYY- > GGGGG
+golem,True,3,3,oater > novel > golem,Y--G- > -G-GY > GGGGG
+golly,True,4,4,oater > sonly > godly > golly,Y---- > -G-GG > GG-GG > GGGGG
+gonad,True,3,3,oater > monal > gonad,YY--- > -GGG- > GGGGG
+goner,True,4,4,oater > vower > poser > goner,Y--GG > -G-GG > -G-GG > GGGGG
+goody,True,4,4,oater > sonly > howdy > goody,Y---- > -G--G > -G-GG > GGGGG
+gooey,True,4,4,oater > novel > dopey > gooey,Y--G- > -G-G- > -G-GG > GGGGG
+goofy,True,6,6,oater > sonly > howdy > boyfs > comfy > goofy,Y---- > -G--G > -G--G > -GYG- > -G-GG > GGGGG
+goose,True,4,4,oater > enols > chose > goose,Y--Y- > Y-G-Y > --GGG > GGGGG
+gorge,True,4,4,oater > prose > forge > gorge,Y--YY > -YY-G > -GGGG > GGGGG
+gouge,True,4,4,oater > enols > cogue > gouge,Y--Y- > Y-Y-- > -GYYG > GGGGG
+gourd,True,3,3,oater > drown > gourd,Y---Y > YYY-- > GGGGG
+grace,True,4,4,oater > carle > brace > grace,-Y-YY > YYY-G > -GGGG > GGGGG
+grade,True,4,4,oater > carle > agers > grade,-Y-YY > -YY-G > YYYY- > GGGGG
+graft,True,5,5,oater > airts > craft > draft > graft,-YY-Y > Y-YY- > -GGGG > -GGGG > GGGGG
+grail,True,5,5,oater > cards > brain > frail > grail,-Y--Y > -YY-- > -GGG- > -GGGG > GGGGG
+grain,True,4,4,oater > cards > brain > grain,-Y--Y > -YY-- > -GGGG > GGGGG
+grand,True,5,5,oater > cards > drawn > brand > grand,-Y--Y > -YYY- > YGG-Y > -GGGG > GGGGG
+grant,True,4,4,oater > airts > craft > grant,-YY-Y > Y-YY- > -GG-G > GGGGG
+grape,True,5,5,oater > carle > agers > grade > grape,-Y-YY > -YY-G > YYYY- > GGG-G > GGGGG
+graph,True,4,4,oater > cards > brain > graph,-Y--Y > -YY-- > -GG-- > GGGGG
+grasp,True,4,4,oater > cards > sharp > grasp,-Y--Y > -YY-Y > Y-GYG > GGGGG
+grass,True,4,4,oater > cards > brags > grass,-Y--Y > -YY-G > -GGYG > GGGGG
+grate,True,3,3,oater > crate > grate,-YYYY > -GGGG > GGGGG
+grave,True,6,6,oater > carle > agers > grade > grape > grave,-Y-YY > -YY-G > YYYY- > GGG-G > GGG-G > GGGGG
+gravy,True,5,5,oater > cards > brain > graph > gravy,-Y--Y > -YY-- > -GG-- > GGG-- > GGGGG
+graze,False,6,,oater > carle > agers > grade > grape > grave,-Y-YY > -YY-G > YYYY- > GGG-G > GGG-G > GGG-G
+great,True,3,3,oater > crate > great,-YYYY > -GYYY > GGGGG
+greed,True,6,6,oater > pried > breed > creed > freed > greed,---GY > -G-GG > -GGGG > -GGGG > -GGGG > GGGGG
+green,True,4,4,oater > pried > cruel > green,---GY > -G-G- > -G-G- > GGGGG
+greet,True,4,4,oater > ither > egret > greet,--YGY > -Y-GY > YYYGG > GGGGG
+grief,True,4,4,oater > pried > brief > grief,---GY > -GGG- > -GGGG > GGGGG
+grill,True,5,5,oater > cursi > grind > grimy > grill,----Y > --Y-Y > GGG-- > GGG-- > GGGGG
+grime,True,5,5,oater > spire > bride > crime > grime,---YY > --GYG > -GG-G > -GGGG > GGGGG
+grimy,True,4,4,oater > cursi > grind > grimy,----Y > --Y-Y > GGG-- > GGGGG
+grind,True,3,3,oater > cursi > grind,----Y > --Y-Y > GGGGG
+gripe,True,3,3,oater > spire > gripe,---YY > -YGYG > GGGGG
+groan,True,3,3,oater > acorn > groan,YY--Y > Y-GYG > GGGGG
+groin,True,3,3,oater > drown > groin,Y---Y > -GG-G > GGGGG
+groom,True,6,6,oater > drown > brock > group > gorms > groom,Y---Y > -GG-- > -GG-- > GGG-- > GYYY- > GGGGG
+grope,True,3,3,oater > prose > grope,Y--YY > YGG-G > GGGGG
+gross,True,6,6,oater > drown > brock > group > gorms > gross,Y---Y > -GG-- > -GG-- > GGG-- > GYY-G > GGGGG
+group,True,4,4,oater > drown > brock > group,Y---Y > -GG-- > -GG-- > GGGGG
+grout,True,3,3,oater > short > grout,Y-Y-Y > --GYG > GGGGG
+grove,True,6,6,oater > prose > drone > broke > froze > grove,Y--YY > -GG-G > -GG-G > -GG-G > -GG-G > GGGGG
+growl,True,3,3,oater > drown > growl,Y---Y > -GGG- > GGGGG
+grown,True,6,6,oater > drown > brown > crown > frown > grown,Y---Y > -GGGG > -GGGG > -GGGG > -GGGG > GGGGG
+gruel,True,4,4,oater > pried > cruel > gruel,---GY > -G-G- > -GGGG > GGGGG
+gruff,True,4,4,oater > cursi > wrung > gruff,----Y > -YY-- > -GG-Y > GGGGG
+grunt,True,5,5,oater > fruit > runts > brunt > grunt,--Y-Y > -GG-G > YYYY- > -GGGG > GGGGG
+guard,True,4,4,oater > cards > drawn > guard,-Y--Y > -YYY- > YYG-- > GGGGG
+guava,True,4,4,oater > slain > whack > guava,-Y--- > --G-- > --G-- > GGGGG
+guess,True,4,4,oater > elsin > degus > guess,---Y- > Y-Y-- > -YYYG > GGGGG
+guest,True,4,4,oater > islet > scent > guest,--YY- > -Y-YG > Y-G-G > GGGGG
+guide,True,4,4,oater > elsin > chide > guide,---Y- > Y--Y- > --GGG > GGGGG
+guild,True,4,4,oater > sulci > build > guild,----- > -GY-Y > -GGGG > GGGGG
+guile,True,4,4,oater > elsin > gelid > guile,---Y- > YY-Y- > GYYY- > GGGGG
+guilt,True,4,4,oater > inust > built > guilt,--Y-- > Y-Y-G > -GGGG > GGGGG
+guise,True,3,3,oater > elsin > guise,---Y- > Y-YY- > GGGGG
+gulch,True,3,3,oater > sulci > gulch,----- > -GGG- > GGGGG
+gully,True,6,6,oater > sulci > bulky > duply > fugly > gully,----- > -GG-- > -GG-G > -G-GG > -GYGG > GGGGG
+gumbo,True,4,4,oater > sonly > himbo > gumbo,Y---- > -Y--- > --GGG > GGGGG
+gummy,True,4,4,oater > sulci > dumpy > gummy,----- > -G--- > -GG-G > GGGGG
+guppy,True,4,4,oater > sulci > dumpy > guppy,----- > -G--- > -G-GG > GGGGG
+gusto,True,3,3,oater > shout > gusto,Y-Y-- > Y-YYY > GGGGG
+gusty,True,4,4,oater > inust > dusty > gusty,--Y-- > --YYY > -GGGG > GGGGG
+gypsy,True,3,3,oater > sulci > gypsy,----- > Y---- > GGGGG
+habit,True,3,3,oater > aunty > habit,-GY-- > Y--Y- > GGGGG
+hairy,True,2,2,oater > hairy,-G--Y > GGGGG
+halve,True,3,3,oater > value > halve,-G-Y- > YGG-G > GGGGG
+handy,True,4,4,oater > inlay > candy > handy,-G--- > -Y-YG > -GGGG > GGGGG
+happy,True,5,5,oater > inlay > cadgy > sappy > happy,-G--- > ---YG > -G--G > -GGGG > GGGGG
+hardy,True,3,3,oater > hairy > hardy,-G--Y > GG-YG > GGGGG
+harem,True,3,3,oater > ramen > harem,-G-GY > YGYG- > GGGGG
+harpy,True,4,4,oater > hairy > hardy > harpy,-G--Y > GG-YG > GGG-G > GGGGG
+harry,True,3,3,oater > hairy > harry,-G--Y > GG-GG > GGGGG
+harsh,True,3,3,oater > hairy > harsh,-G--Y > GG-Y- > GGGGG
+haste,True,4,4,oater > baste > caste > haste,-GYY- > -GGGG > -GGGG > GGGGG
+hasty,True,3,3,oater > aunty > hasty,-GY-- > Y--GG > GGGGG
+hatch,False,6,,oater > yacht > batch > latch > match > patch,-GG-- > -GYYY > -GGGG > -GGGG > -GGGG > -GGGG
+hater,True,3,3,oater > cater > hater,-GGGG > -GGGG > GGGGG
+haunt,True,5,5,oater > aunty > daunt > gaunt > haunt,-GY-- > YYYY- > -GGGG > -GGGG > GGGGG
+haute,True,3,3,oater > baste > haute,-GYY- > -G-GG > GGGGG
+haven,True,3,3,oater > navel > haven,-G-G- > YGGG- > GGGGG
+havoc,True,3,3,oater > ascon > havoc,YG--- > Y-YG- > GGGGG
+hazel,True,5,5,oater > navel > bagel > camel > hazel,-G-G- > -G-GG > -G-GG > -G-GG > GGGGG
+heady,True,4,4,oater > dales > abide > heady,-Y-Y- > YY-Y- > Y--GY > GGGGG
+heard,True,4,4,oater > carle > beard > heard,-Y-YY > -YY-Y > -GGGG > GGGGG
+heart,True,3,3,oater > crate > heart,-YYYY > -YGYY > GGGGG
+heath,True,4,4,oater > least > death > heath,-YYY- > -GG-Y > -GGGG > GGGGG
+heave,True,5,5,oater > dales > caneh > heavy > heave,-Y-Y- > -Y-Y- > -Y-YY > GGGG- > GGGGG
+heavy,True,4,4,oater > dales > caneh > heavy,-Y-Y- > -Y-Y- > -Y-YY > GGGGG
+hedge,True,4,4,oater > elsin > budge > hedge,---Y- > Y---- > --GGG > GGGGG
+hefty,True,4,4,oater > islet > thyme > hefty,--YY- > ---YY > YYY-Y > GGGGG
+heist,True,4,4,oater > islet > exist > heist,--YY- > YY-YG > Y-GGG > GGGGG
+helix,True,4,4,oater > elsin > devil > helix,---Y- > YY-G- > -G-GY > GGGGG
+hello,True,5,5,oater > enols > boule > loche > hello,Y--Y- > Y-YG- > -Y-GY > YY-YY > GGGGG
+hence,True,5,5,oater > elsin > dunce > fence > hence,---Y- > Y---Y > --GGG > -GGGG > GGGGG
+heron,True,3,3,oater > prose > heron,Y--YY > -YY-Y > GGGGG
+hilly,True,6,6,oater > sulci > filmy > billy > dilly > hilly,----- > --G-Y > -GG-G > -GGGG > -GGGG > GGGGG
+hinge,True,3,3,oater > elsin > hinge,---Y- > Y--YY > GGGGG
+hippo,True,4,4,oater > sonly > himbo > hippo,Y---- > -Y--- > GG--G > GGGGG
+hippy,True,5,5,oater > sulci > dingy > wimpy > hippy,----- > ----Y > -G--G > -G-GG > GGGGG
+hitch,True,6,6,oater > itchy > ditch > pitch > witch > hitch,--G-- > YYYY- > -GGGG > -GGGG > -GGGG > GGGGG
+hoard,True,4,4,oater > acorn > board > hoard,YY--Y > Y-YG- > -GGGG > GGGGG
+hobby,True,4,4,oater > sonly > howdy > hobby,Y---- > -G--G > GG--G > GGGGG
+hoist,True,3,3,oater > shout > hoist,Y-Y-- > YYY-G > GGGGG
+holly,False,6,,oater > sonly > godly > jowly > coyly > folly,Y---- > -G-GG > -G-GG > -G-GG > -G-GG > -GGGG
+homer,False,6,,oater > vower > poser > goner > boxer > foyer,Y--GG > -G-GG > -G-GG > -G-GG > -G-GG > -G-GG
+honey,True,5,5,oater > novel > money > boney > honey,Y--G- > YG-G- > -GGGG > -GGGG > GGGGG
+honor,True,4,4,oater > curio > frond > honor,Y---G > --Y-Y > -YYY- > GGGGG
+horde,True,5,5,oater > prose > forge > borne > horde,Y--YY > -YY-G > -GG-G > -GG-G > GGGGG
+horny,True,3,3,oater > drown > horny,Y---Y > -YY-Y > GGGGG
+horse,True,3,3,oater > prose > horse,Y--YY > -YYGG > GGGGG
+hotel,True,3,3,oater > motel > hotel,Y-GG- > -GGGG > GGGGG
+hotly,True,3,3,oater > botch > hotly,Y-G-- > -GG-Y > GGGGG
+hound,True,6,6,oater > sonly > ungod > bound > found > hound,Y---- > -GY-- > YY-YG > -GGGG > -GGGG > GGGGG
+house,True,4,4,oater > enols > copse > house,Y--Y- > Y-Y-Y > -G-GG > GGGGG
+hovel,True,3,3,oater > novel > hovel,Y--G- > -GGGG > GGGGG
+hover,True,4,4,oater > vower > cover > hover,Y--GG > YG-GG > -GGGG > GGGGG
+howdy,True,3,3,oater > sonly > howdy,Y---- > -G--G > GGGGG
+human,True,3,3,oater > slain > human,-Y--- > --Y-G > GGGGG
+humid,True,3,3,oater > sulci > humid,----- > -G--Y > GGGGG
+humor,True,3,3,oater > curio > humor,Y---G > -GY-Y > GGGGG
+humph,True,4,4,oater > sulci > dumpy > humph,----- > -G--- > -GGG- > GGGGG
+humus,True,4,4,oater > sulci > husky > humus,----- > YG--- > GGY-- > GGGGG
+hunch,True,6,6,oater > sulci > bunch > munch > punch > hunch,----- > -G-G- > -GGGG > -GGGG > -GGGG > GGGGG
+hunky,True,5,5,oater > sulci > dumpy > funky > hunky,----- > -G--- > -G--G > -GGGG > GGGGG
+hurry,True,6,6,oater > cursi > burly > murky > furry > hurry,----Y > -GG-- > -GG-G > -GG-G > -GGGG > GGGGG
+husky,True,3,3,oater > sulci > husky,----- > YG--- > GGGGG
+hussy,True,4,4,oater > sulci > husky > hussy,----- > YG--- > GGG-G > GGGGG
+hutch,True,5,5,oater > itchy > butch > dutch > hutch,--G-- > -YYY- > -GGGG > -GGGG > GGGGG
+hydro,True,4,4,oater > drown > gourd > hydro,Y---Y > YYY-- > -Y-GY > GGGGG
+hyena,True,4,4,oater > dales > caneh > hyena,-Y-Y- > -Y-Y- > -YYYY > GGGGG
+hymen,True,4,4,oater > eldin > mensh > hymen,---G- > Y---G > YYY-Y > GGGGG
+hyper,True,4,4,oater > idler > super > hyper,---GG > ---GG > --GGG > GGGGG
+icily,True,5,5,oater > sulci > linch > climb > icily,----- > --YYY > YY-Y- > YYG-- > GGGGG
+icing,True,4,4,oater > sulci > mincy > icing,----- > ---YY > -YYY- > GGGGG
+ideal,True,4,4,oater > dales > pedal > ideal,-Y-Y- > YYYY- > -YYGG > GGGGG
+idiom,True,4,4,oater > sonly > himbo > idiom,Y---- > -Y--- > -YY-Y > GGGGG
+idiot,True,4,4,oater > shout > point > idiot,Y-Y-- > --Y-G > -YG-G > GGGGG
+idler,True,2,2,oater > idler,---GG > GGGGG
+idyll,True,4,4,oater > sulci > lindy > idyll,----- > --Y-Y > YY-YY > GGGGG
+igloo,True,4,4,oater > sonly > block > igloo,Y---- > -Y-Y- > -YY-- > GGGGG
+iliac,True,4,4,oater > slain > alibi > iliac,-Y--- > -GYY- > YGG-Y > GGGGG
+image,True,4,4,oater > dales > caneh > image,-Y-Y- > -Y-Y- > -Y-Y- > GGGGG
+imbue,True,4,4,oater > elsin > chide > imbue,---Y- > Y--Y- > --Y-G > GGGGG
+impel,True,3,3,oater > eldin > impel,---G- > YY-Y- > GGGGG
+imply,True,4,4,oater > sulci > lindy > imply,----- > --Y-Y > YY--G > GGGGG
+inane,True,5,5,oater > dales > caneh > anime > inane,-Y-Y- > -Y-Y- > -YYY- > YGY-G > GGGGG
+inbox,True,4,4,oater > sonly > boink > inbox,Y---- > -YY-- > YYYY- > GGGGG
+incur,True,2,2,oater > incur,----G > GGGGG
+index,True,3,3,oater > eldin > index,---G- > Y-GYY > GGGGG
+inept,True,3,3,oater > islet > inept,--YY- > G--YG > GGGGG
+inert,True,4,4,oater > trice > merit > inert,--YYY > YYY-Y > -YYYG > GGGGG
+infer,True,3,3,oater > idler > infer,---GG > G--GG > GGGGG
+ingot,True,4,4,oater > shout > point > ingot,Y-Y-- > --Y-G > -YYYG > GGGGG
+inlay,True,4,4,oater > slain > final > inlay,-Y--- > -YYYY > -YYGY > GGGGG
+inlet,True,3,3,oater > islet > inlet,--YG- > G-GGG > GGGGG
+inner,True,4,4,oater > idler > infer > inner,---GG > G--GG > GG-GG > GGGGG
+input,True,3,3,oater > inust > input,--Y-- > GGY-G > GGGGG
+inter,True,2,2,oater > inter,--GGG > GGGGG
+intro,True,2,2,oater > intro,Y-G-Y > GGGGG
+ionic,True,4,4,oater > sonly > chino > ionic,Y---- > -GG-- > Y-YYY > GGGGG
+irate,True,4,4,oater > crate > grate > irate,-YYYY > -GGGG > -GGGG > GGGGG
+irony,True,4,4,oater > drown > crony > irony,Y---Y > -GG-Y > -GGGG > GGGGG
+islet,True,2,2,oater > islet,--YG- > GGGGG
+issue,True,3,3,oater > elsin > issue,---Y- > Y-GY- > GGGGG
+itchy,True,3,3,oater > inust > itchy,--Y-- > G---Y > GGGGG
+ivory,True,4,4,oater > drown > glory > ivory,Y---Y > -YG-- > --GGG > GGGGG
+jaunt,True,6,6,oater > aunty > daunt > gaunt > haunt > jaunt,-GY-- > YYYY- > -GGGG > -GGGG > -GGGG > GGGGG
+jazzy,True,5,5,oater > inlay > cadgy > sappy > jazzy,-G--- > ---YG > -G--G > -G--G > GGGGG
+jelly,True,5,5,oater > elsin > belch > delve > jelly,---Y- > YY--- > -GG-- > -GG-- > GGGGG
+jerky,True,4,4,oater > spire > nerdy > jerky,---YY > ---YY > -GG-G > GGGGG
+jetty,True,3,3,oater > cutie > jetty,--GY- > --G-Y > GGGGG
+jewel,True,4,4,oater > eldin > bevel > jewel,---G- > YY--- > -G-GG > GGGGG
+jiffy,True,6,6,oater > sulci > dingy > wimpy > fizzy > jiffy,----- > ----Y > -G--G > -G--G > YG--G > GGGGG
+joint,True,4,4,oater > shout > point > joint,Y-Y-- > --Y-G > -GGGG > GGGGG
+joist,True,4,4,oater > shout > foist > joist,Y-Y-- > Y-Y-G > -GGGG > GGGGG
+joker,False,6,,oater > vower > poser > goner > boxer > foyer,Y--GG > -G-GG > -G-GG > -G-GG > -G-GG > -G-GG
+jolly,True,5,5,oater > sonly > godly > jowly > jolly,Y---- > -G-GG > -G-GG > GG-GG > GGGGG
+joust,True,3,3,oater > shout > joust,Y-Y-- > Y-YYG > GGGGG
+judge,True,5,5,oater > elsin > budge > fudge > judge,---Y- > Y---- > -GGGG > -GGGG > GGGGG
+juice,True,4,4,oater > elsin > chide > juice,---Y- > Y--Y- > Y-G-G > GGGGG
+juicy,True,3,3,oater > sulci > juicy,----- > -G-GY > GGGGG
+jumbo,True,5,5,oater > sonly > himbo > gumbo > jumbo,Y---- > -Y--- > --GGG > -GGGG > GGGGG
+jumpy,True,4,4,oater > sulci > dumpy > jumpy,----- > -G--- > -GGGG > GGGGG
+junta,True,4,4,oater > slant > aunty > junta,-YY-- > --YYY > YGGG- > GGGGG
+junto,True,3,3,oater > shout > junto,Y-Y-- > --YYY > GGGGG
+juror,True,4,4,oater > curio > furor > juror,Y---G > -GG-Y > -GGGG > GGGGG
+kappa,True,4,4,oater > inlay > gamps > kappa,-G--- > ---Y- > -G-G- > GGGGG
+karma,True,3,3,oater > hairy > karma,-G--Y > -G-Y- > GGGGG
+kayak,True,3,3,oater > inlay > kayak,-G--- > ---GY > GGGGG
+kebab,True,5,5,oater > dales > caneh > image > kebab,-Y-Y- > -Y-Y- > -Y-Y- > --Y-Y > GGGGG
+khaki,True,3,3,oater > slain > khaki,-Y--- > --GY- > GGGGG
+kinky,True,5,5,oater > sulci > dingy > pinky > kinky,----- > ----Y > -GG-G > -GGGG > GGGGG
+kiosk,True,4,4,oater > sonly > disco > kiosk,Y---- > YY--- > -GY-Y > GGGGG
+kitty,True,5,5,oater > itchy > bitty > ditty > kitty,--G-- > YY--G > -GGGG > -GGGG > GGGGG
+knack,True,3,3,oater > slain > knack,-Y--- > --G-Y > GGGGG
+knave,True,5,5,oater > dales > caneh > anime > knave,-Y-Y- > -Y-Y- > -YYY- > YG--G > GGGGG
+knead,True,4,4,oater > dales > abide > knead,-Y-Y- > YY-Y- > Y--YY > GGGGG
+kneed,True,4,4,oater > eldin > unfed > kneed,---G- > Y-Y-Y > -G-GG > GGGGG
+kneel,True,3,3,oater > eldin > kneel,---G- > YY--Y > GGGGG
+knelt,True,5,5,oater > islet > cleft > dwelt > knelt,--YY- > --YYG > -YG-G > --GGG > GGGGG
+knife,True,4,4,oater > elsin > hinge > knife,---Y- > Y--YY > -YY-G > GGGGG
+knock,True,4,4,oater > sonly > boink > knock,Y---- > -YY-- > -Y-YG > GGGGG
+knoll,True,3,3,oater > sonly > knoll,Y---- > -YYG- > GGGGG
+known,True,4,4,oater > sonly > boink > known,Y---- > -YY-- > -Y-YY > GGGGG
+koala,True,4,4,oater > monal > polka > koala,YY--- > -G-YY > -GYYG > GGGGG
+krill,True,6,6,oater > cursi > grind > privy > frill > krill,----Y > --Y-Y > -GG-- > -GG-- > -GGGG > GGGGG
+label,True,4,4,oater > navel > bagel > label,-G-G- > -G-GG > YG-GG > GGGGG
+labor,True,3,3,oater > valor > labor,YG--G > -GYGG > GGGGG
+laden,True,3,3,oater > navel > laden,-G-G- > YG-GY > GGGGG
+ladle,True,6,6,oater > value > cable > maple > galed > ladle,-G-Y- > -GY-G > -G-GG > -G-GG > -GYYY > GGGGG
+lager,True,3,3,oater > gaper > lager,-G-GG > YG-GG > GGGGG
+lance,True,4,4,oater > value > cable > lance,-G-Y- > -GY-G > YG-YG > GGGGG
+lanky,True,3,3,oater > inlay > lanky,-G--- > -YYYG > GGGGG
+lapel,False,6,,oater > navel > bagel > camel > hazel > lapse,-G-G- > -G-GG > -G-GG > -G-GG > -G-GG > GGG-Y
+lapse,True,4,4,oater > value > cable > lapse,-G-Y- > -GY-G > -G-YG > GGGGG
+large,True,2,2,oater > large,-G-YY > GGGGG
+larva,True,4,4,oater > hairy > karma > larva,-G--Y > -G-Y- > -GG-G > GGGGG
+lasso,True,4,4,oater > ascon > salvo > lasso,YG--- > YY-Y- > YGY-G > GGGGG
+latch,True,4,4,oater > yacht > batch > latch,-GG-- > -GYYY > -GGGG > GGGGG
+later,True,4,4,oater > cater > hater > later,-GGGG > -GGGG > -GGGG > GGGGG
+lathe,True,2,2,oater > lathe,-GGY- > GGGGG
+latte,True,3,3,oater > lathe > latte,-GGY- > GGG-G > GGGGG
+laugh,True,4,4,oater > inlay > caulk > laugh,-G--- > --YY- > -GGY- > GGGGG
+layer,True,5,5,oater > gaper > baker > safer > layer,-G-GG > -G-GG > -G-GG > -G-GG > GGGGG
+leach,True,5,5,oater > dales > gleam > leaky > leach,-Y-Y- > -YYY- > -YYY- > GGG-- > GGGGG
+leafy,True,5,5,oater > dales > gleam > leaky > leafy,-Y-Y- > -YYY- > -YYY- > GGG-G > GGGGG
+leaky,True,4,4,oater > dales > gleam > leaky,-Y-Y- > -YYY- > -YYY- > GGGGG
+leant,True,3,3,oater > least > leant,-YYY- > GGG-G > GGGGG
+leapt,True,4,4,oater > least > leant > leapt,-YYY- > GGG-G > GGG-G > GGGGG
+learn,True,3,3,oater > carle > learn,-Y-YY > -YYYY > GGGGG
+lease,True,4,4,oater > dales > leash > lease,-Y-Y- > -YYYY > GGGG- > GGGGG
+leash,True,3,3,oater > dales > leash,-Y-Y- > -YYYY > GGGGG
+least,True,2,2,oater > least,-YYY- > GGGGG
+leave,True,6,6,oater > dales > gleam > leaky > leach > leave,-Y-Y- > -YYY- > -YYY- > GGG-- > GGG-- > GGGGG
+ledge,True,5,5,oater > elsin > belch > gyeld > ledge,---Y- > YY--- > -GY-- > Y-YYY > GGGGG
+leech,True,4,4,oater > elsin > belch > leech,---Y- > YY--- > -GYGG > GGGGG
+leery,True,5,5,oater > spire > decry > beryl > leery,---YY > ---GY > -G-GG > -GYYY > GGGGG
+lefty,True,4,4,oater > islet > flute > lefty,--YY- > --YYY > YY-GY > GGGGG
+legal,True,4,4,oater > dales > gleam > legal,-Y-Y- > -YYY- > YYYG- > GGGGG
+leggy,True,5,5,oater > elsin > belch > gyeld > leggy,---Y- > YY--- > -GY-- > YYYY- > GGGGG
+lemon,True,3,3,oater > enols > lemon,Y--Y- > YYYY- > GGGGG
+lemur,True,4,4,oater > demur > femur > lemur,---YG > -GGGG > -GGGG > GGGGG
+leper,True,4,4,oater > idler > bluer > leper,---GG > --YGG > -Y-GG > GGGGG
+level,True,4,4,oater > eldin > bevel > level,---G- > YY--- > -GGGG > GGGGG
+lever,True,5,5,oater > idler > bluer > leper > lever,---GG > --YGG > -Y-GG > GG-GG > GGGGG
+libel,True,4,4,oater > eldin > impel > libel,---G- > YY-Y- > Y--GG > GGGGG
+liege,True,4,4,oater > elsin > gelid > liege,---Y- > YY-Y- > YYYY- > GGGGG
+light,True,3,3,oater > inust > light,--Y-- > Y---G > GGGGG
+liken,True,3,3,oater > eldin > liken,---G- > YY-YG > GGGGG
+lilac,True,4,4,oater > slain > calix > lilac,-Y--- > -YYY- > YYGY- > GGGGG
+limbo,True,4,4,oater > sonly > block > limbo,Y---- > -Y-Y- > YYY-- > GGGGG
+limit,True,4,4,oater > inust > light > limit,--Y-- > Y---G > GG--G > GGGGG
+linen,True,4,4,oater > eldin > liken > linen,---G- > YY-YG > GG-GG > GGGGG
+liner,True,4,4,oater > idler > flier > liner,---GG > Y-YGG > -YYGG > GGGGG
+lingo,True,3,3,oater > sonly > lingo,Y---- > -YGY- > GGGGG
+lipid,True,4,4,oater > sulci > lindy > lipid,----- > --Y-Y > GG-Y- > GGGGG
+lithe,True,3,3,oater > cutie > lithe,--GY- > --GYG > GGGGG
+liver,True,5,5,oater > idler > flier > liner > liver,---GG > Y-YGG > -YYGG > GG-GG > GGGGG
+livid,True,5,5,oater > sulci > lindy > lipid > livid,----- > --Y-Y > GG-Y- > GG-GG > GGGGG
+llama,True,5,5,oater > slain > flack > plaza > llama,-Y--- > -GG-- > -GG-- > -GG-G > GGGGG
+loamy,True,3,3,oater > monal > loamy,YY--- > YG-YY > GGGGG
+loath,True,3,3,oater > bloat > loath,YYY-- > -YYYY > GGGGG
+lobby,True,4,4,oater > sonly > moldy > lobby,Y---- > -G-YG > -GY-G > GGGGG
+local,True,5,5,oater > monal > focal > vocal > local,YY--- > -G-GG > -GGGG > -GGGG > GGGGG
+locus,True,3,3,oater > sonly > locus,Y---- > YG-Y- > GGGGG
+lodge,True,4,4,oater > enols > below > lodge,Y--Y- > Y-YY- > -YYY- > GGGGG
+lofty,True,4,4,oater > shout > tonic > lofty,Y-Y-- > --Y-Y > YG--- > GGGGG
+logic,True,3,3,oater > sonly > logic,Y---- > -G-Y- > GGGGG
+login,True,3,3,oater > sonly > login,Y---- > -GYY- > GGGGG
+loopy,True,5,5,oater > sonly > moldy > lobby > loopy,Y---- > -G-YG > -GY-G > GG--G > GGGGG
+loose,True,4,4,oater > enols > close > loose,Y--Y- > Y-GYY > -YGGG > GGGGG
+lorry,True,5,5,oater > drown > mucor > flory > lorry,Y---Y > -YY-- > ---YY > -YYGG > GGGGG
+loser,True,4,4,oater > vower > poser > loser,Y--GG > -G-GG > -GGGG > GGGGG
+louse,True,3,3,oater > enols > louse,Y--Y- > Y-YYY > GGGGG
+lousy,True,3,3,oater > sonly > lousy,Y---- > YG-YG > GGGGG
+lover,True,5,5,oater > vower > cover > hover > lover,Y--GG > YG-GG > -GGGG > -GGGG > GGGGG
+lower,True,4,4,oater > vower > cower > lower,Y--GG > -GGGG > -GGGG > GGGGG
+lowly,True,5,5,oater > sonly > godly > jowly > lowly,Y---- > -G-GG > -G-GG > -GGGG > GGGGG
+loyal,True,4,4,oater > monal > focal > loyal,YY--- > -G-GG > -G-GG > GGGGG
+lucid,True,3,3,oater > sulci > lucid,----- > -GYYY > GGGGG
+lucky,True,3,3,oater > sulci > lucky,----- > -GYY- > GGGGG
+lumen,True,3,3,oater > eldin > lumen,---G- > YY--G > GGGGG
+lumpy,True,3,3,oater > sulci > lumpy,----- > -GY-- > GGGGG
+lunar,True,3,3,oater > cigar > lunar,-Y--G > ---GG > GGGGG
+lunch,True,3,3,oater > sulci > lunch,----- > -GYG- > GGGGG
+lunge,True,3,3,oater > elsin > lunge,---Y- > YY--Y > GGGGG
+lupus,True,3,3,oater > sulci > lupus,----- > YGY-- > GGGGG
+lurch,True,3,3,oater > cursi > lurch,----Y > YGG-- > GGGGG
+lurid,True,3,3,oater > cursi > lurid,----Y > -GG-Y > GGGGG
+lusty,True,5,5,oater > inust > dusty > gusty > lusty,--Y-- > --YYY > -GGGG > -GGGG > GGGGG
+lying,True,4,4,oater > sulci > lindy > lying,----- > --Y-Y > GYY-Y > GGGGG
+lymph,True,4,4,oater > sulci > glyph > lymph,----- > --Y-- > -YYGG > GGGGG
+lynch,True,3,3,oater > sulci > lynch,----- > --YG- > GGGGG
+lyric,True,4,4,oater > cursi > birch > lyric,----Y > Y-G-Y > -YGY- > GGGGG
+macaw,True,3,3,oater > inlay > macaw,-G--- > ---G- > GGGGG
+macho,True,3,3,oater > ascon > macho,YG--- > Y-GY- > GGGGG
+macro,True,3,3,oater > acorn > macro,YG--Y > YYYG- > GGGGG
+madam,True,4,4,oater > inlay > macaw > madam,-G--- > ---G- > GG-G- > GGGGG
+madly,True,4,4,oater > inlay > badly > madly,-G--- > --YYG > -GGGG > GGGGG
+mafia,True,5,5,oater > inlay > bimas > magic > mafia,-G--- > Y--Y- > -YYY- > GG-G- > GGGGG
+magic,True,4,4,oater > inlay > bimas > magic,-G--- > Y--Y- > -YYY- > GGGGG
+magma,True,4,4,oater > inlay > gamps > magma,-G--- > ---Y- > YGY-- > GGGGG
+maize,True,4,4,oater > value > mange > maize,-G-Y- > -G--G > GG--G > GGGGG
+major,True,3,3,oater > valor > major,YG--G > -G-GG > GGGGG
+maker,True,4,4,oater > gaper > baker > maker,-G-GG > -G-GG > -GGGG > GGGGG
+mambo,True,3,3,oater > ascon > mambo,YG--- > Y--Y- > GGGGG
+mamma,True,4,4,oater > inlay > gamps > mamma,-G--- > ---Y- > -GG-- > GGGGG
+mammy,True,6,6,oater > inlay > cadgy > sappy > jazzy > mammy,-G--- > ---YG > -G--G > -G--G > -G--G > GGGGG
+manga,True,4,4,oater > inlay > fanum > manga,-G--- > -Y-Y- > -GG-Y > GGGGG
+mange,True,3,3,oater > value > mange,-G-Y- > -G--G > GGGGG
+mango,True,4,4,oater > ascon > banjo > mango,YG--- > Y--YY > -GG-G > GGGGG
+mangy,True,4,4,oater > inlay > candy > mangy,-G--- > -Y-YG > -GG-G > GGGGG
+mania,True,4,4,oater > inlay > cabin > mania,-G--- > YY-Y- > -G-GY > GGGGG
+manic,True,4,4,oater > inlay > cabin > manic,-G--- > YY-Y- > YG-GY > GGGGG
+manly,True,4,4,oater > inlay > lanky > manly,-G--- > -YYYG > YGG-G > GGGGG
+manor,True,4,4,oater > valor > major > manor,YG--G > -G-GG > GG-GG > GGGGG
+maple,True,4,4,oater > value > cable > maple,-G-Y- > -GY-G > -G-GG > GGGGG
+march,True,3,3,oater > hairy > march,-G--Y > YG-Y- > GGGGG
+marry,True,4,4,oater > hairy > crapy > marry,-G--Y > -G-GG > -YY-G > GGGGG
+marsh,True,4,4,oater > hairy > march > marsh,-G--Y > YG-Y- > GGG-G > GGGGG
+mason,True,3,3,oater > ascon > mason,YG--- > YY-GG > GGGGG
+masse,True,6,6,oater > value > mange > maize > maybe > masse,-G-Y- > -G--G > GG--G > GG--G > GG--G > GGGGG
+match,True,5,5,oater > yacht > batch > latch > match,-GG-- > -GYYY > -GGGG > -GGGG > GGGGG
+matey,True,2,2,oater > matey,-GGG- > GGGGG
+mauve,True,3,3,oater > value > mauve,-G-Y- > YG-YG > GGGGG
+maxim,True,6,6,oater > inlay > bimas > magic > mafia > maxim,-G--- > Y--Y- > -YYY- > GG-G- > GG-G- > GGGGG
+maybe,True,5,5,oater > value > mange > maize > maybe,-G-Y- > -G--G > GG--G > GG--G > GGGGG
+mayor,True,5,5,oater > valor > major > manor > mayor,YG--G > -G-GG > GG-GG > GG-GG > GGGGG
+mealy,True,5,5,oater > dales > gleam > amble > mealy,-Y-Y- > -YYY- > -YYYY > YY-GY > GGGGG
+meant,True,3,3,oater > least > meant,-YYY- > -GG-G > GGGGG
+meaty,True,4,4,oater > least > death > meaty,-YYY- > -GG-Y > -GGG- > GGGGG
+mecca,True,4,4,oater > dales > caneh > mecca,-Y-Y- > -Y-Y- > YY-Y- > GGGGG
+medal,True,4,4,oater > dales > pedal > medal,-Y-Y- > YYYY- > -GGGG > GGGGG
+media,True,4,4,oater > dales > abide > media,-Y-Y- > YY-Y- > Y-YYY > GGGGG
+medic,True,3,3,oater > elsin > medic,---Y- > Y--G- > GGGGG
+melee,True,4,4,oater > eldin > bevel > melee,---G- > YY--- > -G-GY > GGGGG
+melon,True,4,4,oater > enols > lemon > melon,Y--Y- > YYYY- > YGYGG > GGGGG
+mercy,True,5,5,oater > spire > nerdy > jerky > mercy,---YY > ---YY > -GG-G > -GG-G > GGGGG
+merge,True,4,4,oater > spire > curve > merge,---YY > ---YG > --G-G > GGGGG
+merit,True,3,3,oater > trice > merit,--YYY > YYY-Y > GGGGG
+merry,True,6,6,oater > spire > decry > beryl > ferry > merry,---YY > ---GY > -G-GG > -GGY- > -GGGG > GGGGG
+metal,True,3,3,oater > fetal > metal,-YGY- > -GGGG > GGGGG
+meter,True,5,5,oater > inter > drest > muter > meter,--GGG > --GGG > -YY-Y > G-GGG > GGGGG
+metro,True,2,2,oater > metro,Y-GYY > GGGGG
+micro,True,4,4,oater > drown > mucor > micro,Y---Y > -YY-- > G-GYY > GGGGG
+midge,True,4,4,oater > elsin > chide > midge,---Y- > Y--Y- > --YYG > GGGGG
+midst,True,3,3,oater > inust > midst,--Y-- > Y--GG > GGGGG
+might,True,5,5,oater > inust > light > fight > might,--Y-- > Y---G > -GGGG > -GGGG > GGGGG
+milky,True,4,4,oater > sulci > filmy > milky,----- > --G-Y > -GGYG > GGGGG
+mimic,True,4,4,oater > sulci > mincy > mimic,----- > ---YY > GG-Y- > GGGGG
+mince,True,4,4,oater > elsin > hinge > mince,---Y- > Y--YY > -GG-G > GGGGG
+miner,True,5,5,oater > idler > epris > finer > miner,---GG > Y--GG > Y-YY- > -GGGG > GGGGG
+minim,True,4,4,oater > sulci > dingy > minim,----- > ----Y > -GG-- > GGGGG
+minor,True,4,4,oater > curio > vigor > minor,Y---G > --YYY > -G-GG > GGGGG
+minty,True,4,4,oater > inust > thing > minty,--Y-- > YY--Y > Y-YY- > GGGGG
+minus,True,3,3,oater > sulci > minus,----- > YY--Y > GGGGG
+mirth,True,6,6,oater > fruit > third > birth > girth > mirth,--Y-Y > -Y-YY > YYYY- > -GGGG > -GGGG > GGGGG
+miser,True,4,4,oater > idler > epris > miser,---GG > Y--GG > Y-YYY > GGGGG
+missy,True,5,5,oater > sulci > wispy > fishy > missy,----- > Y---Y > -GG-G > -GG-G > GGGGG
+mocha,True,3,3,oater > monal > mocha,YY--- > GG-Y- > GGGGG
+modal,True,3,3,oater > monal > modal,YY--- > GG-GG > GGGGG
+model,True,4,4,oater > novel > dowel > model,Y--G- > -G-GG > YG-GG > GGGGG
+modem,True,4,4,oater > novel > dopey > modem,Y--G- > -G-G- > YG-G- > GGGGG
+mogul,True,4,4,oater > sonly > logic > mogul,Y---- > -G-Y- > YGG-- > GGGGG
+moist,True,5,5,oater > shout > foist > joist > moist,Y-Y-- > Y-Y-G > -GGGG > -GGGG > GGGGG
+molar,True,2,2,oater > molar,YY--G > GGGGG
+moldy,True,3,3,oater > sonly > moldy,Y---- > -G-YG > GGGGG
+money,True,3,3,oater > novel > money,Y--G- > YG-G- > GGGGG
+month,True,3,3,oater > shout > month,Y-Y-- > -YY-Y > GGGGG
+moody,True,5,5,oater > sonly > howdy > goody > moody,Y---- > -G--G > -G-GG > -GGGG > GGGGG
+moose,True,5,5,oater > enols > chose > goose > moose,Y--Y- > Y-G-Y > --GGG > -GGGG > GGGGG
+moral,True,4,4,oater > acorn > royal > moral,YY--Y > Y-YY- > YG-GG > GGGGG
+moron,True,4,4,oater > drown > mourn > moron,Y---Y > -YY-G > GG-YG > GGGGG
+morph,True,4,4,oater > drown > mucor > morph,Y---Y > -YY-- > G--YY > GGGGG
+mossy,True,4,4,oater > sonly > bossy > mossy,Y---- > YG--G > -GGGG > GGGGG
+motel,True,2,2,oater > motel,Y-GG- > GGGGG
+motif,True,3,3,oater > botch > motif,Y-G-- > -GG-- > GGGGG
+motor,True,3,3,oater > tumor > motor,Y-G-G > Y-YGG > GGGGG
+motto,True,4,4,oater > botch > motif > motto,Y-G-- > -GG-- > GGG-- > GGGGG
+moult,True,4,4,oater > shout > mount > moult,Y-Y-- > --YYG > GGG-G > GGGGG
+mound,False,6,,oater > sonly > ungod > bound > found > hound,Y---- > -GY-- > YY-YG > -GGGG > -GGGG > -GGGG
+mount,True,3,3,oater > shout > mount,Y-Y-- > --YYG > GGGGG
+mourn,True,3,3,oater > drown > mourn,Y---Y > -YY-G > GGGGG
+mouse,True,5,5,oater > enols > copse > house > mouse,Y--Y- > Y-Y-Y > -G-GG > -GGGG > GGGGG
+mouth,True,3,3,oater > shout > mouth,Y-Y-- > -YYYY > GGGGG
+mover,True,6,6,oater > vower > cover > hover > lover > mover,Y--GG > YG-GG > -GGGG > -GGGG > -GGGG > GGGGG
+movie,True,4,4,oater > enols > cogue > movie,Y--Y- > Y-Y-- > -G--G > GGGGG
+mower,True,5,5,oater > vower > cower > lower > mower,Y--GG > -GGGG > -GGGG > -GGGG > GGGGG
+mucky,True,4,4,oater > sulci > duchy > mucky,----- > -G-Y- > -GG-G > GGGGG
+mucus,True,3,3,oater > sulci > mucus,----- > YG-Y- > GGGGG
+muddy,True,4,4,oater > sulci > dumpy > muddy,----- > -G--- > YGY-G > GGGGG
+mulch,True,4,4,oater > sulci > gulch > mulch,----- > -GGG- > -GGGG > GGGGG
+mummy,True,5,5,oater > sulci > dumpy > gummy > mummy,----- > -G--- > -GG-G > -GGGG > GGGGG
+munch,True,4,4,oater > sulci > bunch > munch,----- > -G-G- > -GGGG > GGGGG
+mural,True,3,3,oater > cards > mural,-Y--Y > -YG-- > GGGGG
+murky,True,4,4,oater > cursi > burly > murky,----Y > -GG-- > -GG-G > GGGGG
+mushy,True,5,5,oater > sulci > husky > bushy > mushy,----- > YG--- > YGG-G > -GGGG > GGGGG
+music,True,3,3,oater > sulci > music,----- > YG-YY > GGGGG
+musky,True,5,5,oater > sulci > husky > dusky > musky,----- > YG--- > -GGGG > -GGGG > GGGGG
+musty,True,6,6,oater > inust > dusty > gusty > lusty > musty,--Y-- > --YYY > -GGGG > -GGGG > -GGGG > GGGGG
+myrrh,True,3,3,oater > cursi > myrrh,----Y > --G-- > GGGGG
+nadir,True,2,2,oater > nadir,-G--G > GGGGG
+naive,True,3,3,oater > value > naive,-G-Y- > YG--G > GGGGG
+nanny,False,6,,oater > inlay > candy > mangy > pansy > fanny,-G--- > -Y-YG > -GG-G > -GG-G > -GG-G > -GGGG
+nasal,True,4,4,oater > inlay > clans > nasal,-G--- > -YYG- > -YYYY > GGGGG
+nasty,True,3,3,oater > aunty > nasty,-GY-- > Y-YGG > GGGGG
+natal,True,4,4,oater > yacht > lants > natal,-GG-- > -G--Y > YGYY- > GGGGG
+naval,True,5,5,oater > inlay > clans > banal > naval,-G--- > -YYG- > -YYY- > -GYGG > GGGGG
+navel,True,2,2,oater > navel,-G-G- > GGGGG
+needy,True,4,4,oater > elsin > dunce > needy,---Y- > Y---Y > Y-Y-Y > GGGGG
+neigh,True,4,4,oater > elsin > hinge > neigh,---Y- > Y--YY > YYYGY > GGGGG
+nerdy,True,3,3,oater > spire > nerdy,---YY > ---YY > GGGGG
+nerve,True,4,4,oater > spire > curve > nerve,---YY > ---YG > --GGG > GGGGG
+never,True,5,5,oater > idler > super > ferny > never,---GG > ---GG > ---GG > -GYY- > GGGGG
+newer,True,6,6,oater > idler > super > ferny > never > newer,---GG > ---GG > ---GG > -GYY- > GG-GG > GGGGG
+newly,True,4,4,oater > elsin > lunge > newly,---Y- > YY--Y > Y-Y-Y > GGGGG
+nicer,True,5,5,oater > idler > epris > finer > nicer,---GG > Y--GG > Y-YY- > -GYGG > GGGGG
+niche,True,4,4,oater > elsin > hinge > niche,---Y- > Y--YY > YGY-G > GGGGG
+niece,True,4,4,oater > elsin > hinge > niece,---Y- > Y--YY > -GY-G > GGGGG
+night,True,4,4,oater > inust > glint > night,--Y-- > YY--G > Y-YYG > GGGGG
+ninja,True,4,4,oater > slain > aping > ninja,-Y--- > --YYY > Y-YY- > GGGGG
+ninny,True,5,5,oater > sulci > dingy > pinky > ninny,----- > ----Y > -GG-G > -GG-G > GGGGG
+ninth,True,4,4,oater > inust > thing > ninth,--Y-- > YY--Y > YYYY- > GGGGG
+noble,True,3,3,oater > enols > noble,Y--Y- > YYYG- > GGGGG
+nobly,True,3,3,oater > sonly > nobly,Y---- > -GYGG > GGGGG
+noise,True,3,3,oater > enols > noise,Y--Y- > YYY-Y > GGGGG
+noisy,True,3,3,oater > sonly > noisy,Y---- > YGY-G > GGGGG
+nomad,True,3,3,oater > monal > nomad,YY--- > YGYG- > GGGGG
+noose,True,4,4,oater > enols > scone > noose,Y--Y- > YYG-Y > Y-GYG > GGGGG
+north,True,4,4,oater > short > forth > north,Y-Y-Y > -YYYY > -GGGG > GGGGG
+nosey,True,3,3,oater > novel > nosey,Y--G- > GG-G- > GGGGG
+notch,True,3,3,oater > botch > notch,Y-G-- > -GGGG > GGGGG
+novel,True,2,2,oater > novel,Y--G- > GGGGG
+nudge,True,4,4,oater > elsin > dunce > nudge,---Y- > Y---Y > YGY-G > GGGGG
+nurse,True,4,4,oater > spire > curse > nurse,---YY > Y--YG > -GGGG > GGGGG
+nutty,True,4,4,oater > itchy > punty > nutty,--G-- > -Y--G > -GYGG > GGGGG
+nylon,True,3,3,oater > sonly > nylon,Y---- > -YYYY > GGGGG
+nymph,True,3,3,oater > sulci > nymph,----- > ----- > GGGGG
+oaken,True,2,2,oater > oaken,GG-G- > GGGGG
+obese,True,3,3,oater > ovine > obese,G--Y- > G---G > GGGGG
+occur,True,2,2,oater > occur,G---G > GGGGG
+ocean,True,2,2,oater > ocean,GY-Y- > GGGGG
+octal,True,2,2,oater > octal,GYG-- > GGGGG
+octet,True,3,3,oater > often > octet,G-GG- > G-GG- > GGGGG
+odder,True,3,3,oater > older > odder,G--GG > G-GGG > GGGGG
+oddly,True,3,3,oater > dingo > oddly,G---- > Y---Y > GGGGG
+offal,True,2,2,oater > offal,GY--- > GGGGG
+offer,True,4,4,oater > older > owner > offer,G--GG > G--GG > G--GG > GGGGG
+often,True,2,2,oater > often,G-GG- > GGGGG
+olden,True,2,2,oater > olden,G--G- > GGGGG
+older,True,2,2,oater > older,G--GG > GGGGG
+olive,True,3,3,oater > ovine > olive,G--Y- > GYG-G > GGGGG
+ombre,True,2,2,oater > ombre,G--YY > GGGGG
+omega,True,3,3,oater > ocean > omega,GY-Y- > G-GY- > GGGGG
+onion,True,3,3,oater > dingo > onion,G---- > -YY-Y > GGGGG
+onset,True,2,2,oater > onset,G-YG- > GGGGG
+opera,True,2,2,oater > opera,GY-YY > GGGGG
+opine,True,3,3,oater > ovine > opine,G--Y- > G-GGG > GGGGG
+opium,True,3,3,oater > dingo > opium,G---- > -Y--Y > GGGGG
+optic,True,2,2,oater > optic,G-G-- > GGGGG
+orbit,True,2,2,oater > orbit,G-Y-Y > GGGGG
+order,True,4,4,oater > older > odder > order,G--GG > G-GGG > G-GGG > GGGGG
+organ,True,2,2,oater > organ,GY--Y > GGGGG
+other,True,2,2,oater > other,G-YGG > GGGGG
+otter,True,3,3,oater > outer > otter,G-GGG > G-GGG > GGGGG
+ought,True,2,2,oater > ought,G-Y-- > GGGGG
+ounce,True,3,3,oater > ovine > ounce,G--Y- > G--YG > GGGGG
+outdo,True,3,3,oater > optic > outdo,G-G-- > G-G-- > GGGGG
+outer,True,2,2,oater > outer,G-GGG > GGGGG
+outgo,True,4,4,oater > optic > outdo > outgo,G-G-- > G-G-- > GGG-G > GGGGG
+ovary,True,3,3,oater > organ > ovary,GY--Y > GY-Y- > GGGGG
+ovate,True,2,2,oater > ovate,GYYY- > GGGGG
+overt,True,2,2,oater > overt,G-YYY > GGGGG
+ovine,True,2,2,oater > ovine,G--Y- > GGGGG
+ovoid,True,3,3,oater > dingo > ovoid,G---- > YY--Y > GGGGG
+owing,True,3,3,oater > dingo > owing,G---- > -YYYY > GGGGG
+owner,True,3,3,oater > older > owner,G--GG > G--GG > GGGGG
+oxide,True,3,3,oater > ovine > oxide,G--Y- > G-G-G > GGGGG
+ozone,True,3,3,oater > ovine > ozone,G--Y- > G--GG > GGGGG
+paddy,True,4,4,oater > inlay > cadgy > paddy,-G--- > ---YG > -GG-G > GGGGG
+pagan,True,3,3,oater > inlay > pagan,-G--- > -Y-G- > GGGGG
+paint,True,4,4,oater > aunty > faint > paint,-GY-- > Y-YY- > -GGGG > GGGGG
+paler,True,3,3,oater > gaper > paler,-G-GG > -GYGG > GGGGG
+palsy,True,3,3,oater > inlay > palsy,-G--- > --GYG > GGGGG
+panel,True,3,3,oater > navel > panel,-G-G- > YG-GG > GGGGG
+panic,True,5,5,oater > inlay > cabin > manic > panic,-G--- > YY-Y- > YG-GY > -GGGG > GGGGG
+pansy,True,5,5,oater > inlay > candy > mangy > pansy,-G--- > -Y-YG > -GG-G > -GG-G > GGGGG
+papal,True,4,4,oater > inlay > basal > papal,-G--- > --YG- > -G-GG > GGGGG
+paper,True,4,4,oater > gaper > caper > paper,-G-GG > -GGGG > -GGGG > GGGGG
+parer,True,5,5,oater > gaper > paler > payer > parer,-G-GG > -GYGG > GG-GG > GG-GG > GGGGG
+parka,True,4,4,oater > hairy > karma > parka,-G--Y > -G-Y- > YGG-G > GGGGG
+parry,True,4,4,oater > hairy > crapy > parry,-G--Y > -G-GG > -YYYG > GGGGG
+parse,True,4,4,oater > large > carve > parse,-G-YY > -GG-G > -GG-G > GGGGG
+party,True,2,2,oater > party,-GY-Y > GGGGG
+pasta,True,5,5,oater > aunty > faith > waltz > pasta,-GY-- > Y--G- > -G-G- > -G-G- > GGGGG
+paste,True,5,5,oater > baste > caste > haste > paste,-GYY- > -GGGG > -GGGG > -GGGG > GGGGG
+pasty,True,4,4,oater > aunty > hasty > pasty,-GY-- > Y--GG > -GGGG > GGGGG
+patch,True,6,6,oater > yacht > batch > latch > match > patch,-GG-- > -GYYY > -GGGG > -GGGG > -GGGG > GGGGG
+patio,True,3,3,oater > baton > patio,YGG-- > -GGY- > GGGGG
+patsy,True,3,3,oater > yacht > patsy,-GG-- > YG--Y > GGGGG
+patty,True,4,4,oater > yacht > patsy > patty,-GG-- > YG--Y > GGG-G > GGGGG
+pause,True,4,4,oater > value > cause > pause,-G-Y- > -G-YG > -GGGG > GGGGG
+payee,True,4,4,oater > navel > cagey > payee,-G-G- > -G-G- > -G-GY > GGGGG
+payer,True,4,4,oater > gaper > paler > payer,-G-GG > -GYGG > GG-GG > GGGGG
+peace,True,5,5,oater > dales > caneh > mecca > peace,-Y-Y- > -Y-Y- > YY-Y- > -G-GY > GGGGG
+peach,True,5,5,oater > dales > caneh > beach > peach,-Y-Y- > -Y-Y- > YY-YG > -GGGG > GGGGG
+pearl,True,4,4,oater > carle > learn > pearl,-Y-YY > -YYYY > YGGG- > GGGGG
+pecan,True,4,4,oater > dales > caneh > pecan,-Y-Y- > -Y-Y- > YYYY- > GGGGG
+pedal,True,3,3,oater > dales > pedal,-Y-Y- > YYYY- > GGGGG
+penal,True,6,6,oater > dales > gleam > equal > fecal > penal,-Y-Y- > -YYY- > -YYG- > Y--GG > -G-GG > GGGGG
+pence,True,6,6,oater > elsin > dunce > fence > hence > pence,---Y- > Y---Y > --GGG > -GGGG > -GGGG > GGGGG
+penne,True,4,4,oater > elsin > dunce > penne,---Y- > Y---Y > --G-G > GGGGG
+penny,True,4,4,oater > elsin > dunce > penny,---Y- > Y---Y > --G-Y > GGGGG
+perch,True,4,4,oater > spire > perky > perch,---YY > -Y-YY > GGG-- > GGGGG
+peril,True,3,3,oater > spire > peril,---YY > -YYYY > GGGGG
+perky,True,3,3,oater > spire > perky,---YY > -Y-YY > GGGGG
+pesky,True,3,3,oater > elsin > pesky,---Y- > Y-G-- > GGGGG
+pesto,True,2,2,oater > pesto,Y-YY- > GGGGG
+petal,True,4,4,oater > fetal > metal > petal,-YGY- > -GGGG > -GGGG > GGGGG
+petty,True,4,4,oater > cutie > jetty > petty,--GY- > --G-Y > -GGGG > GGGGG
+phase,True,3,3,oater > dales > phase,-Y-Y- > -Y-YY > GGGGG
+phone,True,3,3,oater > enols > phone,Y--Y- > YYG-- > GGGGG
+phony,True,3,3,oater > sonly > phony,Y---- > -YY-G > GGGGG
+photo,True,4,4,oater > shout > thong > photo,Y-Y-- > -GG-Y > YGG-- > GGGGG
+piano,True,4,4,oater > monal > axion > piano,YY--- > -YYY- > Y-YYY > GGGGG
+picky,True,4,4,oater > sulci > mincy > picky,----- > ---YY > -G-YG > GGGGG
+piece,True,4,4,oater > elsin > chide > piece,---Y- > Y--Y- > Y-Y-G > GGGGG
+piety,True,4,4,oater > islet > twice > piety,--YY- > Y--YY > Y-Y-Y > GGGGG
+piggy,True,4,4,oater > sulci > dingy > piggy,----- > ----Y > -G-GG > GGGGG
+pilot,True,4,4,oater > shout > point > pilot,Y-Y-- > --Y-G > GYY-G > GGGGG
+pinch,True,5,5,oater > sulci > winch > finch > pinch,----- > ---GY > -GGGG > -GGGG > GGGGG
+piney,True,3,3,oater > eldin > piney,---G- > Y--YY > GGGGG
+pinky,True,4,4,oater > sulci > dingy > pinky,----- > ----Y > -GG-G > GGGGG
+pinto,True,4,4,oater > shout > tonic > pinto,Y-Y-- > --Y-Y > YYGY- > GGGGG
+piper,True,5,5,oater > idler > epris > viper > piper,---GG > Y--GG > YYYY- > -GGGG > GGGGG
+pique,True,5,5,oater > elsin > chide > imbue > pique,---Y- > Y--Y- > --Y-G > Y--GG > GGGGG
+pitch,True,4,4,oater > itchy > ditch > pitch,--G-- > YYYY- > -GGGG > GGGGG
+pithy,True,3,3,oater > itchy > pithy,--G-- > YY-GG > GGGGG
+pivot,True,5,5,oater > shout > point > pilot > pivot,Y-Y-- > --Y-G > GYY-G > GG-GG > GGGGG
+pixel,True,4,4,oater > eldin > impel > pixel,---G- > YY-Y- > Y-YGG > GGGGG
+pixie,True,4,4,oater > elsin > medic > pixie,---Y- > Y--G- > -Y-G- > GGGGG
+pizza,True,3,3,oater > slain > pizza,-Y--- > --YY- > GGGGG
+place,True,5,5,oater > dales > gleam > alike > place,-Y-Y- > -YYY- > -GYY- > YG--G > GGGGG
+plaid,True,4,4,oater > slain > claim > plaid,-Y--- > -GGG- > -GGG- > GGGGG
+plain,True,3,3,oater > slain > plain,-Y--- > -GGGG > GGGGG
+plait,True,3,3,oater > slant > plait,-YY-- > -GG-G > GGGGG
+plane,True,6,6,oater > dales > gleam > alike > place > plane,-Y-Y- > -YYY- > -GYY- > YG--G > GGG-G > GGGGG
+plank,True,6,6,oater > slain > blank > clank > flank > plank,-Y--- > -GG-Y > -GGGG > -GGGG > -GGGG > GGGGG
+plant,True,3,3,oater > slant > plant,-YY-- > -GGGG > GGGGG
+plate,True,3,3,oater > least > plate,-YYY- > YYG-Y > GGGGG
+plaza,True,4,4,oater > slain > flack > plaza,-Y--- > -GG-- > -GG-- > GGGGG
+plead,True,4,4,oater > dales > pedal > plead,-Y-Y- > YYYY- > GYYGY > GGGGG
+pleat,True,5,5,oater > least > cleat > bleat > pleat,-YYY- > YYY-G > -GGGG > -GGGG > GGGGG
+plied,True,3,3,oater > eldin > plied,---G- > YGYY- > GGGGG
+plier,True,4,4,oater > idler > flier > plier,---GG > Y-YGG > -GGGG > GGGGG
+pluck,True,3,3,oater > sulci > pluck,----- > -YYG- > GGGGG
+plumb,True,4,4,oater > sulci > flunk > plumb,----- > -YY-- > -GG-- > GGGGG
+plume,True,4,4,oater > elsin > fluke > plume,---Y- > YG--- > -GG-G > GGGGG
+plump,True,5,5,oater > sulci > flunk > plumb > plump,----- > -YY-- > -GG-- > GGGG- > GGGGG
+plunk,True,4,4,oater > sulci > flunk > plunk,----- > -YY-- > -GGGG > GGGGG
+plush,True,5,5,oater > sulci > blush > flush > plush,----- > YYY-- > -GGGG > -GGGG > GGGGG
+poesy,True,4,4,oater > enols > copse > poesy,Y--Y- > Y-Y-Y > -GYGY > GGGGG
+point,True,3,3,oater > shout > point,Y-Y-- > --Y-G > GGGGG
+poise,True,4,4,oater > enols > copse > poise,Y--Y- > Y-Y-Y > -GYGG > GGGGG
+poker,True,4,4,oater > vower > poser > poker,Y--GG > -G-GG > GG-GG > GGGGG
+polar,True,3,3,oater > molar > polar,YY--G > -GGGG > GGGGG
+polka,True,3,3,oater > monal > polka,YY--- > -G-YY > GGGGG
+polyp,True,3,3,oater > sonly > polyp,Y---- > -G-YY > GGGGG
+pooch,True,4,4,oater > sonly > cough > pooch,Y---- > -G--- > YG--G > GGGGG
+poppy,True,5,5,oater > sonly > howdy > boyfs > poppy,Y---- > -G--G > -G--G > -GY-- > GGGGG
+porch,True,4,4,oater > drown > mucor > porch,Y---Y > -YY-- > --YYY > GGGGG
+poser,True,3,3,oater > vower > poser,Y--GG > -G-GG > GGGGG
+posit,True,4,4,oater > shout > foist > posit,Y-Y-- > Y-Y-G > -GYYG > GGGGG
+posse,True,5,5,oater > enols > copse > poise > posse,Y--Y- > Y-Y-Y > -GYGG > GG-GG > GGGGG
+pouch,True,4,4,oater > sonly > cough > pouch,Y---- > -G--- > YGG-G > GGGGG
+pound,False,6,,oater > sonly > ungod > bound > found > hound,Y---- > -GY-- > YY-YG > -GGGG > -GGGG > -GGGG
+pouty,True,4,4,oater > shout > junto > pouty,Y-Y-- > --YYY > -Y-GY > GGGGG
+power,True,6,6,oater > vower > cower > lower > mower > power,Y--GG > -GGGG > -GGGG > -GGGG > -GGGG > GGGGG
+prank,True,5,5,oater > cards > brain > frank > prank,-Y--Y > -YY-- > -GG-Y > -GGGG > GGGGG
+prawn,True,4,4,oater > cards > brain > prawn,-Y--Y > -YY-- > -GG-G > GGGGG
+preen,True,3,3,oater > pried > preen,---GY > GG-G- > GGGGG
+press,True,3,3,oater > spire > press,---YY > YY-YY > GGGGG
+price,True,4,4,oater > spire > gripe > price,---YY > -YGYG > -GGYG > GGGGG
+prick,True,4,4,oater > cursi > brick > prick,----Y > Y-Y-Y > -GGGG > GGGGG
+pride,True,5,5,oater > spire > gripe > price > pride,---YY > -YGYG > -GGYG > GGG-G > GGGGG
+pried,True,2,2,oater > pried,---GY > GGGGG
+prime,True,6,6,oater > spire > gripe > price > pride > prime,---YY > -YGYG > -GGYG > GGG-G > GGG-G > GGGGG
+primo,True,3,3,oater > drown > primo,Y---Y > -GY-- > GGGGG
+print,True,3,3,oater > fruit > print,--Y-Y > -G-YG > GGGGG
+prior,True,4,4,oater > curio > vigor > prior,Y---G > --YYY > -Y-GG > GGGGG
+prism,True,4,4,oater > cursi > brisk > prism,----Y > --YGY > -GGG- > GGGGG
+privy,True,4,4,oater > cursi > grind > privy,----Y > --Y-Y > -GG-- > GGGGG
+prize,False,6,,oater > spire > gripe > price > pride > prime,---YY > -YGYG > -GGYG > GGG-G > GGG-G > GGG-G
+probe,True,3,3,oater > prose > probe,Y--YY > GGG-G > GGGGG
+prone,True,4,4,oater > prose > probe > prone,Y--YY > GGG-G > GGG-G > GGGGG
+prong,True,4,4,oater > drown > crony > prong,Y---Y > -GG-Y > -GGG- > GGGGG
+proof,True,6,6,oater > drown > brock > group > proxy > proof,Y---Y > -GG-- > -GG-- > -GG-Y > GGG-- > GGGGG
+prose,True,2,2,oater > prose,Y--YY > GGGGG
+proud,True,3,3,oater > drown > proud,Y---Y > YGG-- > GGGGG
+prove,True,5,5,oater > prose > probe > prone > prove,Y--YY > GGG-G > GGG-G > GGG-G > GGGGG
+prowl,True,4,4,oater > drown > growl > prowl,Y---Y > -GGG- > -GGGG > GGGGG
+proxy,True,5,5,oater > drown > brock > group > proxy,Y---Y > -GG-- > -GG-- > -GG-Y > GGGGG
+prude,True,3,3,oater > spire > prude,---YY > -Y-YG > GGGGG
+prune,True,4,4,oater > spire > prude > prune,---YY > -Y-YG > GGG-G > GGGGG
+psalm,True,3,3,oater > slain > psalm,-Y--- > YYG-- > GGGGG
+pubic,True,3,3,oater > sulci > pubic,----- > -G-YY > GGGGG
+pudgy,True,4,4,oater > sulci > dumpy > pudgy,----- > -G--- > YG-YG > GGGGG
+puffy,True,4,4,oater > sulci > dumpy > puffy,----- > -G--- > -G-YG > GGGGG
+pulpy,True,5,5,oater > sulci > bulky > duply > pulpy,----- > -GG-- > -GG-G > -GYYG > GGGGG
+pulse,True,4,4,oater > elsin > welsh > pulse,---Y- > YYY-- > -YGG- > GGGGG
+punch,True,5,5,oater > sulci > bunch > munch > punch,----- > -G-G- > -GGGG > -GGGG > GGGGG
+pupal,True,4,4,oater > slain > layup > pupal,-Y--- > -YY-- > YY-YY > GGGGG
+pupil,True,4,4,oater > sulci > build > pupil,----- > -GY-Y > -GYY- > GGGGG
+puppy,True,5,5,oater > sulci > dumpy > guppy > puppy,----- > -G--- > -G-GG > -GGGG > GGGGG
+puree,True,3,3,oater > pried > puree,---GY > GY-G- > GGGGG
+purer,True,4,4,oater > idler > super > purer,---GG > ---GG > -GYGG > GGGGG
+purge,True,4,4,oater > spire > prude > purge,---YY > -Y-YG > GYY-G > GGGGG
+purse,True,3,3,oater > spire > purse,---YY > YY-YG > GGGGG
+pushy,True,6,6,oater > sulci > husky > bushy > mushy > pushy,----- > YG--- > YGG-G > -GGGG > -GGGG > GGGGG
+putty,True,4,4,oater > itchy > punty > putty,--G-- > -Y--G > GG-GG > GGGGG
+pygmy,True,4,4,oater > sulci > nymph > pygmy,----- > ----- > -GYY- > GGGGG
+quack,True,4,4,oater > slain > whack > quack,-Y--- > --G-- > --GGG > GGGGG
+quail,True,3,3,oater > slain > quail,-Y--- > -YGG- > GGGGG
+quake,True,5,5,oater > dales > caneh > image > quake,-Y-Y- > -Y-Y- > -Y-Y- > --G-G > GGGGG
+qualm,True,4,4,oater > slain > chalk > qualm,-Y--- > -YG-- > --GG- > GGGGG
+quark,True,4,4,oater > cards > brain > quark,-Y--Y > -YY-- > -YG-- > GGGGG
+quart,True,4,4,oater > airts > craft > quart,-YY-Y > Y-YY- > -YG-G > GGGGG
+quash,True,4,4,oater > slain > chasm > quash,-Y--- > Y-G-- > -YGG- > GGGGG
+quasi,True,3,3,oater > slain > quasi,-Y--- > Y-GY- > GGGGG
+queen,True,4,4,oater > eldin > mensh > queen,---G- > Y---G > -YY-- > GGGGG
+queer,True,5,5,oater > idler > super > buyer > queer,---GG > ---GG > -G-GG > -G-GG > GGGGG
+quell,True,5,5,oater > elsin > belch > dwell > quell,---Y- > YY--- > -YY-- > --GGG > GGGGG
+query,True,4,4,oater > spire > decry > query,---YY > ---GY > -Y-GG > GGGGG
+quest,True,5,5,oater > islet > scent > guest > quest,--YY- > -Y-YG > Y-G-G > -GGGG > GGGGG
+queue,True,4,4,oater > elsin > budge > queue,---Y- > Y---- > -G--G > GGGGG
+quick,True,4,4,oater > sulci > juicy > quick,----- > -G-GY > -GGG- > GGGGG
+quiet,True,3,3,oater > islet > quiet,--YG- > Y--GG > GGGGG
+quill,True,4,4,oater > sulci > build > quill,----- > -GY-Y > -GGG- > GGGGG
+quilt,True,5,5,oater > inust > built > guilt > quilt,--Y-- > Y-Y-G > -GGGG > -GGGG > GGGGG
+quirk,True,3,3,oater > cursi > quirk,----Y > -GY-Y > GGGGG
+quite,True,4,4,oater > islet > twice > quite,--YY- > Y--YY > Y-G-G > GGGGG
+quota,True,3,3,oater > bloat > quota,YYY-- > --GYY > GGGGG
+quote,True,3,3,oater > pesto > quote,Y-YY- > -Y-GY > GGGGG
+quoth,True,3,3,oater > shout > quoth,Y-Y-- > -YGYY > GGGGG
+rabbi,True,4,4,oater > hairy > rabid > rabbi,-G--Y > -GYY- > GGGY- > GGGGG
+rabid,True,3,3,oater > hairy > rabid,-G--Y > -GYY- > GGGGG
+racer,False,6,,oater > gaper > baker > safer > layer > waver,-G-GG > -G-GG > -G-GG > -G-GG > -G-GG > -G-GG
+radar,True,3,3,oater > nadir > radar,-G--G > -GG-G > GGGGG
+radii,True,4,4,oater > hairy > rabid > radii,-G--Y > -GYY- > GG-GY > GGGGG
+radio,True,3,3,oater > acorn > radio,YG--Y > Y-YY- > GGGGG
+rainy,True,3,3,oater > hairy > rainy,-G--Y > -GGYG > GGGGG
+raise,True,3,3,oater > large > raise,-G-YY > -GY-G > GGGGG
+rajah,True,5,5,oater > hairy > march > ralph > rajah,-G--Y > YG-Y- > -GY-G > GG--G > GGGGG
+rally,True,5,5,oater > hairy > randy > raspy > rally,-G--Y > -G-YG > GG--G > GG--G > GGGGG
+ralph,True,4,4,oater > hairy > march > ralph,-G--Y > YG-Y- > -GY-G > GGGGG
+ramen,True,2,2,oater > ramen,-G-GY > GGGGG
+ranch,True,4,4,oater > hairy > march > ranch,-G--Y > YG-Y- > -GYGG > GGGGG
+randy,True,3,3,oater > hairy > randy,-G--Y > -G-YG > GGGGG
+range,True,3,3,oater > large > range,-G-YY > -GYGG > GGGGG
+rapid,True,4,4,oater > hairy > rabid > rapid,-G--Y > -GYY- > GG-GG > GGGGG
+rarer,False,6,,oater > gaper > baker > safer > layer > waver,-G-GG > -G-GG > -G-GG > -G-GG > -G-GG > -G-GG
+raspy,True,4,4,oater > hairy > randy > raspy,-G--Y > -G-YG > GG--G > GGGGG
+ratio,True,2,2,oater > ratio,YGG-Y > GGGGG
+ratty,True,2,2,oater > ratty,-GG-Y > GGGGG
+raven,True,3,3,oater > ramen > raven,-G-GY > GG-GG > GGGGG
+rayon,True,4,4,oater > acorn > baron > rayon,YG--Y > Y-YYG > -GYGG > GGGGG
+razor,True,4,4,oater > valor > major > razor,YG--G > -G-GG > -G-GG > GGGGG
+reach,True,3,3,oater > carle > reach,-Y-YY > YYY-Y > GGGGG
+react,True,3,3,oater > crate > react,-YYYY > YYGYY > GGGGG
+ready,True,4,4,oater > carle > beard > ready,-Y-YY > -YY-Y > -GGYY > GGGGG
+realm,True,3,3,oater > carle > realm,-Y-YY > -YYGY > GGGGG
+rearm,True,5,5,oater > carle > beard > weary > rearm,-Y-YY > -YY-Y > -GGG- > -GGG- > GGGGG
+rebar,True,4,4,oater > abers > debar > rebar,-Y-YG > YYYY- > -GGGG > GGGGG
+rebel,True,4,4,oater > pried > screw > rebel,---GY > -Y-G- > --YG- > GGGGG
+rebus,True,4,4,oater > spire > fresh > rebus,---YY > Y--YY > -YYY- > GGGGG
+rebut,True,4,4,oater > trice > berth > rebut,--YYY > YY--Y > YGYY- > GGGGG
+recap,True,4,4,oater > carle > reach > recap,-Y-YY > YYY-Y > GGYY- > GGGGG
+recur,True,3,3,oater > demur > recur,---YG > -G-GG > GGGGG
+recut,True,3,3,oater > trice > recut,--YYY > YY-YY > GGGGG
+reedy,True,4,4,oater > spire > nerdy > reedy,---YY > ---YY > -GYGG > GGGGG
+refer,True,5,5,oater > idler > super > ferny > refer,---GG > ---GG > ---GG > YGY-- > GGGGG
+refit,True,4,4,oater > trice > merit > refit,--YYY > YYY-Y > -GYGG > GGGGG
+regal,True,4,4,oater > carle > learn > regal,-Y-YY > -YYYY > YGYY- > GGGGG
+rehab,True,4,4,oater > carle > beard > rehab,-Y-YY > -YY-Y > YGYY- > GGGGG
+reign,True,3,3,oater > spire > reign,---YY > --GYY > GGGGG
+relax,True,5,5,oater > carle > learn > regal > relax,-Y-YY > -YYYY > YGYY- > GG-GY > GGGGG
+relay,True,6,6,oater > carle > learn > regal > relax > relay,-Y-YY > -YYYY > YGYY- > GG-GY > GGGG- > GGGGG
+relic,True,3,3,oater > spire > relic,---YY > --YYY > GGGGG
+remit,True,4,4,oater > trice > merit > remit,--YYY > YYY-Y > YGYGG > GGGGG
+renal,True,4,4,oater > carle > learn > renal,-Y-YY > -YYYY > YGYYY > GGGGG
+renew,True,4,4,oater > pried > screw > renew,---GY > -Y-G- > --YGG > GGGGG
+repay,True,4,4,oater > carle > beard > repay,-Y-YY > -YY-Y > -GYY- > GGGGG
+repel,True,4,4,oater > pried > lerps > repel,---GY > YY-G- > YGYY- > GGGGG
+reply,True,4,4,oater > spire > perky > reply,---YY > -Y-YY > YGY-G > GGGGG
+rerun,True,4,4,oater > spire > nerdy > rerun,---YY > ---YY > YGG-- > GGGGG
+reset,True,4,4,oater > ither > egret > reset,--YGY > -Y-GY > Y-YGG > GGGGG
+resin,True,3,3,oater > spire > resin,---YY > Y-YYY > GGGGG
+retch,True,3,3,oater > entry > retch,--GYY > Y-GY- > GGGGG
+retro,True,3,3,oater > metro > retro,Y-GYY > -GGGG > GGGGG
+retry,True,3,3,oater > entry > retry,--GYY > Y-GGG > GGGGG
+reuse,True,4,4,oater > spire > curse > reuse,---YY > Y--YG > -YYGG > GGGGG
+revel,True,5,5,oater > pried > screw > rebel > revel,---GY > -Y-G- > --YG- > GG-GG > GGGGG
+revue,True,4,4,oater > spire > curve > revue,---YY > ---YG > -YYYG > GGGGG
+rhino,True,4,4,oater > drown > horny > rhino,Y---Y > -YY-Y > YYYG- > GGGGG
+rhyme,True,4,4,oater > spire > curve > rhyme,---YY > ---YG > --Y-G > GGGGG
+rider,True,5,5,oater > idler > cider > wider > rider,---GG > YY-GG > -GGGG > -GGGG > GGGGG
+ridge,True,4,4,oater > spire > dirge > ridge,---YY > --YYG > YGYGG > GGGGG
+rifle,True,4,4,oater > spire > dirge > rifle,---YY > --YYG > -GY-G > GGGGG
+right,True,4,4,oater > fruit > shirt > right,--Y-Y > -Y-YG > -YYYG > GGGGG
+rigid,True,4,4,oater > cursi > grind > rigid,----Y > --Y-Y > YYY-G > GGGGG
+rigor,True,4,4,oater > curio > vigor > rigor,Y---G > --YYY > -GGGG > GGGGG
+rinse,True,3,3,oater > spire > rinse,---YY > Y-YYG > GGGGG
+ripen,True,3,3,oater > pried > ripen,---GY > YYYG- > GGGGG
+riper,True,6,6,oater > idler > epris > viper > piper > riper,---GG > Y--GG > YYYY- > -GGGG > -GGGG > GGGGG
+risen,True,3,3,oater > pried > risen,---GY > -YYG- > GGGGG
+riser,True,6,6,oater > idler > epris > miser > wiser > riser,---GG > Y--GG > Y-YYY > -GGGG > -GGGG > GGGGG
+risky,True,3,3,oater > cursi > risky,----Y > --YYY > GGGGG
+rival,True,4,4,oater > cards > brain > rival,-Y--Y > -YY-- > -YYY- > GGGGG
+river,True,6,6,oater > idler > epris > finer > giver > river,---GG > Y--GG > Y-YY- > -G-GG > -GGGG > GGGGG
+rivet,True,3,3,oater > ither > rivet,--YGY > YY-GY > GGGGG
+roach,True,4,4,oater > acorn > coral > roach,YY--Y > YYYY- > YGYY- > GGGGG
+roast,True,3,3,oater > abort > roast,YYY-Y > Y-YYG > GGGGG
+robin,True,4,4,oater > drown > mourn > robin,Y---Y > -YY-G > -G-YG > GGGGG
+robot,True,3,3,oater > short > robot,Y-Y-Y > --YYG > GGGGG
+rocky,True,4,4,oater > drown > mucor > rocky,Y---Y > -YY-- > --GYY > GGGGG
+rodeo,True,2,2,oater > rodeo,Y--GY > GGGGG
+roger,True,5,5,oater > vower > poser > goner > roger,Y--GG > -G-GG > -G-GG > YG-GG > GGGGG
+rogue,True,4,4,oater > prose > forge > rogue,Y--YY > -YY-G > -GYYG > GGGGG
+roomy,True,4,4,oater > drown > glory > roomy,Y---Y > -YG-- > --GYG > GGGGG
+roost,True,4,4,oater > short > frost > roost,Y-Y-Y > Y-GYG > -YGGG > GGGGG
+rotor,True,3,3,oater > tumor > rotor,Y-G-G > Y--GG > GGGGG
+rouge,True,4,4,oater > prose > forge > rouge,Y--YY > -YY-G > -GYGG > GGGGG
+rough,True,4,4,oater > drown > mucor > rough,Y---Y > -YY-- > -Y-YY > GGGGG
+round,True,3,3,oater > drown > round,Y---Y > YYY-Y > GGGGG
+rouse,True,4,4,oater > prose > horse > rouse,Y--YY > -YYGG > -GYGG > GGGGG
+route,True,3,3,oater > forte > route,Y-YYY > -GYGG > GGGGG
+rover,False,6,,oater > vower > cover > hover > lover > mover,Y--GG > YG-GG > -GGGG > -GGGG > -GGGG > -GGGG
+rowdy,True,3,3,oater > drown > rowdy,Y---Y > YYYY- > GGGGG
+rower,False,6,,oater > vower > cower > lower > mower > power,Y--GG > -GGGG > -GGGG > -GGGG > -GGGG > -GGGG
+royal,True,3,3,oater > acorn > royal,YY--Y > Y-YY- > GGGGG
+ruddy,True,4,4,oater > cursi > rugby > ruddy,----Y > -GY-- > GG--G > GGGGG
+ruder,True,4,4,oater > idler > under > ruder,---GG > -Y-GG > Y-GGG > GGGGG
+rugby,True,3,3,oater > cursi > rugby,----Y > -GY-- > GGGGG
+ruler,True,3,3,oater > idler > ruler,---GG > --GGG > GGGGG
+rumba,True,4,4,oater > cards > brain > rumba,-Y--Y > -YY-- > YYY-- > GGGGG
+rumor,True,4,4,oater > curio > humor > rumor,Y---G > -GY-Y > -GGGG > GGGGG
+rupee,True,4,4,oater > pried > lerps > rupee,---GY > YY-G- > -YYY- > GGGGG
+rural,True,4,4,oater > cards > mural > rural,-Y--Y > -YG-- > -GGGG > GGGGG
+rusty,True,3,3,oater > fruit > rusty,--Y-Y > -YY-Y > GGGGG
+sadly,True,5,5,oater > inlay > badly > madly > sadly,-G--- > --YYG > -GGGG > -GGGG > GGGGG
+safer,True,4,4,oater > gaper > baker > safer,-G-GG > -G-GG > -G-GG > GGGGG
+saint,True,5,5,oater > aunty > faint > paint > saint,-GY-- > Y-YY- > -GGGG > -GGGG > GGGGG
+salad,True,3,3,oater > inlay > salad,-G--- > --GG- > GGGGG
+sally,True,4,4,oater > inlay > palsy > sally,-G--- > --GYG > -GGYG > GGGGG
+salon,True,4,4,oater > ascon > mason > salon,YG--- > YY-GG > -GYGG > GGGGG
+salsa,True,3,3,oater > inlay > salsa,-G--- > --GY- > GGGGG
+salty,True,4,4,oater > aunty > hasty > salty,-GY-- > Y--GG > -GYGG > GGGGG
+salve,True,4,4,oater > value > halve > salve,-G-Y- > YGG-G > -GGGG > GGGGG
+salvo,True,3,3,oater > ascon > salvo,YG--- > YY-Y- > GGGGG
+sandy,True,5,5,oater > inlay > candy > handy > sandy,-G--- > -Y-YG > -GGGG > -GGGG > GGGGG
+saner,True,5,5,oater > gaper > baker > safer > saner,-G-GG > -G-GG > -G-GG > GG-GG > GGGGG
+sappy,True,4,4,oater > inlay > cadgy > sappy,-G--- > ---YG > -G--G > GGGGG
+sassy,True,6,6,oater > inlay > cadgy > sappy > savvy > sassy,-G--- > ---YG > -G--G > GG--G > GG--G > GGGGG
+satin,True,4,4,oater > yacht > lants > satin,-GG-- > -G--Y > -GYYY > GGGGG
+satyr,True,2,2,oater > satyr,-GG-G > GGGGG
+sauce,True,4,4,oater > value > cause > sauce,-G-Y- > -G-YG > YGGYG > GGGGG
+saucy,True,4,4,oater > inlay > cadgy > saucy,-G--- > ---YG > YG--G > GGGGG
+sauna,True,4,4,oater > inlay > fanum > sauna,-G--- > -Y-Y- > -GYY- > GGGGG
+saute,True,3,3,oater > baste > saute,-GYY- > -GYGG > GGGGG
+savor,True,4,4,oater > valor > favor > savor,YG--G > YG-GG > -GGGG > GGGGG
+savoy,True,3,3,oater > ascon > savoy,YG--- > YY-G- > GGGGG
+savvy,True,5,5,oater > inlay > cadgy > sappy > savvy,-G--- > ---YG > -G--G > GG--G > GGGGG
+scald,True,4,4,oater > slain > chals > scald,-Y--- > GYG-- > Y-GGY > GGGGG
+scale,True,4,4,oater > dales > leash > scale,-Y-Y- > -YYYY > YYGY- > GGGGG
+scalp,True,5,5,oater > slain > chals > scald > scalp,-Y--- > GYG-- > Y-GGY > GGGG- > GGGGG
+scaly,True,6,6,oater > slain > chals > scald > scalp > scaly,-Y--- > GYG-- > Y-GGY > GGGG- > GGGG- > GGGGG
+scamp,True,4,4,oater > slain > chams > scamp,-Y--- > G-G-- > Y-GGY > GGGGG
+scant,True,3,3,oater > slant > scant,-YY-- > G-GGG > GGGGG
+scare,True,4,4,oater > carle > brace > scare,-Y-YY > YYY-G > -YGYG > GGGGG
+scarf,True,3,3,oater > cards > scarf,-Y--Y > YYY-Y > GGGGG
+scary,True,4,4,oater > cards > scarf > scary,-Y--Y > YYY-Y > GGGG- > GGGGG
+scene,True,4,4,oater > elsin > spend > scene,---Y- > Y-Y-Y > G-GG- > GGGGG
+scent,True,3,3,oater > islet > scent,--YY- > -Y-YG > GGGGG
+scion,True,4,4,oater > sonly > powns > scion,Y---- > GYY-- > -Y-YY > GGGGG
+scoff,True,4,4,oater > sonly > pocks > scoff,Y---- > GY--- > -YY-Y > GGGGG
+scold,True,3,3,oater > sonly > scold,Y---- > GY-G- > GGGGG
+scone,True,3,3,oater > enols > scone,Y--Y- > YYG-Y > GGGGG
+scoop,True,4,4,oater > sonly > pocks > scoop,Y---- > GY--- > YYY-Y > GGGGG
+scope,True,4,4,oater > enols > chose > scope,Y--Y- > Y-G-Y > Y-GYG > GGGGG
+score,True,3,3,oater > prose > score,Y--YY > -YGYG > GGGGG
+scorn,True,3,3,oater > drown > scorn,Y---Y > -YG-G > GGGGG
+scour,True,3,3,oater > curio > scour,Y---G > YYY-Y > GGGGG
+scout,True,3,3,oater > shout > scout,Y-Y-- > G-GGG > GGGGG
+scowl,True,4,4,oater > sonly > spoil > scowl,Y---- > GY-Y- > G-G-G > GGGGG
+scram,True,3,3,oater > cards > scram,-Y--Y > YYG-Y > GGGGG
+scrap,True,4,4,oater > cards > scram > scrap,-Y--Y > YYG-Y > GGGG- > GGGGG
+scree,True,4,4,oater > pried > screw > scree,---GY > -Y-G- > GGGG- > GGGGG
+screw,True,3,3,oater > pried > screw,---GY > -Y-G- > GGGGG
+scrub,True,3,3,oater > cursi > scrub,----Y > YYGY- > GGGGG
+scrum,True,4,4,oater > cursi > scrub > scrum,----Y > YYGY- > GGGG- > GGGGG
+scuba,True,3,3,oater > slain > scuba,-Y--- > G-Y-- > GGGGG
+sedan,True,4,4,oater > dales > aside > sedan,-Y-Y- > YY-YY > YY-YY > GGGGG
+seedy,True,4,4,oater > elsin > degus > seedy,---Y- > Y-Y-- > YG--Y > GGGGG
+segue,True,4,4,oater > elsin > degus > segue,---Y- > Y-Y-- > -GGGY > GGGGG
+seize,True,5,5,oater > elsin > guise > spice > seize,---Y- > Y-YY- > --GYG > G-G-G > GGGGG
+semen,True,4,4,oater > eldin > mensh > semen,---G- > Y---G > YGYY- > GGGGG
+sense,True,4,4,oater > elsin > spend > sense,---Y- > Y-Y-Y > G-YY- > GGGGG
+sepia,True,4,4,oater > dales > phase > sepia,-Y-Y- > -Y-YY > Y-YYY > GGGGG
+serif,True,3,3,oater > spire > serif,---YY > G-YYY > GGGGG
+serum,True,3,3,oater > spire > serum,---YY > G--YY > GGGGG
+serve,True,4,4,oater > spire > surge > serve,---YY > G--YG > G-G-G > GGGGG
+setup,True,4,4,oater > cutie > fetus > setup,--GY- > -YG-Y > -GGGY > GGGGG
+seven,True,4,4,oater > eldin > mensh > seven,---G- > Y---G > -GYY- > GGGGG
+sever,True,5,5,oater > idler > super > herns > sever,---GG > ---GG > G--GG > -GY-Y > GGGGG
+sewer,True,6,6,oater > idler > super > herns > sever > sewer,---GG > ---GG > G--GG > -GY-Y > GG-GG > GGGGG
+shack,True,4,4,oater > slain > chams > shack,-Y--- > G-G-- > YGG-Y > GGGGG
+shade,True,4,4,oater > dales > aside > shade,-Y-Y- > YY-YY > YY-GG > GGGGG
+shady,True,4,4,oater > slain > chams > shady,-Y--- > G-G-- > -GG-Y > GGGGG
+shaft,True,3,3,oater > slant > shaft,-YY-- > G-G-G > GGGGG
+shake,True,4,4,oater > dales > phase > shake,-Y-Y- > -Y-YY > -GGYG > GGGGG
+shaky,True,5,5,oater > slain > chams > shady > shaky,-Y--- > G-G-- > -GG-Y > GGG-G > GGGGG
+shale,True,4,4,oater > dales > leash > shale,-Y-Y- > -YYYY > YYGYY > GGGGG
+shall,True,4,4,oater > slain > chals > shall,-Y--- > GYG-- > -GGGY > GGGGG
+shalt,True,3,3,oater > slant > shalt,-YY-- > GYG-G > GGGGG
+shame,True,5,5,oater > dales > phase > shake > shame,-Y-Y- > -Y-YY > -GGYG > GGG-G > GGGGG
+shank,True,3,3,oater > slain > shank,-Y--- > G-G-Y > GGGGG
+shape,True,4,4,oater > dales > phase > shape,-Y-Y- > -Y-YY > YGGYG > GGGGG
+shard,True,3,3,oater > cards > shard,-Y--Y > -YYYY > GGGGG
+share,True,4,4,oater > carle > agers > share,-Y-YY > -YY-G > Y-YGY > GGGGG
+shark,True,4,4,oater > cards > sharp > shark,-Y--Y > -YY-Y > GGGG- > GGGGG
+sharp,True,3,3,oater > cards > sharp,-Y--Y > -YY-Y > GGGGG
+shave,True,6,6,oater > dales > phase > shake > shame > shave,-Y-Y- > -Y-YY > -GGYG > GGG-G > GGG-G > GGGGG
+shawl,True,4,4,oater > slain > chals > shawl,-Y--- > GYG-- > -GGYY > GGGGG
+shear,True,3,3,oater > abers > shear,-Y-YG > Y-GYY > GGGGG
+sheen,True,4,4,oater > eldin > mensh > sheen,---G- > Y---G > -YYYY > GGGGG
+sheep,True,4,4,oater > eldin > pechs > sheep,---G- > Y---- > YY-YY > GGGGG
+sheer,True,5,5,oater > idler > super > herns > sheer,---GG > ---GG > G--GG > YYY-Y > GGGGG
+sheet,True,5,5,oater > islet > unset > thews > sheet,--YG- > -Y-GG > --YGG > YGG-Y > GGGGG
+sheik,True,3,3,oater > elsin > sheik,---Y- > Y-YG- > GGGGG
+shelf,True,4,4,oater > elsin > welsh > shelf,---Y- > YYY-- > -YYYY > GGGGG
+shell,True,5,5,oater > elsin > welsh > shelf > shell,---Y- > YYY-- > -YYYY > GGGG- > GGGGG
+shied,True,3,3,oater > eldin > shied,---G- > Y-YY- > GGGGG
+shift,True,4,4,oater > inust > spilt > shift,--Y-- > Y--YG > G-G-G > GGGGG
+shine,True,4,4,oater > elsin > snipe > shine,---Y- > Y-YYY > GYG-G > GGGGG
+shiny,True,4,4,oater > sulci > spiny > shiny,----- > G---Y > G-GGG > GGGGG
+shire,True,3,3,oater > spire > shire,---YY > G-GGG > GGGGG
+shirk,True,4,4,oater > cursi > risky > shirk,----Y > --YYY > YYYY- > GGGGG
+shirt,True,3,3,oater > fruit > shirt,--Y-Y > -Y-YG > GGGGG
+shoal,True,3,3,oater > monal > shoal,YY--- > -Y-GG > GGGGG
+shock,True,4,4,oater > sonly > pocks > shock,Y---- > GY--- > -YYYY > GGGGG
+shone,True,4,4,oater > enols > scone > shone,Y--Y- > YYG-Y > G-GGG > GGGGG
+shook,True,4,4,oater > sonly > pocks > shook,Y---- > GY--- > -Y-YY > GGGGG
+shoot,True,3,3,oater > shout > shoot,Y-Y-- > GGG-G > GGGGG
+shore,True,4,4,oater > prose > score > shore,Y--YY > -YGYG > G-GGG > GGGGG
+shorn,True,4,4,oater > drown > scorn > shorn,Y---Y > -YG-G > G-GGG > GGGGG
+short,True,2,2,oater > short,Y-Y-Y > GGGGG
+shout,True,2,2,oater > shout,Y-Y-- > GGGGG
+shove,True,4,4,oater > enols > chose > shove,Y--Y- > Y-G-Y > -GGYG > GGGGG
+shown,True,4,4,oater > sonly > powns > shown,Y---- > GYY-- > -YYYY > GGGGG
+showy,True,3,3,oater > sonly > showy,Y---- > GY--G > GGGGG
+shrew,True,4,4,oater > pried > screw > shrew,---GY > -Y-G- > G-GGG > GGGGG
+shrub,True,3,3,oater > cursi > shrub,----Y > -YGY- > GGGGG
+shrug,True,4,4,oater > cursi > shrub > shrug,----Y > -YGY- > GGGG- > GGGGG
+shuck,True,3,3,oater > sulci > shuck,----- > GY-G- > GGGGG
+shunt,True,3,3,oater > inust > shunt,--Y-- > -YGYG > GGGGG
+shush,True,4,4,oater > sulci > spunk > shush,----- > GY--- > G-G-- > GGGGG
+shyly,True,3,3,oater > sulci > shyly,----- > G-Y-- > GGGGG
+siege,True,4,4,oater > elsin > guise > siege,---Y- > Y-YY- > Y-YYG > GGGGG
+sieve,True,4,4,oater > elsin > guise > sieve,---Y- > Y-YY- > --YYG > GGGGG
+sight,True,4,4,oater > inust > spilt > sight,--Y-- > Y--YG > G-Y-G > GGGGG
+sigma,True,3,3,oater > slain > sigma,-Y--- > G-YY- > GGGGG
+silky,True,3,3,oater > sulci > silky,----- > G-G-Y > GGGGG
+silly,True,4,4,oater > sulci > silky > silly,----- > G-G-Y > GGG-G > GGGGG
+since,True,4,4,oater > elsin > snipe > since,---Y- > Y-YYY > GYY-G > GGGGG
+sinew,True,4,4,oater > eldin > piney > sinew,---G- > Y--YY > -GGG- > GGGGG
+singe,True,5,5,oater > elsin > snipe > since > singe,---Y- > Y-YYY > GYY-G > GGG-G > GGGGG
+siren,True,4,4,oater > pried > risen > siren,---GY > -YYG- > YGYGG > GGGGG
+sissy,True,4,4,oater > sulci > spiny > sissy,----- > G---Y > G-Y-G > GGGGG
+sixth,True,3,3,oater > inust > sixth,--Y-- > Y--YY > GGGGG
+sixty,True,4,4,oater > inust > sixth > sixty,--Y-- > Y--YY > GGGG- > GGGGG
+skate,True,3,3,oater > least > skate,-YYY- > -YGYY > GGGGG
+skier,True,5,5,oater > idler > epris > miser > skier,---GG > Y--GG > Y-YYY > -YYGG > GGGGG
+skiff,True,5,5,oater > sulci > spiny > whisk > skiff,----- > G---Y > G-G-- > --GYY > GGGGG
+skill,True,4,4,oater > sulci > slink > skill,----- > G-Y-Y > GYG-Y > GGGGG
+skimp,True,4,4,oater > sulci > spiny > skimp,----- > G---Y > GYG-- > GGGGG
+skirt,True,4,4,oater > fruit > shirt > skirt,--Y-Y > -Y-YG > G-GGG > GGGGG
+skulk,True,4,4,oater > sulci > slunk > skulk,----- > GYY-- > GYG-G > GGGGG
+skull,True,4,4,oater > sulci > slunk > skull,----- > GYY-- > GYG-Y > GGGGG
+skunk,True,4,4,oater > sulci > spunk > skunk,----- > GY--- > G-GGG > GGGGG
+slack,True,3,3,oater > slain > slack,-Y--- > GGG-- > GGGGG
+slain,True,2,2,oater > slain,-Y--- > GGGGG
+slang,True,3,3,oater > slain > slang,-Y--- > GGG-Y > GGGGG
+slant,True,2,2,oater > slant,-YY-- > GGGGG
+slash,True,4,4,oater > slain > slack > slash,-Y--- > GGG-- > GGG-- > GGGGG
+slate,True,3,3,oater > least > slate,-YYY- > YYGYY > GGGGG
+slave,True,5,5,oater > dales > leash > scale > slave,-Y-Y- > -YYYY > YYGY- > G-GYG > GGGGG
+sleek,True,4,4,oater > eldin > kelps > sleek,---G- > YG--- > YYY-Y > GGGGG
+sleep,True,4,4,oater > eldin > kelps > sleep,---G- > YG--- > -YYYY > GGGGG
+sleet,True,3,3,oater > islet > sleet,--YG- > -YYGG > GGGGG
+slept,True,3,3,oater > islet > slept,--YY- > -YYYG > GGGGG
+slice,True,3,3,oater > elsin > slice,---Y- > YGYY- > GGGGG
+slick,True,3,3,oater > sulci > slick,----- > G-YGY > GGGGG
+slide,True,4,4,oater > elsin > slice > slide,---Y- > YGYY- > GGG-G > GGGGG
+slime,True,5,5,oater > elsin > slice > slide > slime,---Y- > YGYY- > GGG-G > GGG-G > GGGGG
+slimy,True,4,4,oater > sulci > slink > slimy,----- > G-Y-Y > GGG-- > GGGGG
+sling,True,4,4,oater > sulci > slink > sling,----- > G-Y-Y > GGGG- > GGGGG
+slink,True,3,3,oater > sulci > slink,----- > G-Y-Y > GGGGG
+sloop,True,4,4,oater > sonly > spoil > sloop,Y---- > GY-Y- > GYG-Y > GGGGG
+slope,True,4,4,oater > enols > close > slope,Y--Y- > Y-GYY > -GGYG > GGGGG
+slosh,True,4,4,oater > sonly > spoil > slosh,Y---- > GY-Y- > G-G-Y > GGGGG
+sloth,True,3,3,oater > shout > sloth,Y-Y-- > GYG-Y > GGGGG
+slump,True,4,4,oater > sulci > slunk > slump,----- > GYY-- > GGG-- > GGGGG
+slung,True,4,4,oater > sulci > slunk > slung,----- > GYY-- > GGGG- > GGGGG
+slunk,True,3,3,oater > sulci > slunk,----- > GYY-- > GGGGG
+slurp,True,3,3,oater > cursi > slurp,----Y > -YYY- > GGGGG
+slush,True,5,5,oater > sulci > slunk > slump > slush,----- > GYY-- > GGG-- > GGG-- > GGGGG
+slyly,True,4,4,oater > sulci > shyly > slyly,----- > G-Y-- > G-GGG > GGGGG
+smack,True,4,4,oater > slain > chams > smack,-Y--- > G-G-- > Y-GYY > GGGGG
+small,True,4,4,oater > slain > chals > small,-Y--- > GYG-- > --GGY > GGGGG
+smart,True,3,3,oater > airts > smart,-YY-Y > Y-YYY > GGGGG
+smash,True,4,4,oater > slain > chams > smash,-Y--- > G-G-- > -YGYY > GGGGG
+smear,True,4,4,oater > abers > shear > smear,-Y-YG > Y-GYY > G-GGG > GGGGG
+smell,True,4,4,oater > elsin > welsh > smell,---Y- > YYY-- > -YYY- > GGGGG
+smelt,True,4,4,oater > islet > slept > smelt,--YY- > -YYYG > GYG-G > GGGGG
+smile,True,3,3,oater > elsin > smile,---Y- > YYYY- > GGGGG
+smirk,True,5,5,oater > cursi > risky > shirk > smirk,----Y > --YYY > YYYY- > G-GGG > GGGGG
+smite,True,3,3,oater > islet > smite,--YY- > YY-YY > GGGGG
+smith,True,4,4,oater > inust > sixth > smith,--Y-- > Y--YY > GY-GG > GGGGG
+smock,True,5,5,oater > sonly > pocks > shock > smock,Y---- > GY--- > -YYYY > G-GGG > GGGGG
+smoke,True,4,4,oater > enols > chose > smoke,Y--Y- > Y-G-Y > --GYG > GGGGG
+smoky,True,4,4,oater > sonly > showy > smoky,Y---- > GY--G > G-G-G > GGGGG
+smote,True,3,3,oater > pesto > smote,Y-YY- > -YYGY > GGGGG
+snack,True,4,4,oater > slain > shank > snack,-Y--- > G-G-Y > G-GYG > GGGGG
+snail,True,3,3,oater > slain > snail,-Y--- > GYGGY > GGGGG
+snake,True,5,5,oater > dales > phase > suave > snake,-Y-Y- > -Y-YY > --GYG > G-G-G > GGGGG
+snaky,True,4,4,oater > slain > shank > snaky,-Y--- > G-G-Y > G-GYY > GGGGG
+snare,True,5,5,oater > carle > agers > share > snare,-Y-YY > -YY-G > Y-YGY > G-GGG > GGGGG
+snarl,True,4,4,oater > cards > sharp > snarl,-Y--Y > -YY-Y > G-GG- > GGGGG
+sneak,True,4,4,oater > dales > phase > sneak,-Y-Y- > -Y-YY > --YYY > GGGGG
+sneer,True,5,5,oater > idler > super > herns > sneer,---GG > ---GG > G--GG > -YYYY > GGGGG
+snide,True,4,4,oater > elsin > snipe > snide,---Y- > Y-YYY > GGG-G > GGGGG
+sniff,True,4,4,oater > sulci > spiny > sniff,----- > G---Y > G-GY- > GGGGG
+snipe,True,3,3,oater > elsin > snipe,---Y- > Y-YYY > GGGGG
+snoop,True,4,4,oater > sonly > powns > snoop,Y---- > GYY-- > YY-YY > GGGGG
+snore,True,5,5,oater > prose > score > shore > snore,Y--YY > -YGYG > G-GGG > G-GGG > GGGGG
+snort,True,3,3,oater > short > snort,Y-Y-Y > G-GGG > GGGGG
+snout,True,4,4,oater > shout > scout > snout,Y-Y-- > G-GGG > G-GGG > GGGGG
+snowy,True,3,3,oater > sonly > snowy,Y---- > GYY-G > GGGGG
+snuck,True,4,4,oater > sulci > shuck > snuck,----- > GY-G- > G-GGG > GGGGG
+snuff,True,4,4,oater > sulci > spunk > snuff,----- > GY--- > G-GY- > GGGGG
+soapy,True,4,4,oater > monal > capos > soapy,YY--- > -G-Y- > -YYYY > GGGGG
+sober,True,4,4,oater > vower > poser > sober,Y--GG > -G-GG > -GYGG > GGGGG
+soggy,True,3,3,oater > sonly > soggy,Y---- > GG--G > GGGGG
+solar,True,4,4,oater > molar > polar > solar,YY--G > -GGGG > -GGGG > GGGGG
+solid,True,3,3,oater > sonly > solid,Y---- > GG-Y- > GGGGG
+solve,True,4,4,oater > enols > louse > solve,Y--Y- > Y-YYY > YG-YG > GGGGG
+sonar,True,3,3,oater > molar > sonar,YY--G > -G-GG > GGGGG
+sonic,True,3,3,oater > sonly > sonic,Y---- > GGG-- > GGGGG
+sooth,True,4,4,oater > shout > sloth > sooth,Y-Y-- > GYG-Y > G-GGG > GGGGG
+sooty,True,4,4,oater > shout > potsy > sooty,Y-Y-- > G-G-Y > -GYYG > GGGGG
+sorry,True,5,5,oater > drown > mucor > flory > sorry,Y---Y > -YY-- > ---YY > --YGG > GGGGG
+sound,True,3,3,oater > sonly > sound,Y---- > GGY-- > GGGGG
+south,True,3,3,oater > shout > south,Y-Y-- > GYYYY > GGGGG
+sower,False,6,,oater > vower > cower > lower > mower > power,Y--GG > -GGGG > -GGGG > -GGGG > -GGGG > -GGGG
+space,True,4,4,oater > dales > phase > space,-Y-Y- > -Y-YY > Y-GYG > GGGGG
+spade,True,5,5,oater > dales > aside > shade > spade,-Y-Y- > YY-YY > YY-GG > G-GGG > GGGGG
+spank,True,4,4,oater > slain > shank > spank,-Y--- > G-G-Y > G-GGG > GGGGG
+spare,True,6,6,oater > carle > agers > share > snare > spare,-Y-YY > -YY-G > Y-YGY > G-GGG > G-GGG > GGGGG
+spark,True,4,4,oater > cards > sharp > spark,-Y--Y > -YY-Y > G-GGY > GGGGG
+spasm,True,4,4,oater > slain > chams > spasm,-Y--- > G-G-- > --GYY > GGGGG
+spawn,True,3,3,oater > slain > spawn,-Y--- > G-G-G > GGGGG
+speak,True,5,5,oater > dales > phase > sepia > speak,-Y-Y- > -Y-YY > Y-YYY > GYY-Y > GGGGG
+spear,True,5,5,oater > abers > shear > smear > spear,-Y-YG > Y-GYY > G-GGG > G-GGG > GGGGG
+speck,True,4,4,oater > elsin > degus > speck,---Y- > Y-Y-- > -Y--Y > GGGGG
+speed,True,4,4,oater > eldin > bused > speed,---G- > Y-Y-- > --YGG > GGGGG
+spell,True,5,5,oater > elsin > welsh > smell > spell,---Y- > YYY-- > -YYY- > G-GGG > GGGGG
+spelt,True,4,4,oater > islet > slept > spelt,--YY- > -YYYG > GYGYG > GGGGG
+spend,True,3,3,oater > elsin > spend,---Y- > Y-Y-Y > GGGGG
+spent,True,4,4,oater > islet > scent > spent,--YY- > -Y-YG > G-GGG > GGGGG
+sperm,True,3,3,oater > spire > sperm,---YY > GG-GY > GGGGG
+spice,True,4,4,oater > elsin > guise > spice,---Y- > Y-YY- > --GYG > GGGGG
+spicy,True,3,3,oater > sulci > spicy,----- > G--GY > GGGGG
+spied,True,4,4,oater > eldin > shied > spied,---G- > Y-YY- > G-GGG > GGGGG
+spiel,True,5,5,oater > eldin > impel > pixel > spiel,---G- > YY-Y- > Y-YGG > YY-GG > GGGGG
+spike,True,5,5,oater > elsin > guise > spice > spike,---Y- > Y-YY- > --GYG > GGG-G > GGGGG
+spiky,True,4,4,oater > sulci > spiny > spiky,----- > G---Y > GGG-G > GGGGG
+spill,True,4,4,oater > sulci > slink > spill,----- > G-Y-Y > GYG-- > GGGGG
+spilt,True,3,3,oater > inust > spilt,--Y-- > Y--YG > GGGGG
+spine,True,4,4,oater > elsin > snipe > spine,---Y- > Y-YYY > GYGYG > GGGGG
+spiny,True,3,3,oater > sulci > spiny,----- > G---Y > GGGGG
+spire,True,2,2,oater > spire,---YY > GGGGG
+spite,True,4,4,oater > islet > smite > spite,--YY- > YY-YY > G-GGG > GGGGG
+splat,True,3,3,oater > slant > splat,-YY-- > GYY-G > GGGGG
+split,True,4,4,oater > inust > spilt > split,--Y-- > Y--YG > GGYYG > GGGGG
+spoil,True,3,3,oater > sonly > spoil,Y---- > GY-Y- > GGGGG
+spoke,True,5,5,oater > enols > chose > smoke > spoke,Y--Y- > Y-G-Y > --GYG > G-GGG > GGGGG
+spoof,True,4,4,oater > sonly > pocks > spoof,Y---- > GY--- > YY--Y > GGGGG
+spook,True,4,4,oater > sonly > pocks > spook,Y---- > GY--- > YY-YY > GGGGG
+spool,True,4,4,oater > sonly > spoil > spool,Y---- > GY-Y- > GGG-G > GGGGG
+spoon,True,5,5,oater > sonly > powns > snoop > spoon,Y---- > GYY-- > YY-YY > GYGGY > GGGGG
+spore,True,3,3,oater > prose > spore,Y--YY > YYGYG > GGGGG
+sport,True,4,4,oater > short > snort > sport,Y-Y-Y > G-GGG > G-GGG > GGGGG
+spout,True,5,5,oater > shout > scout > snout > spout,Y-Y-- > G-GGG > G-GGG > G-GGG > GGGGG
+spray,True,3,3,oater > cards > spray,-Y--Y > -YG-Y > GGGGG
+spree,True,4,4,oater > pried > lerps > spree,---GY > YY-G- > -YGYY > GGGGG
+sprig,True,3,3,oater > cursi > sprig,----Y > --GYY > GGGGG
+spunk,True,3,3,oater > sulci > spunk,----- > GY--- > GGGGG
+spurn,True,4,4,oater > cursi > slurp > spurn,----Y > -YYY- > G-GGY > GGGGG
+spurt,True,4,4,oater > fruit > blurt > spurt,--Y-Y > -YG-G > --GGG > GGGGG
+squad,True,4,4,oater > slain > scuba > squad,-Y--- > G-Y-- > G-G-Y > GGGGG
+squat,True,3,3,oater > slant > squat,-YY-- > G-Y-G > GGGGG
+squib,True,3,3,oater > sulci > squib,----- > GY--Y > GGGGG
+stack,True,4,4,oater > slant > swath > stack,-YY-- > G-G-Y > G-GY- > GGGGG
+staff,False,6,,oater > slant > swath > stack > staid > stamp,-YY-- > G-G-Y > G-GY- > GGG-- > GGG-- > GGG--
+stage,True,4,4,oater > least > skate > stage,-YYY- > -YGYY > G-GYG > GGGGG
+staid,True,5,5,oater > slant > swath > stack > staid,-YY-- > G-G-Y > G-GY- > GGG-- > GGGGG
+stain,True,3,3,oater > slant > stain,-YY-- > G-GYY > GGGGG
+stair,True,2,2,oater > stair,-YY-G > GGGGG
+stake,True,4,4,oater > least > skate > stake,-YYY- > -YGYY > GYGYG > GGGGG
+stale,True,4,4,oater > least > slate > stale,-YYY- > YYGYY > GYGYG > GGGGG
+stalk,True,3,3,oater > slant > stalk,-YY-- > GYG-Y > GGGGG
+stall,True,4,4,oater > slant > stalk > stall,-YY-- > GYG-Y > GGGG- > GGGGG
+stamp,True,6,6,oater > slant > swath > stack > staid > stamp,-YY-- > G-G-Y > G-GY- > GGG-- > GGG-- > GGGGG
+stand,True,3,3,oater > slant > stand,-YY-- > G-GGY > GGGGG
+stank,True,4,4,oater > slant > stand > stank,-YY-- > G-GGY > GGGG- > GGGGG
+stare,True,3,3,oater > crate > stare,-YYYY > -YGYG > GGGGG
+stark,True,4,4,oater > airts > smart > stark,-YY-Y > Y-YYY > G-GGY > GGGGG
+start,True,4,4,oater > airts > smart > start,-YY-Y > Y-YYY > G-GGG > GGGGG
+stash,True,4,4,oater > slant > swath > stash,-YY-- > G-G-Y > G-GYG > GGGGG
+state,True,4,4,oater > least > skate > state,-YYY- > -YGYY > G-GGG > GGGGG
+stave,True,5,5,oater > least > skate > stage > stave,-YYY- > -YGYY > G-GYG > GGG-G > GGGGG
+stead,True,3,3,oater > least > stead,-YYY- > -YYYY > GGGGG
+steak,True,4,4,oater > least > stead > steak,-YYY- > -YYYY > GGGG- > GGGGG
+steal,True,3,3,oater > least > steal,-YYY- > YYYYY > GGGGG
+steam,True,5,5,oater > least > stead > steak > steam,-YYY- > -YYYY > GGGG- > GGGG- > GGGGG
+steed,True,3,3,oater > islet > steed,--YG- > -Y-GY > GGGGG
+steel,True,3,3,oater > islet > steel,--YG- > -YYGY > GGGGG
+steep,True,4,4,oater > islet > steed > steep,--YG- > -Y-GY > GGGG- > GGGGG
+steer,True,4,4,oater > urite > tehrs > steer,--YGG > -Y-YY > YY-YY > GGGGG
+stein,True,4,4,oater > islet > smite > stein,--YY- > YY-YY > G-YYY > GGGGG
+stern,True,4,4,oater > trice > berth > stern,--YYY > YY--Y > -YYY- > GGGGG
+stick,True,4,4,oater > inust > sixth > stick,--Y-- > Y--YY > GY-Y- > GGGGG
+stiff,True,6,6,oater > inust > sixth > stick > flits > stiff,--Y-- > Y--YY > GY-Y- > GGG-- > Y-GYY > GGGGG
+still,True,6,6,oater > inust > sixth > stick > flits > still,--Y-- > Y--YY > GY-Y- > GGG-- > -YGYY > GGGGG
+stilt,True,4,4,oater > inust > spilt > stilt,--Y-- > Y--YG > G-GGG > GGGGG
+sting,True,3,3,oater > inust > sting,--Y-- > YY-YY > GGGGG
+stink,True,4,4,oater > inust > sting > stink,--Y-- > YY-YY > GGGG- > GGGGG
+stint,True,3,3,oater > inust > stint,--Y-- > YY-YG > GGGGG
+stock,True,4,4,oater > shout > potsy > stock,Y-Y-- > G-G-Y > -YYY- > GGGGG
+stoic,True,5,5,oater > shout > potsy > stock > stoic,Y-Y-- > G-G-Y > -YYY- > GGGY- > GGGGG
+stoke,True,4,4,oater > pesto > ethos > stoke,Y-YY- > -YYYY > YG-YY > GGGGG
+stole,True,5,5,oater > pesto > ethos > stoke > stole,Y-YY- > -YYYY > YG-YY > GGG-G > GGGGG
+stomp,True,4,4,oater > shout > potsy > stomp,Y-Y-- > G-G-Y > YYYY- > GGGGG
+stone,True,6,6,oater > pesto > ethos > stoke > stole > stone,Y-YY- > -YYYY > YG-YY > GGG-G > GGG-G > GGGGG
+stony,True,4,4,oater > shout > potsy > stony,Y-Y-- > G-G-Y > -YYYG > GGGGG
+stood,True,6,6,oater > shout > potsy > stock > dolts > stood,Y-Y-- > G-G-Y > -YYY- > GGG-- > YY-YY > GGGGG
+stool,True,6,6,oater > shout > potsy > stock > dolts > stool,Y-Y-- > G-G-Y > -YYY- > GGG-- > -YYYY > GGGGG
+stoop,True,5,5,oater > shout > potsy > stomp > stoop,Y-Y-- > G-G-Y > YYYY- > GGG-G > GGGGG
+store,True,3,3,oater > forte > store,Y-YYY > -YYYG > GGGGG
+stork,True,3,3,oater > short > stork,Y-Y-Y > G-GGY > GGGGG
+storm,True,4,4,oater > short > stork > storm,Y-Y-Y > G-GGY > GGGG- > GGGGG
+story,True,5,5,oater > short > stork > storm > story,Y-Y-Y > G-GGY > GGGG- > GGGG- > GGGGG
+stout,True,6,6,oater > shout > scout > snout > spout > stout,Y-Y-- > G-GGG > G-GGG > G-GGG > G-GGG > GGGGG
+stove,False,6,,oater > pesto > ethos > stoke > stole > stone,Y-YY- > -YYYY > YG-YY > GGG-G > GGG-G > GGG-G
+strap,True,3,3,oater > airts > strap,-YY-Y > Y-GYY > GGGGG
+straw,True,4,4,oater > airts > strap > straw,-YY-Y > Y-GYY > GGGG- > GGGGG
+stray,True,5,5,oater > airts > strap > straw > stray,-YY-Y > Y-GYY > GGGG- > GGGG- > GGGGG
+strip,True,3,3,oater > fruit > strip,--Y-Y > -Y-GY > GGGGG
+strut,True,4,4,oater > fruit > burst > strut,--Y-Y > -YY-G > -YGYG > GGGGG
+stuck,True,3,3,oater > inust > stuck,--Y-- > --GYY > GGGGG
+study,True,4,4,oater > inust > stuck > study,--Y-- > --GYY > GGG-- > GGGGG
+stuff,True,6,6,oater > inust > stuck > study > stump > stuff,--Y-- > --GYY > GGG-- > GGG-- > GGG-- > GGGGG
+stump,True,5,5,oater > inust > stuck > study > stump,--Y-- > --GYY > GGG-- > GGG-- > GGGGG
+stung,True,3,3,oater > inust > stung,--Y-- > -YGYY > GGGGG
+stunk,True,4,4,oater > inust > stung > stunk,--Y-- > -YGYY > GGGG- > GGGGG
+stunt,True,4,4,oater > inust > shunt > stunt,--Y-- > -YGYG > G-GGG > GGGGG
+style,True,3,3,oater > islet > style,--YY- > -YYYY > GGGGG
+suave,True,4,4,oater > dales > phase > suave,-Y-Y- > -Y-YY > --GYG > GGGGG
+sugar,True,3,3,oater > cigar > sugar,-Y--G > --GGG > GGGGG
+suing,True,3,3,oater > sulci > suing,----- > GG--Y > GGGGG
+suite,True,5,5,oater > islet > smite > spite > suite,--YY- > YY-YY > G-GGG > G-GGG > GGGGG
+sulky,True,3,3,oater > sulci > sulky,----- > GGG-- > GGGGG
+sully,True,4,4,oater > sulci > sulky > sully,----- > GGG-- > GGG-G > GGGGG
+sumac,True,4,4,oater > slain > scuba > sumac,-Y--- > G-Y-- > GYY-Y > GGGGG
+sunny,True,3,3,oater > sulci > sunny,----- > GG--- > GGGGG
+super,True,3,3,oater > idler > super,---GG > ---GG > GGGGG
+surer,True,4,4,oater > idler > super > surer,---GG > ---GG > GG-GG > GGGGG
+surge,True,3,3,oater > spire > surge,---YY > G--YG > GGGGG
+surly,True,3,3,oater > cursi > surly,----Y > -GGY- > GGGGG
+sushi,True,3,3,oater > sulci > sushi,----- > GG--G > GGGGG
+swami,True,3,3,oater > slain > swami,-Y--- > G-GY- > GGGGG
+swamp,True,4,4,oater > slain > chams > swamp,-Y--- > G-G-- > --GGY > GGGGG
+swarm,True,5,5,oater > cards > sharp > snarl > swarm,-Y--Y > -YY-Y > G-GG- > G-GG- > GGGGG
+swash,True,4,4,oater > slain > chams > swash,-Y--- > G-G-- > -YG-Y > GGGGG
+swath,True,3,3,oater > slant > swath,-YY-- > G-G-Y > GGGGG
+swear,True,6,6,oater > abers > shear > smear > spear > swear,-Y-YG > Y-GYY > G-GGG > G-GGG > G-GGG > GGGGG
+sweat,True,3,3,oater > least > sweat,-YYY- > -YYYG > GGGGG
+sweep,True,4,4,oater > eldin > pechs > sweep,---G- > Y---- > YY--Y > GGGGG
+sweet,True,5,5,oater > islet > unset > thews > sweet,--YG- > -Y-GG > --YGG > Y-GYY > GGGGG
+swell,True,4,4,oater > elsin > welsh > swell,---Y- > YYY-- > YYYY- > GGGGG
+swept,True,4,4,oater > islet > scent > swept,--YY- > -Y-YG > G-G-G > GGGGG
+swift,True,5,5,oater > inust > spilt > shift > swift,--Y-- > Y--YG > G-G-G > G-GGG > GGGGG
+swill,True,5,5,oater > sulci > slink > spill > swill,----- > G-Y-Y > GYG-- > G-GGG > GGGGG
+swine,True,5,5,oater > elsin > snipe > shine > swine,---Y- > Y-YYY > GYG-G > G-GGG > GGGGG
+swing,True,4,4,oater > sulci > spiny > swing,----- > G---Y > G-GG- > GGGGG
+swirl,True,4,4,oater > cursi > risky > swirl,----Y > --YYY > YYY-- > GGGGG
+swish,True,5,5,oater > sulci > spiny > whisk > swish,----- > G---Y > G-G-- > YYGG- > GGGGG
+swoon,True,5,5,oater > sonly > powns > shown > swoon,Y---- > GYY-- > -YYYY > G-GYG > GGGGG
+swoop,True,5,5,oater > sonly > pocks > spoof > swoop,Y---- > GY--- > YY--Y > GYGG- > GGGGG
+sword,True,3,3,oater > drown > sword,Y---Y > YYGY- > GGGGG
+swore,True,6,6,oater > prose > score > shore > snore > swore,Y--YY > -YGYG > G-GGG > G-GGG > G-GGG > GGGGG
+sworn,True,3,3,oater > drown > sworn,Y---Y > -YGYG > GGGGG
+swung,True,4,4,oater > sulci > spunk > swung,----- > GY--- > G-GG- > GGGGG
+synod,True,3,3,oater > sonly > synod,Y---- > GYG-Y > GGGGG
+syrup,True,4,4,oater > cursi > shrub > syrup,----Y > -YGY- > G-GG- > GGGGG
+tabby,True,5,5,oater > aunty > tacky > fatly > tabby,-GY-- > Y--YG > GG--G > -GY-G > GGGGG
+table,True,3,3,oater > baste > table,-GYY- > YG-YG > GGGGG
+taboo,True,3,3,oater > talon > taboo,YGY-- > GG-G- > GGGGG
+tacit,True,4,4,oater > aunty > habit > tacit,-GY-- > Y--Y- > -G-GG > GGGGG
+tacky,True,3,3,oater > aunty > tacky,-GY-- > Y--YG > GGGGG
+taffy,True,5,5,oater > aunty > tacky > fatly > taffy,-GY-- > Y--YG > GG--G > YGY-G > GGGGG
+taint,True,6,6,oater > aunty > faint > paint > saint > taint,-GY-- > Y-YY- > -GGGG > -GGGG > -GGGG > GGGGG
+taken,True,3,3,oater > cadet > taken,-GYG- > -G-GY > GGGGG
+taker,True,2,2,oater > taker,-GYGG > GGGGG
+tally,True,5,5,oater > aunty > tacky > fatly > tally,-GY-- > Y--YG > GG--G > -GYGG > GGGGG
+talon,True,2,2,oater > talon,YGY-- > GGGGG
+tamer,True,3,3,oater > taker > tamer,-GYGG > GG-GG > GGGGG
+tango,True,3,3,oater > talon > tango,YGY-- > GG-YY > GGGGG
+tangy,True,3,3,oater > aunty > tangy,-GY-- > Y-GYG > GGGGG
+taper,True,4,4,oater > taker > tamer > taper,-GYGG > GG-GG > GG-GG > GGGGG
+tapir,True,2,2,oater > tapir,-GY-G > GGGGG
+tardy,True,3,3,oater > party > tardy,-GY-Y > -GGYG > GGGGG
+tarot,True,2,2,oater > tarot,YGY-Y > GGGGG
+taste,False,6,,oater > baste > caste > haste > paste > waste,-GYY- > -GGGG > -GGGG > -GGGG > -GGGG > -GGGG
+tasty,True,5,5,oater > aunty > hasty > pasty > tasty,-GY-- > Y--GG > -GGGG > -GGGG > GGGGG
+tatty,True,6,6,oater > yacht > patsy > batty > fatty > tatty,-GG-- > YG--Y > -GG-G > -GGGG > -GGGG > GGGGG
+taunt,False,6,,oater > aunty > daunt > gaunt > haunt > jaunt,-GY-- > YYYY- > -GGGG > -GGGG > -GGGG > -GGGG
+tawny,True,3,3,oater > aunty > tawny,-GY-- > Y-YYG > GGGGG
+teach,True,4,4,oater > least > death > teach,-YYY- > -GG-Y > -GGYG > GGGGG
+teary,True,4,4,oater > crate > heart > teary,-YYYY > -YGYY > -GGGY > GGGGG
+tease,True,3,3,oater > least > tease,-YYY- > -GGGY > GGGGG
+teddy,True,4,4,oater > islet > thyme > teddy,--YY- > ---YY > G-Y-Y > GGGGG
+teeth,True,5,5,oater > islet > thyme > tenth > teeth,--YY- > ---YY > GY--Y > GG-GG > GGGGG
+tempo,True,3,3,oater > pesto > tempo,Y-YY- > YG-YG > GGGGG
+tenet,True,4,4,oater > islet > unmet > tenet,--YG- > ---GG > -Y-GG > GGGGG
+tenor,True,2,2,oater > tenor,Y-YYG > GGGGG
+tense,True,4,4,oater > islet > zesty > tense,--YY- > -Y-YY > -GYY- > GGGGG
+tenth,True,4,4,oater > islet > thyme > tenth,--YY- > ---YY > GY--Y > GGGGG
+tepee,True,4,4,oater > islet > tweed > tepee,--YG- > ---GY > G-YG- > GGGGG
+tepid,True,4,4,oater > islet > twice > tepid,--YY- > Y--YY > G-Y-Y > GGGGG
+terra,True,4,4,oater > crate > alert > terra,-YYYY > -YYYY > Y-YGY > GGGGG
+terse,True,4,4,oater > trice > tehrs > terse,--YYY > GY--G > GG-YY > GGGGG
+testy,True,4,4,oater > islet > zesty > testy,--YY- > -Y-YY > -GGGG > GGGGG
+thank,True,3,3,oater > slant > thank,-YY-- > --GGY > GGGGG
+theft,True,5,5,oater > islet > debut > fecht > theft,--YY- > ---YG > -Y--G > YY-YG > GGGGG
+their,True,2,2,oater > their,--YYG > GGGGG
+theme,True,4,4,oater > islet > thyme > theme,--YY- > ---YY > GG-GG > GGGGG
+there,True,4,4,oater > trice > tehrs > there,--YYY > GY--G > GYYG- > GGGGG
+these,True,4,4,oater > islet > zesty > these,--YY- > -Y-YY > -YYY- > GGGGG
+theta,True,4,4,oater > least > acute > theta,-YYY- > -YY-Y > Y--GY > GGGGG
+thick,True,4,4,oater > inust > filth > thick,--Y-- > Y---Y > -Y-YY > GGGGG
+thief,True,3,3,oater > islet > thief,--YG- > Y--GY > GGGGG
+thigh,True,4,4,oater > inust > filth > thigh,--Y-- > Y---Y > -Y-YG > GGGGG
+thing,True,3,3,oater > inust > thing,--Y-- > YY--Y > GGGGG
+think,True,4,4,oater > inust > thing > think,--Y-- > YY--Y > GGGG- > GGGGG
+third,True,3,3,oater > fruit > third,--Y-Y > -Y-YY > GGGGG
+thong,True,3,3,oater > shout > thong,Y-Y-- > -GG-Y > GGGGG
+thorn,True,3,3,oater > short > thorn,Y-Y-Y > -GGGY > GGGGG
+those,True,4,4,oater > pesto > ethos > those,Y-YY- > -YYYY > YYYYY > GGGGG
+three,True,4,4,oater > ither > threw > three,--YGY > -YYGY > GGGG- > GGGGG
+threw,True,3,3,oater > ither > threw,--YGY > -YYGY > GGGGG
+throb,True,3,3,oater > short > throb,Y-Y-Y > -GYYY > GGGGG
+throw,True,4,4,oater > short > throb > throw,Y-Y-Y > -GYYY > GGGG- > GGGGG
+thrum,True,4,4,oater > fruit > rusty > thrum,--Y-Y > -YY-Y > YY-Y- > GGGGG
+thumb,True,3,3,oater > inust > thumb,--Y-- > --G-Y > GGGGG
+thump,True,4,4,oater > inust > thumb > thump,--Y-- > --G-Y > GGGG- > GGGGG
+thyme,True,3,3,oater > islet > thyme,--YY- > ---YY > GGGGG
+tiara,True,3,3,oater > airts > tiara,-YY-Y > YGYY- > GGGGG
+tibia,True,4,4,oater > slant > amity > tibia,-YY-- > --Y-Y > Y-YY- > GGGGG
+tidal,True,3,3,oater > slant > tidal,-YY-- > -YY-Y > GGGGG
+tiger,True,3,3,oater > urite > tiger,--YGG > -YYYY > GGGGG
+tight,False,6,,oater > inust > light > fight > might > wight,--Y-- > Y---G > -GGGG > -GGGG > -GGGG > -GGGG
+tilde,True,3,3,oater > islet > tilde,--YY- > Y-GYY > GGGGG
+timer,True,4,4,oater > urite > tiger > timer,--YGG > -YYYY > GG-GG > GGGGG
+timid,True,4,4,oater > inust > filth > timid,--Y-- > Y---Y > -G-Y- > GGGGG
+tipsy,True,3,3,oater > inust > tipsy,--Y-- > Y--GY > GGGGG
+titan,True,3,3,oater > antic > titan,-YG-- > YYGY- > GGGGG
+tithe,True,4,4,oater > cutie > lithe > tithe,--GY- > --GYG > -GGGG > GGGGG
+title,True,4,4,oater > cutie > lithe > title,--GY- > --GYG > YGG-G > GGGGG
+toast,True,4,4,oater > bloat > ascot > toast,YYY-- > --YYG > YY-YG > GGGGG
+today,True,3,3,oater > bloat > today,YYY-- > --YGY > GGGGG
+toddy,True,4,4,oater > shout > tonic > toddy,Y-Y-- > --Y-Y > GG--- > GGGGG
+token,True,3,3,oater > comet > token,Y-YG- > -G-GY > GGGGG
+tonal,True,3,3,oater > bloat > tonal,YYY-- > -YYGY > GGGGG
+tonga,True,3,3,oater > bloat > tonga,YYY-- > --YYY > GGGGG
+tonic,True,3,3,oater > shout > tonic,Y-Y-- > --Y-Y > GGGGG
+tooth,True,5,5,oater > shout > cloth > booth > tooth,Y-Y-- > -YG-Y > --GGG > -GGGG > GGGGG
+topaz,True,4,4,oater > bloat > today > topaz,YYY-- > --YGY > GG-G- > GGGGG
+topic,True,4,4,oater > shout > tonic > topic,Y-Y-- > --Y-Y > GG-GG > GGGGG
+torch,True,4,4,oater > short > forth > torch,Y-Y-Y > -YYYY > -GGYG > GGGGG
+torso,True,4,4,oater > short > torus > torso,Y-Y-Y > Y-YYY > GGG-Y > GGGGG
+torus,True,3,3,oater > short > torus,Y-Y-Y > Y-YYY > GGGGG
+total,True,2,2,oater > total,YYG-- > GGGGG
+totem,True,3,3,oater > motel > totem,Y-GG- > YGGG- > GGGGG
+touch,True,4,4,oater > shout > mouth > touch,Y-Y-- > -YYYY > -GGYG > GGGGG
+tough,True,5,5,oater > shout > mouth > touch > tough,Y-Y-- > -YYYY > -GGYG > GGG-G > GGGGG
+towel,True,4,4,oater > comet > token > towel,Y-YG- > -G-GY > GG-G- > GGGGG
+tower,True,2,2,oater > tower,Y-YGG > GGGGG
+toxic,True,5,5,oater > shout > tonic > topic > toxic,Y-Y-- > --Y-Y > GG-GG > GG-GG > GGGGG
+toxin,True,4,4,oater > shout > tonic > toxin,Y-Y-- > --Y-Y > GGYG- > GGGGG
+trace,True,3,3,oater > crate > trace,-YYYY > YGGYG > GGGGG
+track,True,4,4,oater > airts > craft > track,-YY-Y > Y-YY- > YGG-Y > GGGGG
+tract,True,4,4,oater > airts > craft > tract,-YY-Y > Y-YY- > YGG-G > GGGGG
+trade,True,3,3,oater > crate > trade,-YYYY > -GGYG > GGGGG
+trail,True,3,3,oater > airts > trail,-YY-Y > YYYY- > GGGGG
+train,True,4,4,oater > airts > trail > train,-YY-Y > YYYY- > GGGG- > GGGGG
+trait,True,5,5,oater > airts > trail > train > trait,-YY-Y > YYYY- > GGGG- > GGGG- > GGGGG
+tramp,True,4,4,oater > airts > craft > tramp,-YY-Y > Y-YY- > -GG-Y > GGGGG
+trash,True,4,4,oater > airts > smart > trash,-YY-Y > Y-YYY > Y-GYY > GGGGG
+trawl,True,5,5,oater > airts > craft > tramp > trawl,-YY-Y > Y-YY- > -GG-Y > GGG-- > GGGGG
+tread,True,4,4,oater > crate > great > tread,-YYYY > -GYYY > -GGGY > GGGGG
+treat,True,4,4,oater > crate > great > treat,-YYYY > -GYYY > -GGGG > GGGGG
+trend,True,3,3,oater > trice > trend,--YYY > GG--Y > GGGGG
+triad,True,4,4,oater > airts > trail > triad,-YY-Y > YYYY- > GGYY- > GGGGG
+trial,True,4,4,oater > airts > trail > trial,-YY-Y > YYYY- > GGYYG > GGGGG
+tribe,True,3,3,oater > trice > tribe,--YYY > GGG-G > GGGGG
+trice,True,2,2,oater > trice,--YYY > GGGGG
+trick,True,3,3,oater > fruit > trick,--Y-Y > -G-YY > GGGGG
+tried,True,4,4,oater > ither > rivet > tried,--YGY > YY-GY > YY-GY > GGGGG
+tripe,True,4,4,oater > trice > tribe > tripe,--YYY > GGG-G > GGG-G > GGGGG
+trite,True,5,5,oater > trice > tribe > tripe > trite,--YYY > GGG-G > GGG-G > GGG-G > GGGGG
+troll,True,3,3,oater > short > troll,Y-Y-Y > --GYY > GGGGG
+troop,True,4,4,oater > short > troll > troop,Y-Y-Y > --GYY > GGG-- > GGGGG
+trope,True,4,4,oater > forte > store > trope,Y-YYY > -YYYG > -YGYG > GGGGG
+trout,True,4,4,oater > short > grout > trout,Y-Y-Y > --GYG > -GGGG > GGGGG
+trove,True,5,5,oater > forte > store > trope > trove,Y-YYY > -YYYG > -YGYG > GGG-G > GGGGG
+truce,True,3,3,oater > trice > truce,--YYY > GG-GG > GGGGG
+truck,True,3,3,oater > fruit > truck,--Y-Y > -GG-Y > GGGGG
+truer,True,3,3,oater > urite > truer,--YGG > YG-YY > GGGGG
+truly,True,4,4,oater > fruit > truck > truly,--Y-Y > -GG-Y > GGG-- > GGGGG
+trump,True,5,5,oater > fruit > truck > truly > trump,--Y-Y > -GG-Y > GGG-- > GGG-- > GGGGG
+trunk,True,4,4,oater > fruit > truck > trunk,--Y-Y > -GG-Y > GGG-G > GGGGG
+truss,False,6,,oater > fruit > truck > truly > trump > hurst,--Y-Y > -GG-Y > GGG-- > GGG-- > GGG-- > -YYGY
+trust,True,5,5,oater > fruit > runts > crust > trust,--Y-Y > -GG-G > YY-YY > -GGGG > GGGGG
+truth,False,6,,oater > fruit > truck > truly > trump > hurst,--Y-Y > -GG-Y > GGG-- > GGG-- > GGG-- > YYY-Y
+tryst,True,4,4,oater > fruit > crypt > tryst,--Y-Y > -G--G > -GG-G > GGGGG
+tubal,True,4,4,oater > slant > tidal > tubal,-YY-- > -YY-Y > G--GG > GGGGG
+tuber,True,3,3,oater > urite > tuber,--YGG > YY-YY > GGGGG
+tulip,True,3,3,oater > inust > tulip,--Y-- > Y-Y-Y > GGGGG
+tulle,True,3,3,oater > islet > tulle,--YY- > --GYY > GGGGG
+tumor,True,2,2,oater > tumor,Y-Y-G > GGGGG
+tunic,True,3,3,oater > inust > tunic,--Y-- > YYY-Y > GGGGG
+turbo,True,4,4,oater > short > forty > turbo,Y-Y-Y > --YYY > -YGY- > GGGGG
+tutor,True,3,3,oater > tumor > tutor,Y-G-G > GG-GG > GGGGG
+twang,True,4,4,oater > slant > thank > twang,-YY-- > --GGY > G-GG- > GGGGG
+tweak,True,4,4,oater > least > acute > tweak,-YYY- > -YY-Y > Y--YY > GGGGG
+tweed,True,3,3,oater > islet > tweed,--YG- > ---GY > GGGGG
+tweet,True,5,5,oater > islet > unmet > beget > tweet,--YG- > ---GG > ---GG > -Y-GG > GGGGG
+twice,True,3,3,oater > islet > twice,--YY- > Y--YY > GGGGG
+twine,True,4,4,oater > islet > twice > twine,--YY- > Y--YY > GGG-G > GGGGG
+twirl,True,4,4,oater > fruit > third > twirl,--Y-Y > -Y-YY > G-GG- > GGGGG
+twist,True,4,4,oater > inust > midst > twist,--Y-- > Y--GG > -Y-GG > GGGGG
+twixt,True,4,4,oater > inust > light > twixt,--Y-- > Y---G > -Y--G > GGGGG
+tying,True,4,4,oater > inust > thing > tying,--Y-- > YY--Y > G-GGG > GGGGG
+udder,True,3,3,oater > idler > udder,---GG > -G-GG > GGGGG
+ulcer,True,4,4,oater > idler > bluer > ulcer,---GG > --YGG > -GYGG > GGGGG
+ultra,True,3,3,oater > artsy > ultra,-YG-Y > YYG-- > GGGGG
+umbra,True,5,5,oater > cards > brain > rumba > umbra,-Y--Y > -YY-- > YYY-- > YYYYG > GGGGG
+uncle,True,4,4,oater > elsin > lunge > uncle,---Y- > YY--Y > YYY-G > GGGGG
+uncut,True,3,3,oater > inust > uncut,--Y-- > -GY-G > GGGGG
+under,True,3,3,oater > idler > under,---GG > -Y-GG > GGGGG
+undid,True,5,5,oater > sulci > unify > unzip > undid,----- > -Y--Y > GGY-- > GG-G- > GGGGG
+undue,True,4,4,oater > elsin > dunce > undue,---Y- > Y---Y > YYY-G > GGGGG
+unfed,True,3,3,oater > eldin > unfed,---G- > Y-Y-Y > GGGGG
+unfit,True,3,3,oater > inust > unfit,--Y-- > YGY-G > GGGGG
+unify,True,3,3,oater > sulci > unify,----- > -Y--Y > GGGGG
+union,True,4,4,oater > sonly > boink > union,Y---- > -YY-- > -YGY- > GGGGG
+unite,True,5,5,oater > islet > twice > quite > unite,--YY- > Y--YY > Y-G-G > -YGGG > GGGGG
+unity,True,3,3,oater > inust > unity,--Y-- > YGY-Y > GGGGG
+unlit,True,4,4,oater > inust > unfit > unlit,--Y-- > YGY-G > GG-GG > GGGGG
+unmet,True,3,3,oater > islet > unmet,--YG- > ---GG > GGGGG
+unset,True,3,3,oater > islet > unset,--YG- > -Y-GG > GGGGG
+untie,True,3,3,oater > cutie > untie,--GY- > -YGGG > GGGGG
+until,True,3,3,oater > itchy > until,--G-- > YY--- > GGGGG
+unwed,True,4,4,oater > eldin > unfed > unwed,---G- > Y-Y-Y > GG-GG > GGGGG
+unzip,True,4,4,oater > sulci > unify > unzip,----- > -Y--Y > GGY-- > GGGGG
+upper,True,4,4,oater > idler > super > upper,---GG > ---GG > -YGGG > GGGGG
+upset,True,4,4,oater > islet > unset > upset,--YG- > -Y-GG > G-GGG > GGGGG
+urban,True,4,4,oater > cards > brain > urban,-Y--Y > -YY-- > YGY-G > GGGGG
+urine,True,5,5,oater > spire > bride > crime > urine,---YY > --GYG > -GG-G > -GG-G > GGGGG
+usage,True,5,5,oater > dales > phase > suave > usage,-Y-Y- > -Y-YY > --GYG > YYG-G > GGGGG
+usher,True,4,4,oater > idler > super > usher,---GG > ---GG > YY-GG > GGGGG
+using,True,4,4,oater > sulci > minus > using,----- > YY--Y > -YYYY > GGGGG
+usual,True,3,3,oater > slain > usual,-Y--- > YYY-- > GGGGG
+usurp,True,4,4,oater > cursi > slurp > usurp,----Y > -YYY- > Y-GGG > GGGGG
+utile,True,3,3,oater > islet > utile,--YY- > Y-YYY > GGGGG
+utter,True,5,5,oater > inter > drest > muter > utter,--GGG > --GGG > -YY-Y > -YGGG > GGGGG
+vague,True,3,3,oater > value > vague,-G-Y- > GG-GG > GGGGG
+valet,True,3,3,oater > cadet > valet,-GYG- > -G-GG > GGGGG
+valid,True,3,3,oater > inlay > valid,-G--- > Y-GY- > GGGGG
+valor,True,2,2,oater > valor,YG--G > GGGGG
+value,True,2,2,oater > value,-G-Y- > GGGGG
+valve,True,3,3,oater > value > valve,-G-Y- > GGG-G > GGGGG
+vapid,True,4,4,oater > inlay > bimas > vapid,-G--- > Y--Y- > -Y-Y- > GGGGG
+vapor,True,3,3,oater > valor > vapor,YG--G > GG-GG > GGGGG
+vault,True,4,4,oater > aunty > fault > vault,-GY-- > YY-Y- > -GGGG > GGGGG
+vaunt,False,6,,oater > aunty > daunt > gaunt > haunt > jaunt,-GY-- > YYYY- > -GGGG > -GGGG > -GGGG > -GGGG
+vegan,True,6,6,oater > dales > caneh > anime > began > vegan,-Y-Y- > -Y-Y- > -YYY- > YY--Y > -GGGG > GGGGG
+venom,True,4,4,oater > enols > demon > venom,Y--Y- > YYY-- > -GYGY > GGGGG
+venue,True,4,4,oater > elsin > dunce > venue,---Y- > Y---Y > -YG-G > GGGGG
+verge,True,4,4,oater > spire > curve > verge,---YY > ---YG > --GYG > GGGGG
+verse,True,4,4,oater > spire > curse > verse,---YY > Y--YG > --GGG > GGGGG
+verso,True,3,3,oater > prose > verso,Y--YY > -YYGY > GGGGG
+verve,True,5,5,oater > spire > curve > nerve > verve,---YY > ---YG > --GGG > -GGGG > GGGGG
+vicar,True,3,3,oater > cigar > vicar,-Y--G > YG-GG > GGGGG
+video,True,3,3,oater > novel > video,Y--G- > -YYG- > GGGGG
+vigil,True,4,4,oater > sulci > lindy > vigil,----- > --Y-Y > YG--- > GGGGG
+vigor,True,3,3,oater > curio > vigor,Y---G > --YYY > GGGGG
+villa,True,4,4,oater > slain > calix > villa,-Y--- > -YYY- > -YGY- > GGGGG
+vinyl,True,4,4,oater > sulci > lindy > vinyl,----- > --Y-Y > YGG-Y > GGGGG
+viola,True,4,4,oater > monal > aglow > viola,YY--- > -Y-YY > Y-YY- > GGGGG
+viper,True,4,4,oater > idler > epris > viper,---GG > Y--GG > YYYY- > GGGGG
+viral,True,4,4,oater > cards > mural > viral,-Y--Y > -YG-- > --GGG > GGGGG
+virus,True,3,3,oater > cursi > virus,----Y > -YGYY > GGGGG
+visit,True,4,4,oater > inust > spilt > visit,--Y-- > Y--YG > Y-Y-G > GGGGG
+visor,True,4,4,oater > curio > vigor > visor,Y---G > --YYY > GG-GG > GGGGG
+vista,True,3,3,oater > slant > vista,-YY-- > Y-Y-Y > GGGGG
+vital,True,3,3,oater > antic > vital,-YG-- > Y-GY- > GGGGG
+vivid,True,4,4,oater > sulci > dingy > vivid,----- > ----Y > YG--- > GGGGG
+vixen,True,4,4,oater > eldin > given > vixen,---G- > Y--YG > -GYGG > GGGGG
+vocal,True,4,4,oater > monal > focal > vocal,YY--- > -G-GG > -GGGG > GGGGG
+vodka,True,4,4,oater > monal > capos > vodka,YY--- > -G-Y- > -Y-Y- > GGGGG
+vogue,True,4,4,oater > enols > cogue > vogue,Y--Y- > Y-Y-- > -GGGG > GGGGG
+voice,True,4,4,oater > enols > cogue > voice,Y--Y- > Y-Y-- > YG--G > GGGGG
+voila,True,4,4,oater > monal > polka > voila,YY--- > -G-YY > -GY-G > GGGGG
+vomit,True,4,4,oater > shout > point > vomit,Y-Y-- > --Y-G > -GY-G > GGGGG
+voter,True,2,2,oater > voter,Y-GGG > GGGGG
+vouch,True,5,5,oater > sonly > cough > pouch > vouch,Y---- > -G--- > YGG-G > -GGGG > GGGGG
+vowel,True,3,3,oater > novel > vowel,Y--G- > -GYGG > GGGGG
+vying,True,4,4,oater > sulci > dingy > vying,----- > ----Y > -YYYY > GGGGG
+wacky,True,5,5,oater > inlay > cadgy > saucy > wacky,-G--- > ---YG > YG--G > -G-YG > GGGGG
+wafer,True,5,5,oater > gaper > baker > safer > wafer,-G-GG > -G-GG > -G-GG > -GGGG > GGGGG
+wager,True,4,4,oater > gaper > lager > wager,-G-GG > YG-GG > -GGGG > GGGGG
+wagon,True,3,3,oater > ascon > wagon,YG--- > Y--GG > GGGGG
+waist,True,4,4,oater > aunty > habit > waist,-GY-- > Y--Y- > -G-YG > GGGGG
+waive,True,4,4,oater > value > naive > waive,-G-Y- > YG--G > -GGGG > GGGGG
+waltz,True,4,4,oater > aunty > faith > waltz,-GY-- > Y--G- > -G-G- > GGGGG
+warty,True,3,3,oater > party > warty,-GY-Y > -GGGG > GGGGG
+waste,True,6,6,oater > baste > caste > haste > paste > waste,-GYY- > -GGGG > -GGGG > -GGGG > -GGGG > GGGGG
+watch,False,6,,oater > yacht > batch > latch > match > patch,-GG-- > -GYYY > -GGGG > -GGGG > -GGGG > -GGGG
+water,True,5,5,oater > cater > hater > later > water,-GGGG > -GGGG > -GGGG > -GGGG > GGGGG
+waver,True,6,6,oater > gaper > baker > safer > layer > waver,-G-GG > -G-GG > -G-GG > -G-GG > -G-GG > GGGGG
+waxen,True,3,3,oater > navel > waxen,-G-G- > YG-G- > GGGGG
+weary,True,4,4,oater > carle > beard > weary,-Y-YY > -YY-Y > -GGG- > GGGGG
+weave,True,6,6,oater > dales > caneh > image > quake > weave,-Y-Y- > -Y-Y- > -Y-Y- > --G-G > --G-G > GGGGG
+wedge,True,5,5,oater > elsin > budge > hedge > wedge,---Y- > Y---- > --GGG > -GGGG > GGGGG
+weedy,True,4,4,oater > elsin > budge > weedy,---Y- > Y---- > --Y-Y > GGGGG
+weigh,True,4,4,oater > elsin > chide > weigh,---Y- > Y--Y- > -YG-Y > GGGGG
+weird,True,3,3,oater > spire > weird,---YY > --GGY > GGGGG
+welch,True,4,4,oater > elsin > belch > welch,---Y- > YY--- > -GGGG > GGGGG
+welsh,True,3,3,oater > elsin > welsh,---Y- > YYY-- > GGGGG
+wench,True,5,5,oater > elsin > dunce > bench > wench,---Y- > Y---Y > --GGY > -GGGG > GGGGG
+whack,True,3,3,oater > slain > whack,-Y--- > --G-- > GGGGG
+whale,True,5,5,oater > dales > gleam > leaky > whale,-Y-Y- > -YYY- > -YYY- > YYG-- > GGGGG
+wharf,True,5,5,oater > cards > brain > quark > wharf,-Y--Y > -YY-- > -YG-- > --GG- > GGGGG
+wheat,True,4,4,oater > least > cheat > wheat,-YYY- > -YY-G > -GGGG > GGGGG
+wheel,True,4,4,oater > eldin > bevel > wheel,---G- > YY--- > -Y-GG > GGGGG
+whelp,True,4,4,oater > elsin > belch > whelp,---Y- > YY--- > -YY-Y > GGGGG
+where,True,4,4,oater > spire > genre > where,---YY > ---GG > -Y-GG > GGGGG
+which,True,4,4,oater > sulci > winch > which,----- > ---GY > GY-GG > GGGGG
+whiff,True,4,4,oater > sulci > dingy > whiff,----- > ----Y > -Y--- > GGGGG
+while,True,4,4,oater > elsin > gelid > while,---Y- > YY-Y- > -YYY- > GGGGG
+whine,True,4,4,oater > elsin > hinge > whine,---Y- > Y--YY > YYY-G > GGGGG
+whiny,True,4,4,oater > sulci > dingy > whiny,----- > ----Y > -YY-G > GGGGG
+whirl,True,4,4,oater > cursi > grind > whirl,----Y > --Y-Y > -YG-- > GGGGG
+whisk,True,4,4,oater > sulci > wispy > whisk,----- > Y---Y > GYY-- > GGGGG
+white,True,4,4,oater > islet > twice > white,--YY- > Y--YY > YYG-G > GGGGG
+whole,True,3,3,oater > enols > whole,Y--Y- > Y-GG- > GGGGG
+whoop,True,5,5,oater > sonly > himbo > chowk > whoop,Y---- > -Y--- > Y---Y > -GGY- > GGGGG
+whose,True,4,4,oater > enols > chose > whose,Y--Y- > Y-G-Y > -GGGG > GGGGG
+widen,True,3,3,oater > eldin > widen,---G- > Y-GYG > GGGGG
+wider,True,4,4,oater > idler > cider > wider,---GG > YY-GG > -GGGG > GGGGG
+widow,True,4,4,oater > sonly > himbo > widow,Y---- > -Y--- > -G--Y > GGGGG
+width,True,4,4,oater > inust > filth > width,--Y-- > Y---Y > -G-GG > GGGGG
+wield,True,5,5,oater > elsin > gelid > field > wield,---Y- > YY-Y- > -YYYG > -GGGG > GGGGG
+wight,True,6,6,oater > inust > light > fight > might > wight,--Y-- > Y---G > -GGGG > -GGGG > -GGGG > GGGGG
+willy,False,6,,oater > sulci > filmy > billy > dilly > hilly,----- > --G-Y > -GG-G > -GGGG > -GGGG > -GGGG
+wimpy,True,4,4,oater > sulci > dingy > wimpy,----- > ----Y > -G--G > GGGGG
+wince,True,5,5,oater > elsin > hinge > mince > wince,---Y- > Y--YY > -GG-G > -GGGG > GGGGG
+winch,True,3,3,oater > sulci > winch,----- > ---GY > GGGGG
+windy,True,4,4,oater > sulci > dingy > windy,----- > ----Y > YGG-G > GGGGG
+wiser,True,5,5,oater > idler > epris > miser > wiser,---GG > Y--GG > Y-YYY > -GGGG > GGGGG
+wispy,True,3,3,oater > sulci > wispy,----- > Y---Y > GGGGG
+witch,True,5,5,oater > itchy > ditch > pitch > witch,--G-- > YYYY- > -GGGG > -GGGG > GGGGG
+witty,True,6,6,oater > itchy > bitty > ditty > kitty > witty,--G-- > YY--G > -GGGG > -GGGG > -GGGG > GGGGG
+woken,True,5,5,oater > novel > money > dozen > woken,Y--G- > YG-G- > -GYG- > -G-GG > GGGGG
+woman,True,4,4,oater > monal > nomad > woman,YY--- > YGYG- > YGGG- > GGGGG
+women,True,4,4,oater > novel > money > women,Y--G- > YG-G- > YGYG- > GGGGG
+woody,True,4,4,oater > sonly > howdy > woody,Y---- > -G--G > -GYGG > GGGGG
+wooer,True,3,3,oater > vower > wooer,Y--GG > -GYGG > GGGGG
+wooly,True,5,5,oater > sonly > godly > jowly > wooly,Y---- > -G-GG > -G-GG > -GYGG > GGGGG
+woozy,True,4,4,oater > sonly > howdy > woozy,Y---- > -G--G > -GY-G > GGGGG
+wordy,True,4,4,oater > drown > rowdy > wordy,Y---Y > YYYY- > YGYGG > GGGGG
+world,True,4,4,oater > drown > rowdy > world,Y---Y > YYYY- > YGYY- > GGGGG
+worry,True,3,3,oater > drown > worry,Y---Y > -YYY- > GGGGG
+worse,True,4,4,oater > prose > horse > worse,Y--YY > -YYGG > -GGGG > GGGGG
+worst,True,3,3,oater > short > worst,Y-Y-Y > Y-YYG > GGGGG
+worth,True,5,5,oater > short > forth > north > worth,Y-Y-Y > -YYYY > -GGGG > -GGGG > GGGGG
+would,True,4,4,oater > sonly > could > would,Y---- > -G-G- > -GGGG > GGGGG
+wound,False,6,,oater > sonly > ungod > bound > found > hound,Y---- > -GY-- > YY-YG > -GGGG > -GGGG > -GGGG
+woven,True,4,4,oater > novel > coven > woven,Y--G- > YGGG- > -GGGG > GGGGG
+wrack,True,3,3,oater > cards > wrack,-Y--Y > YYY-- > GGGGG
+wrath,True,3,3,oater > airts > wrath,-YY-Y > Y-YG- > GGGGG
+wreak,True,5,5,oater > carle > beard > freak > wreak,-Y-YY > -YY-Y > -YYY- > -GGGG > GGGGG
+wreck,True,4,4,oater > spire > nerdy > wreck,---YY > ---YY > -YY-- > GGGGG
+wrest,True,4,4,oater > trice > erupt > wrest,--YYY > YG--Y > YG--G > GGGGG
+wring,True,5,5,oater > cursi > grind > bring > wring,----Y > --Y-Y > YGGG- > -GGGG > GGGGG
+wrist,True,4,4,oater > fruit > print > wrist,--Y-Y > -G-YG > -GG-G > GGGGG
+write,True,3,3,oater > trice > write,--YYY > YGG-G > GGGGG
+wrong,True,3,3,oater > drown > wrong,Y---Y > -GGYY > GGGGG
+wrote,True,3,3,oater > forte > wrote,Y-YYY > -YYGG > GGGGG
+wrung,True,3,3,oater > cursi > wrung,----Y > -YY-- > GGGGG
+wryly,True,4,4,oater > cursi > dryly > wryly,----Y > --Y-- > -GGGG > GGGGG
+yacht,True,3,3,oater > aunty > yacht,-GY-- > Y--YY > GGGGG
+yearn,True,5,5,oater > carle > beard > weary > yearn,-Y-YY > -YY-Y > -GGG- > -GGGY > GGGGG
+yeast,True,5,5,oater > least > beast > feast > yeast,-YYY- > -GGGG > -GGGG > -GGGG > GGGGG
+yield,True,6,6,oater > elsin > gelid > field > wield > yield,---Y- > YY-Y- > -YYYG > -GGGG > -GGGG > GGGGG
+young,True,3,3,oater > sonly > young,Y---- > -GY-Y > GGGGG
+youth,True,4,4,oater > shout > mouth > youth,Y-Y-- > -YYYY > -GGGG > GGGGG
+zebra,True,4,4,oater > carle > beard > zebra,-Y-YY > -YY-Y > YGYG- > GGGGG
+zesty,True,3,3,oater > islet > zesty,--YY- > -Y-YY > GGGGG
+zonal,True,3,3,oater > monal > zonal,YY--- > -GGGG > GGGGG

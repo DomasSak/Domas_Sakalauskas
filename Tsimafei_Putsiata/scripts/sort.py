@@ -1,17 +1,23 @@
 import pandas as pd
 
-
-# Reading the data from the CSV file 
-df =pd.read_csv('data/raw/words.csv')
-
-# Dropping empty rows, duplicates, removing empty spaces and converting to lowercase
-df = df.dropna(subset=['word'])
-df = df.drop_duplicates(subset=['word'])
-df['word'] = df['word'].astype(str).str.strip().str.lower()
+from word_lists import (
+    PROCESSED_DIR,
+    VALID_GUESSES_FILE,
+    VALID_SOLUTIONS_FILE,
+    load_word_list,
+)
 
 
-five = df[df['word'].str.fullmatch(r'[a-z]{5}')]
+valid_guesses = load_word_list(VALID_GUESSES_FILE)
+valid_solutions = load_word_list(VALID_SOLUTIONS_FILE)
+PROCESSED_DIR.mkdir(parents=True, exist_ok=True)
 
-five.to_csv('data/processed/possible_answers.csv', index =False)
+letters_file = PROCESSED_DIR / 'valid_solutions_by_position.csv'
+letters = pd.DataFrame(
+    [list(word) for word in valid_solutions],
+    columns=range(1, 6),
+)
+letters.to_csv(letters_file, index=False)
 
-print (len(five), 'possible answers have been saved to possible_answers.csv')
+print(f'Validated {len(valid_guesses)} valid guesses and {len(valid_solutions)} valid solutions.')
+print(f'Solution letter positions have been saved to {letters_file}')

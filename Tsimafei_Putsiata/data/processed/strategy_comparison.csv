@@ -1,0 +1,5 @@
+strategy,name,opening_guess,answer_count,solved_count,solve_rate_pct,average_guesses_all_games,solved_in_1,solved_in_2,solved_in_3,solved_in_4,solved_in_5,solved_in_6
+letter_frequency_oater,Letter-frequency heuristic,oater,2315,2286,98.7473,3.8099,0,100,778,1011,314,83
+candidate_only,Candidate-only frequency,alert,2315,2293,99.0497,3.6734,1,130,912,932,261,57
+crane_frequency,CRANE + letter-frequency follow-ups,crane,2315,2297,99.2225,3.7093,1,119,856,992,270,59
+expected_remaining_oater,Expected-remaining candidates,oater,2315,2315,100.0000,3.5153,0,73,1023,1172,47,0
