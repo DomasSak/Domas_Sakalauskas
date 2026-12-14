@@ -1,0 +1,28 @@
+{
+  "source": "https://api.ouraring.com/v2/usercollection",
+  "start_date": "2025-11-29",
+  "end_date": "2026-12-05",
+  "files": {
+    "sleep": {
+      "status": "ok",
+      "file": "sleep.json",
+      "rows": 752,
+      "fetched_at": "2026-12-06T07:48:04+00:00",
+      "sha256": "3c25e6fb4ab0dfa1e3f6f91d5c1a1cb2574ce3a6b945e8a841293d8f6f2f6606"
+    },
+    "workout": {
+      "status": "ok",
+      "file": "workout.json",
+      "rows": 518,
+      "fetched_at": "2026-12-06T07:48:06+00:00",
+      "sha256": "542481bb5bb35cb389c2830be3e9fb5190100edb71ded53115d80a7db78c033d"
+    },
+    "rest_mode_period": {
+      "status": "ok",
+      "file": "rest_mode_period.json",
+      "rows": 1,
+      "fetched_at": "2026-12-06T07:48:08+00:00",
+      "sha256": "5882f6cc6add9966f41e22c4e150c41ea7ccdfca080f1d017d1d5c1de7c16ee2"
+    }
+  }
+}

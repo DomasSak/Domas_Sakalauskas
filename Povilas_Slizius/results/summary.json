@@ -1,0 +1,357 @@
+{
+  "n_nights": 365,
+  "n_days_training": 327,
+  "n_days_break": 27,
+  "baseline_hrv_median": 48.0,
+  "baseline_rhr_median": 48.0,
+  "n_days_left_out_ill": 15,
+  "q1": {
+    "hrv_dev": {
+      "training_minus_rest": {
+        "diff": -5.163685,
+        "lo": -7.894596,
+        "hi": -2.613551
+      },
+      "break_mon_to_sat_minus_sun": {
+        "diff": 3.568182,
+        "lo": -1.291667,
+        "hi": 7.416667
+      },
+      "did_training_vs_rest": {
+        "diff": -8.731866,
+        "lo": -13.430056,
+        "hi": -3.271779
+      },
+      "hard_minus_rest": {
+        "diff": -5.493603,
+        "lo": -8.08176,
+        "hi": -3.021991
+      },
+      "hard_minus_double": {
+        "diff": -0.659836,
+        "lo": -1.99934,
+        "hi": 0.754054
+      },
+      "double_minus_rest": {
+        "diff": -4.833766,
+        "lo": -7.914766,
+        "hi": -2.047087
+      },
+      "break_tue_thu_sat_minus_sun": {
+        "diff": 1.5,
+        "lo": -1.966667,
+        "hi": 5.74359
+      },
+      "break_tue_thu_sat_minus_mon_wed_fri": {
+        "diff": -4.136364,
+        "lo": -8.733333,
+        "hi": 2.5
+      },
+      "did_hard_vs_double": {
+        "diff": 3.476528,
+        "lo": -3.376789,
+        "hi": 8.188388
+      },
+      "break_minus_training_all_days": {
+        "diff": 1.511087,
+        "lo": -0.943783,
+        "hi": 3.684263
+      }
+    },
+    "rhr_dev": {
+      "training_minus_rest": {
+        "diff": 2.034236,
+        "lo": 1.278455,
+        "hi": 2.739069
+      },
+      "break_mon_to_sat_minus_sun": {
+        "diff": 0.159091,
+        "lo": -2.027778,
+        "hi": 2.933333
+      },
+      "did_training_vs_rest": {
+        "diff": 1.875145,
+        "lo": -0.788344,
+        "hi": 4.167305
+      },
+      "hard_minus_rest": {
+        "diff": 2.282187,
+        "lo": 1.395631,
+        "hi": 3.145564
+      },
+      "hard_minus_double": {
+        "diff": 0.495902,
+        "lo": -0.072595,
+        "hi": 1.145274
+      },
+      "double_minus_rest": {
+        "diff": 1.786285,
+        "lo": 1.07937,
+        "hi": 2.44619
+      },
+      "break_tue_thu_sat_minus_sun": {
+        "diff": 0.931818,
+        "lo": -1.75,
+        "hi": 4.5
+      },
+      "break_tue_thu_sat_minus_mon_wed_fri": {
+        "diff": 1.545455,
+        "lo": -0.4,
+        "hi": 3.75641
+      },
+      "did_hard_vs_double": {
+        "diff": -1.049553,
+        "lo": -3.252844,
+        "hi": 1.06689
+      },
+      "break_minus_training_all_days": {
+        "diff": 0.192433,
+        "lo": -1.434878,
+        "hi": 1.421782
+      }
+    },
+    "avg_hr_dev": {
+      "training_minus_rest": {
+        "diff": 2.092677,
+        "lo": 1.264385,
+        "hi": 2.869529
+      },
+      "break_mon_to_sat_minus_sun": {
+        "diff": -0.221568,
+        "lo": -2.102991,
+        "hi": 1.725
+      },
+      "did_training_vs_rest": {
+        "diff": 2.314246,
+        "lo": 0.228113,
+        "hi": 4.346523
+      },
+      "hard_minus_rest": {
+        "diff": 2.336796,
+        "lo": 1.439297,
+        "hi": 3.190724
+      },
+      "hard_minus_double": {
+        "diff": 0.488238,
+        "lo": -0.13839,
+        "hi": 1.241435
+      },
+      "double_minus_rest": {
+        "diff": 1.848559,
+        "lo": 0.975644,
+        "hi": 2.687165
+      },
+      "break_tue_thu_sat_minus_sun": {
+        "diff": 1.110841,
+        "lo": -1.307167,
+        "hi": 4.116667
+      },
+      "break_tue_thu_sat_minus_mon_wed_fri": {
+        "diff": 2.664818,
+        "lo": 0.816903,
+        "hi": 4.878205
+      },
+      "did_hard_vs_double": {
+        "diff": -2.17658,
+        "lo": -4.300529,
+        "hi": -0.218624
+      },
+      "break_minus_training_all_days": {
+        "diff": 0.234434,
+        "lo": -1.372027,
+        "hi": 1.498157
+      }
+    },
+    "low_hr_frac": {
+      "training_minus_rest": {
+        "diff": -0.07051,
+        "lo": -0.135864,
+        "hi": -0.005897
+      },
+      "break_mon_to_sat_minus_sun": {
+        "diff": 0.025659,
+        "lo": -0.26025,
+        "hi": 0.266222
+      },
+      "did_training_vs_rest": {
+        "diff": -0.096169,
+        "lo": -0.333859,
+        "hi": 0.184381
+      },
+      "hard_minus_rest": {
+        "diff": -0.070417,
+        "lo": -0.137309,
+        "hi": -0.004955
+      },
+      "hard_minus_double": {
+        "diff": 0.000188,
+        "lo": -0.045033,
+        "hi": 0.047002
+      },
+      "double_minus_rest": {
+        "diff": -0.070604,
+        "lo": -0.140585,
+        "hi": 0.000574
+      },
+      "break_tue_thu_sat_minus_sun": {
+        "diff": 0.006977,
+        "lo": -0.28675,
+        "hi": 0.239305
+      },
+      "break_tue_thu_sat_minus_mon_wed_fri": {
+        "diff": -0.037364,
+        "lo": -0.0706,
+        "hi": 0.035111
+      },
+      "did_hard_vs_double": {
+        "diff": 0.037551,
+        "lo": -0.04106,
+        "hi": 0.096799
+      },
+      "break_minus_training_all_days": {
+        "diff": -0.037641,
+        "lo": -0.118081,
+        "hi": 0.020605
+      }
+    }
+  },
+  "q1_with_ill_days": {
+    "hrv_dev": {
+      "training_minus_rest": {
+        "diff": -5.158974,
+        "lo": -7.882148,
+        "hi": -2.619249
+      },
+      "hard_minus_double": {
+        "diff": -0.497048,
+        "lo": -1.859673,
+        "hi": 0.905255
+      }
+    },
+    "rhr_dev": {
+      "training_minus_rest": {
+        "diff": 2.077155,
+        "lo": 1.342895,
+        "hi": 2.764254
+      },
+      "hard_minus_double": {
+        "diff": 0.454222,
+        "lo": -0.132248,
+        "hi": 1.111763
+      }
+    },
+    "avg_hr_dev": {
+      "training_minus_rest": {
+        "diff": 2.148623,
+        "lo": 1.360282,
+        "hi": 2.908151
+      },
+      "hard_minus_double": {
+        "diff": 0.444722,
+        "lo": -0.171598,
+        "hi": 1.173818
+      }
+    }
+  },
+  "illness": {
+    "n_ill_nights": 12,
+    "n_episodes": 3,
+    "longest_episode_nights": 4,
+    "ill_minus_normal_hrv_dev": {
+      "diff": -3.650442,
+      "lo": -12.393417,
+      "hi": 1.344538
+    },
+    "ill_minus_normal_rhr_dev": {
+      "diff": 7.088496,
+      "lo": 2.338855,
+      "hi": 14.457143
+    },
+    "ill_minus_normal_avg_hr_dev": {
+      "diff": 8.635044,
+      "lo": 3.250097,
+      "hi": 20.014504
+    },
+    "ill_minus_normal_breath_dev": {
+      "diff": 0.882271,
+      "lo": -0.025341,
+      "hi": 2.264782
+    },
+    "ill_minus_normal_low_hr_frac": {
+      "diff": 0.124898,
+      "lo": -0.034235,
+      "hi": 0.218626
+    },
+    "ill_minus_normal_sleep_h": {
+      "diff": 0.104441,
+      "lo": -1.558252,
+      "hi": 1.180641
+    }
+  },
+  "q2": {
+    "wake_clock": {
+      "diff": -3.08372,
+      "lo": -3.577115,
+      "hi": -2.54973
+    },
+    "sleep_h": {
+      "diff": -1.413841,
+      "lo": -1.757818,
+      "hi": -1.051825
+    },
+    "bed_clock": {
+      "diff": -1.341022,
+      "lo": -1.773129,
+      "hi": -0.979472
+    },
+    "hrv_dev": {
+      "diff": 1.104516,
+      "lo": -1.591302,
+      "hi": 3.86388
+    },
+    "rhr_dev": {
+      "diff": -0.511097,
+      "lo": -1.122376,
+      "hi": 0.140655
+    },
+    "after_double_minus_hard": {
+      "sleep_h": {
+        "diff": 0.360937,
+        "lo": -0.013195,
+        "hi": 0.682566
+      },
+      "bed_clock": {
+        "diff": -0.280359,
+        "lo": -0.519084,
+        "hi": -0.003282
+      },
+      "hrv_dev": {
+        "diff": 0.659836,
+        "lo": -0.754054,
+        "hi": 1.99934
+      },
+      "rhr_dev": {
+        "diff": -0.495902,
+        "lo": -1.145274,
+        "hi": 0.072595
+      }
+    }
+  },
+  "coverage": {
+    "yes": 146,
+    "no": 112,
+    "not_planned": 43
+  },
+  "left_out": {
+    "days_in_range": 372,
+    "days_without_a_night_after": 7,
+    "rest_mode_days": 0,
+    "ill_nights": 12,
+    "days_next_to_ill_nights": 15,
+    "meet_days": 32,
+    "planned_training_days": 258,
+    "planned_training_days_swim_seen": 146,
+    "planned_early_mornings": 130,
+    "early_mornings_counted": 67
+  }
+}

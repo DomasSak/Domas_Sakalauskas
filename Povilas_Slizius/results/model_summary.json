@@ -1,0 +1,56 @@
+{
+  "model": {
+    "hrv": {
+      "n_train": 233,
+      "n_test": 96,
+      "n_parameters": 10,
+      "train_first": "2025-12-14",
+      "train_last": "2026-08-31",
+      "test_first": "2026-09-01",
+      "test_last": "2026-12-05",
+      "sigma_train": 7.273325,
+      "model": {
+        "mae": 7.127903,
+        "r2": -0.044619
+      },
+      "model_without_training_type": {
+        "mae": 6.781091,
+        "r2": 0.001816
+      },
+      "guess_baseline": {
+        "mae": 7.135417,
+        "r2": -0.088399
+      },
+      "guess_last_night": {
+        "mae": 7.5,
+        "r2": -0.29169
+      }
+    },
+    "rhr": {
+      "n_train": 233,
+      "n_test": 96,
+      "n_parameters": 10,
+      "train_first": "2025-12-14",
+      "train_last": "2026-08-31",
+      "test_first": "2026-09-01",
+      "test_last": "2026-12-05",
+      "sigma_train": 3.007511,
+      "model": {
+        "mae": 1.833666,
+        "r2": 0.024705
+      },
+      "model_without_training_type": {
+        "mae": 1.883526,
+        "r2": 0.018619
+      },
+      "guess_baseline": {
+        "mae": 1.947917,
+        "r2": -0.079029
+      },
+      "guess_last_night": {
+        "mae": 2.239583,
+        "r2": -0.468351
+      }
+    }
+  }
+}

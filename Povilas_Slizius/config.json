@@ -1,0 +1,69 @@
+{
+  "oura": {
+    "start_date": "2025-11-29",
+    "end_date": "2026-12-05",
+    "raw_dir": "data/raw/oura",
+    "data_dir": "data/oura",
+    "scopes": [],
+    "endpoints": [
+      "sleep",
+      "workout",
+      "rest_mode_period"
+    ],
+    "datetime_chunk_days": 30
+  },
+  "training": {
+    "usual_week": {
+      "Mon": "double",
+      "Tue": "hard",
+      "Wed": "double",
+      "Thu": "hard",
+      "Fri": "double",
+      "Sat": "hard",
+      "Sun": "rest"
+    },
+    "day_types": {
+      "double": "morning (06:00) and evening (17:00) practice, easier work",
+      "hard": "one practice with the hardest, most demanding sets (Tue/Thu evening, Sat morning)",
+      "rest": "no practice"
+    },
+    "no_training": [
+      {"from": "2026-07-13", "to": "2026-08-16", "why": "holiday, travelling"}
+    ],
+    "exceptions_file": "data/raw/training_exceptions.csv",
+    "meets_file": "data/raw/meets.csv",
+    "swim_activity": "swimming",
+    "morning_before_hour": 12,
+    "evening_from_hour": 15,
+    "morning_practice": {
+      "early_time": "06:00",
+      "late_days": ["Sat"],
+      "late_time": "08-09",
+      "note": "Double days have an early morning practice at early_time. Hard days on late_days have a later morning practice (late_time). Other days have no morning practice."
+    }
+  },
+  "location": {
+    "place": "Vilnius",
+    "latitude": 54.6872
+  },
+  "illness": {
+    "temp_threshold_c": 0.5,
+    "merge_gap_nights": 1,
+    "min_episode_nights": 2,
+    "single_night_threshold_c": 1.0,
+    "note": "Probably ill = skin temperature at least temp_threshold_c above my normal on at least min_episode_nights nights in a row, or one night at least single_night_threshold_c above. Those days are left out of the main comparisons and out of the baseline."
+  },
+  "model": {
+    "test_from": "2026-09-01"
+  },
+  "analysis": {
+    "baseline_nights": 28,
+    "baseline_min_nights": 14,
+    "min_main_sleep_hours": 3,
+    "lags": [0, 1, 2],
+    "bootstrap_samples": 5000,
+    "bootstrap_unit": "week",
+    "bootstrap_note": "week: resample whole weeks, Monday to Sunday, because neighbouring nights are alike. night: single nights, for comparison only.",
+    "seed": 2026
+  }
+}

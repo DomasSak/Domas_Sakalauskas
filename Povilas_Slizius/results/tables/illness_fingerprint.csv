@@ -1,0 +1,7 @@
+measure,column,change_in_sd
+skin temperature,temp_dev,3.474
+breathing rate,breath_dev,1.857
+lowest heart rate,rhr_dev,2.315
+average heart rate,avg_hr_dev,2.675
+HRV,hrv_dev,-0.442
+time of lowest heart rate,low_hr_frac,0.604

@@ -1,0 +1,20 @@
+# secrets: Oura app credentials and login tokens
+.env
+.secrets/
+
+# the raw Oura export stays on my computer: data/oura/ holds the reduced tables
+# that the analysis uses (made by scripts/reduce.py); only the download's manifest is kept
+data/raw/oura/*
+!data/raw/oura/manifest.json
+
+# fake data the tests write
+tests/fake_raw/
+
+# made again by rebuild.sh (results/ IS committed: the course wants the results in the repository)
+data/processed/
+
+# Python and system clutter
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
