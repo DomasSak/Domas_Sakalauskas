@@ -69,6 +69,31 @@ def show_chart(fig: go.Figure, name: str) -> None:
         st.plotly_chart(fig, use_container_width=True, config=vtheme.plotly_config(name))
 
 
+def _nice_step(top) -> int:
+    """Tick spacing that gives about 4-6 gridlines: 1, 2, 5, 10, 20 ..."""
+    for step in (1, 2, 5, 10, 20, 50, 100):
+        if top / step <= 6:
+            return step
+    return 200
+
+
+CHIP_STYLE = {  # result -> (background, text colour)
+    "W": (vtheme.GOLD, vtheme.BLACK), "D": ("#B9B9BF", vtheme.BLACK),
+    "L": (vtheme.BLACK, "#FFFFFF"), "?": ("transparent", vtheme.GREY),
+}
+
+
+def form_chips_html(cm: pd.DataFrame) -> str:
+    """Last results as small W / D / L chips, oldest first."""
+    chips = "".join(
+        f"<span style='display:inline-block;width:24px;height:24px;line-height:24px;text-align:center;"
+        f"font-size:12px;font-weight:600;margin-right:4px;border-radius:3px;border:1px solid #8883;"
+        f"background:{CHIP_STYLE.get(r, CHIP_STYLE['?'])[0]};color:{CHIP_STYLE.get(r, CHIP_STYLE['?'])[1]}'>{r}</span>"
+        for r in cm["result"])
+    return (f"<div style='margin:4px 0 8px'><span style='font-size:14px;margin-right:10px'>"
+            f"Form, oldest to newest</span>{chips}</div>")
+
+
 def goal_timing_figure(gt: pd.DataFrame, club_name: str, games: int) -> go.Figure:
     fig = go.Figure()
     fig.add_bar(x=gt["Period"], y=gt["Scored"], name="Scored", marker_color=vtheme.GOLD)
@@ -78,7 +103,8 @@ def goal_timing_figure(gt: pd.DataFrame, club_name: str, games: int) -> go.Figur
         title={"text": vtheme.title_text(f"{club_name}: goals by minute", f"{games} games, 15-minute blocks")},
         xaxis={"title": "Minute of the game"},
         yaxis={"title": "Goals", "rangemode": "tozero", "gridcolor": "rgba(128,128,128,0.25)",
-               **({"dtick": 1} if max(gt["Scored"].max(), gt["Conceded"].max()) <= 8 else {})},
+               "dtick": _nice_step(max(gt["Scored"].max(), gt["Conceded"].max())), "gridwidth": 0.5,
+               "zeroline": False},
         legend={"orientation": "h", "y": -0.25}, margin={"t": 80, "b": 40, "l": 40, "r": 10},
     )
     return fig
@@ -125,7 +151,7 @@ def tab_overview(cm, events, club_id, club_name):
     cols[2].metric("Goals for", s["gf"])
     cols[3].metric("Goals against", s["ga"])
     cols[4].metric("Clean sheets", s["clean_sheets"])
-    st.markdown(f"**Form** (oldest → newest): {ot.form_string(cm)}")
+    st.markdown(form_chips_html(cm), unsafe_allow_html=True)
 
     st.subheader("Home and away")
     show_table(ot.record_by_venue(cm))
