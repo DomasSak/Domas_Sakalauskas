@@ -1,0 +1,74 @@
+{
+  "queries": {
+    "sodas__all": {
+      "file": "sodas__all.json",
+      "n_products": 1000,
+      "count_on_server": 21995,
+      "first_url": "https://world.openfoodfacts.org/cgi/search.pl?action=process&json=1&fields=code%2Cproduct_name%2Cproduct_name_en%2Cgeneric_name%2Cbrands%2Ccountries_tags%2Ccategories_tags%2Clabels_tags%2Cadditives_tags%2Cnutriscore_grade%2Cnova_group%2Cenergy-kcal_100g%2Csugars_100g%2Cfat_100g%2Csaturated-fat_100g%2Cproteins_100g%2Csalt_100g%2Ccarbohydrates_100g&page_size=100&page=1&tagtype_0=categories&tag_contains_0=contains&tag_0=sodas&sort_by=unique_scans_n",
+      "downloaded_utc": "2026-12-07T10:55:08+00:00"
+    },
+    "sodas__zero": {
+      "file": "sodas__zero.json",
+      "n_products": 1000,
+      "count_on_server": 1790,
+      "first_url": "https://world.openfoodfacts.org/cgi/search.pl?action=process&json=1&fields=code%2Cproduct_name%2Cproduct_name_en%2Cgeneric_name%2Cbrands%2Ccountries_tags%2Ccategories_tags%2Clabels_tags%2Cadditives_tags%2Cnutriscore_grade%2Cnova_group%2Cenergy-kcal_100g%2Csugars_100g%2Cfat_100g%2Csaturated-fat_100g%2Cproteins_100g%2Csalt_100g%2Ccarbohydrates_100g&page_size=100&page=1&tagtype_0=categories&tag_contains_0=contains&tag_0=sodas&sort_by=unique_scans_n&search_terms=zero",
+      "downloaded_utc": "2026-12-07T11:02:15+00:00"
+    },
+    "yogurts__all": {
+      "file": "yogurts__all.json",
+      "n_products": 500,
+      "count_on_server": 42219,
+      "first_url": "https://world.openfoodfacts.org/cgi/search.pl?action=process&json=1&fields=code%2Cproduct_name%2Cproduct_name_en%2Cgeneric_name%2Cbrands%2Ccountries_tags%2Ccategories_tags%2Clabels_tags%2Cadditives_tags%2Cnutriscore_grade%2Cnova_group%2Cenergy-kcal_100g%2Csugars_100g%2Cfat_100g%2Csaturated-fat_100g%2Cproteins_100g%2Csalt_100g%2Ccarbohydrates_100g&page_size=100&page=1&tagtype_0=categories&tag_contains_0=contains&tag_0=yogurts&sort_by=unique_scans_n",
+      "downloaded_utc": "2026-12-07T12:33:30+00:00"
+    },
+    "yogurts__protein": {
+      "file": "yogurts__protein.json",
+      "n_products": 883,
+      "count_on_server": 883,
+      "first_url": "https://world.openfoodfacts.org/cgi/search.pl?action=process&json=1&fields=code%2Cproduct_name%2Cproduct_name_en%2Cgeneric_name%2Cbrands%2Ccountries_tags%2Ccategories_tags%2Clabels_tags%2Cadditives_tags%2Cnutriscore_grade%2Cnova_group%2Cenergy-kcal_100g%2Csugars_100g%2Cfat_100g%2Csaturated-fat_100g%2Cproteins_100g%2Csalt_100g%2Ccarbohydrates_100g&page_size=100&page=1&tagtype_0=categories&tag_contains_0=contains&tag_0=yogurts&sort_by=unique_scans_n&search_terms=protein",
+      "downloaded_utc": "2026-12-07T12:51:33+00:00"
+    },
+    "yogurts__light": {
+      "file": "yogurts__light.json",
+      "n_products": 564,
+      "count_on_server": 564,
+      "first_url": "https://world.openfoodfacts.org/cgi/search.pl?action=process&json=1&fields=code%2Cproduct_name%2Cproduct_name_en%2Cgeneric_name%2Cbrands%2Ccountries_tags%2Ccategories_tags%2Clabels_tags%2Cadditives_tags%2Cnutriscore_grade%2Cnova_group%2Cenergy-kcal_100g%2Csugars_100g%2Cfat_100g%2Csaturated-fat_100g%2Cproteins_100g%2Csalt_100g%2Ccarbohydrates_100g&page_size=100&page=1&tagtype_0=categories&tag_contains_0=contains&tag_0=yogurts&sort_by=unique_scans_n&search_terms=light",
+      "downloaded_utc": "2026-12-07T13:17:03+00:00"
+    },
+    "yogurts__zero": {
+      "file": "yogurts__zero.json",
+      "n_products": 231,
+      "count_on_server": 231,
+      "first_url": "https://world.openfoodfacts.org/cgi/search.pl?action=process&json=1&fields=code%2Cproduct_name%2Cproduct_name_en%2Cgeneric_name%2Cbrands%2Ccountries_tags%2Ccategories_tags%2Clabels_tags%2Cadditives_tags%2Cnutriscore_grade%2Cnova_group%2Cenergy-kcal_100g%2Csugars_100g%2Cfat_100g%2Csaturated-fat_100g%2Cproteins_100g%2Csalt_100g%2Ccarbohydrates_100g&page_size=100&page=1&tagtype_0=categories&tag_contains_0=contains&tag_0=yogurts&sort_by=unique_scans_n&search_terms=zero",
+      "downloaded_utc": "2026-12-07T13:26:33+00:00"
+    },
+    "breakfast-cereals__all": {
+      "file": "breakfast-cereals__all.json",
+      "n_products": 500,
+      "count_on_server": 29314,
+      "first_url": "https://world.openfoodfacts.org/cgi/search.pl?action=process&json=1&fields=code%2Cproduct_name%2Cproduct_name_en%2Cgeneric_name%2Cbrands%2Ccountries_tags%2Ccategories_tags%2Clabels_tags%2Cadditives_tags%2Cnutriscore_grade%2Cnova_group%2Cenergy-kcal_100g%2Csugars_100g%2Cfat_100g%2Csaturated-fat_100g%2Cproteins_100g%2Csalt_100g%2Ccarbohydrates_100g&page_size=100&page=1&tagtype_0=categories&tag_contains_0=contains&tag_0=breakfast-cereals&sort_by=unique_scans_n",
+      "downloaded_utc": "2026-12-07T13:29:25+00:00"
+    },
+    "breakfast-cereals__protein": {
+      "file": "breakfast-cereals__protein.json",
+      "n_products": 700,
+      "count_on_server": 700,
+      "first_url": "https://world.openfoodfacts.org/cgi/search.pl?action=process&json=1&fields=code%2Cproduct_name%2Cproduct_name_en%2Cgeneric_name%2Cbrands%2Ccountries_tags%2Ccategories_tags%2Clabels_tags%2Cadditives_tags%2Cnutriscore_grade%2Cnova_group%2Cenergy-kcal_100g%2Csugars_100g%2Cfat_100g%2Csaturated-fat_100g%2Cproteins_100g%2Csalt_100g%2Ccarbohydrates_100g&page_size=100&page=1&tagtype_0=categories&tag_contains_0=contains&tag_0=breakfast-cereals&sort_by=unique_scans_n&search_terms=protein",
+      "downloaded_utc": "2026-12-07T13:38:13+00:00"
+    },
+    "cereal-bars__all": {
+      "file": "cereal-bars__all.json",
+      "n_products": 500,
+      "count_on_server": 5117,
+      "first_url": "https://world.openfoodfacts.org/cgi/search.pl?action=process&json=1&fields=code%2Cproduct_name%2Cproduct_name_en%2Cgeneric_name%2Cbrands%2Ccountries_tags%2Ccategories_tags%2Clabels_tags%2Cadditives_tags%2Cnutriscore_grade%2Cnova_group%2Cenergy-kcal_100g%2Csugars_100g%2Cfat_100g%2Csaturated-fat_100g%2Cproteins_100g%2Csalt_100g%2Ccarbohydrates_100g&page_size=100&page=1&tagtype_0=categories&tag_contains_0=contains&tag_0=cereal-bars&sort_by=unique_scans_n",
+      "downloaded_utc": "2026-12-07T13:42:32+00:00"
+    },
+    "protein-bars__all": {
+      "file": "protein-bars__all.json",
+      "n_products": 500,
+      "count_on_server": 6328,
+      "first_url": "https://world.openfoodfacts.org/cgi/search.pl?action=process&json=1&fields=code%2Cproduct_name%2Cproduct_name_en%2Cgeneric_name%2Cbrands%2Ccountries_tags%2Ccategories_tags%2Clabels_tags%2Cadditives_tags%2Cnutriscore_grade%2Cnova_group%2Cenergy-kcal_100g%2Csugars_100g%2Cfat_100g%2Csaturated-fat_100g%2Cproteins_100g%2Csalt_100g%2Ccarbohydrates_100g&page_size=100&page=1&tagtype_0=categories&tag_contains_0=contains&tag_0=protein-bars&sort_by=unique_scans_n",
+      "downloaded_utc": "2026-12-07T13:50:53+00:00"
+    }
+  }
+}

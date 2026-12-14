@@ -1,0 +1,6 @@
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+*.pyc
+# progress files of an interrupted download
+data/raw/*.partial

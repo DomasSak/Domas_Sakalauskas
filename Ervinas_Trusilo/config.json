@@ -1,0 +1,23 @@
+{
+  "source": "https://world.openfoodfacts.org/cgi/search.pl",
+  "max_pages": 10,
+  "page_size": 100,
+  "pause_seconds": 8,
+  "queries": [
+    {"category": "sodas",             "term": null},
+    {"category": "sodas",             "term": "zero"},
+    {"category": "yogurts",           "term": null,      "max_pages": 5},
+    {"category": "yogurts",           "term": "protein"},
+    {"category": "yogurts",           "term": "light"},
+    {"category": "yogurts",           "term": "zero"},
+    {"category": "breakfast-cereals", "term": null,      "max_pages": 5},
+    {"category": "breakfast-cereals", "term": "protein"},
+    {"category": "cereal-bars",       "term": null,      "max_pages": 5},
+    {"category": "protein-bars",      "term": null,      "max_pages": 5}
+  ],
+  "claims": {
+    "zero":    "\\bz[eé]ro\\b|sugar[ -]?free|no added sugar|sans sucre|ohne zucker|zuckerfrei|\\bdiet\\b|\\b0 ?% ?(?:sugar|sucre|zucker)",
+    "protein": "protein|prot[eé]ine|proteína|eiwei|high[ -]?pro|\\bpro\\b",
+    "light":   "\\blight\\b|\\blite\\b|\\bl[eé]ger\\b|\\b0 ?% ?(?:fat|mg|mat)|fat[ -]?free|low[ -]?fat|\\b0[,.]?0? ?%"
+  }
+}
