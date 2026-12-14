@@ -54,13 +54,21 @@ python -m src.plots
 
 Several conclusions can be made from this data analysis project:
 
-1. **Planets are common, but the habitable ones are scarce** – out of all 6473 planets analysed, less than 1% of them pass all three physical checks (is in the habitable zone, terrestrial and has stable eccentricity);
+1. **Planets are common, but the habitable ones are scarce** – out of all 6473 planets analysed, less than 1% of them pass all three physical checks (is in the habitable zone, terrestrial and has stable eccentricity).
 
-2. **Almost all rocky habitable zone candidates orbit cool, dim M-dwarfs (red dwarfs)** – true Sun-like (G-dwarf) systems are nearly absent;
+   ![Planet habitability filter](results/planet_habitability_filter.png)
 
-3. **Orbits are mostly circular or unmeasured** – none of the candidates were eliminated by extreme oval orbits and the few with measured orbits are nearly circular, although most of the candidates have unmeasured orbits;
+2. **Almost all rocky habitable zone candidates orbit cool, dim M-dwarfs (red dwarfs)** – true Sun-like (G-dwarf) systems are nearly absent.
 
-4. **Almost all candidates lie far from Earth's current ~120-year radio sphere** – the median one-way signal travel time is around 440 years, which leaves us with a delay of centuries.
+   ![Exoplanet distribution by starlight and host-star temperature](results/exoplanet_distribution.png)
+
+3. **Orbits are mostly circular or unmeasured** – none of the candidates were eliminated by extreme oval orbits and the few with measured orbits are nearly circular, although most of the candidates have unmeasured orbits. Of the 8 candidates, 2 have measured eccentricities, 3 have measured masses, and none have both measurements.
+
+   ![Orbit shapes of candidates](results/orbit_shapes.png)
+
+4. **Almost all candidates lie far from Earth's current 100-year radio sphere** – the median one-way signal travel time is around 440 years, which leaves us with a delay of centuries.
+
+   ![Radio travel time for all candidates](results/radio_travel_time.png)
 
 How this correlates with what we know from the Fermi Paradox itself:
 

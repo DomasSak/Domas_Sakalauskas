@@ -28,6 +28,14 @@ def main() -> None:
     print("\nInsight 3: Orbit shape")
     lost_to_ecc = ins2 - ins3
     print(f"Rocky HZ planets eliminated by elliptical orbits (ecc >= 0.2): " f"{lost_to_ecc} of {ins2} ({lost_to_ecc / ins2 * 100:.1f}%)")
+    measured_ecc = int(candidates["pl_orbeccen"].notna().sum())
+    measured_mass = int(candidates["pl_bmasse"].notna().sum())
+    both_measured = int(
+        (candidates["pl_orbeccen"].notna() & candidates["pl_bmasse"].notna()).sum()
+    )
+    print(f"Candidates with measured eccentricity: {measured_ecc} of {ins3}")
+    print(f"Candidates with measured mass:         {measured_mass} of {ins3}")
+    print(f"Candidates with both measurements:     {both_measured} of {ins3}")
 
     print("\nInsight 4: Radio travel time and communication lag")
     inside_radio_bubble = candidates[candidates["light_travel_yr"] <= 100]

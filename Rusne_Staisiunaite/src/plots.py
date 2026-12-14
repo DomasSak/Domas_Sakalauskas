@@ -1,3 +1,5 @@
+from pathlib import Path
+
 import matplotlib.pyplot as plt
 import numpy as np
 from matplotlib.colors import to_rgb
@@ -12,6 +14,8 @@ OI_BLUISH_GREEN = "#009E73"
 OI_YELLOW = "#F0E442"
 OI_BLUE = "#0072B2"
 OI_VERMILLION = "#D55E00"
+
+RESULTS_DIR = Path(__file__).resolve().parents[1] / "results"
 
 
 def main() -> None:
@@ -296,6 +300,18 @@ def main() -> None:
 
     for figure in (fig1, fig2, fig3, fig4):
         figure.tight_layout()
+
+    RESULTS_DIR.mkdir(parents=True, exist_ok=True)
+    for figure, filename in zip(
+        (fig1, fig2, fig3, fig4),
+        (
+            "planet_habitability_filter.png",
+            "exoplanet_distribution.png",
+            "orbit_shapes.png",
+            "radio_travel_time.png",
+        ),
+    ):
+        figure.savefig(RESULTS_DIR / filename, dpi=300, bbox_inches="tight")
 
     plt.show()
 
