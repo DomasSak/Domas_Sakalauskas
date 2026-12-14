@@ -6,7 +6,7 @@
 
 constexpr int VENT_PPM = 1200;  // time to air out: prediction, status, guide line, red dots
 TFT_eSprite *S_ = nullptr;
-int wxView = 0;                 // weather strip: 0 = next 6 hours, 1 = next 6 days, 2 = today hourly
+int wxView = 0;                 // weather strip: 0 = next 6 hours, 1 = today hourly, 2 = next 6 days
 uint32_t wxViewAt = 0;
 int OX = 0, OY = 0;
 

@@ -2,7 +2,13 @@
 
 I built a small display for my desk. It shows the room's CO₂, temperature, humidity and light, the weather forecast and a GIF. It is an ESP32-S3 board with a 3.5" touchscreen, a CO₂ sensor (SCD30) and a light sensor (BH1750). It saves a reading about every 30 seconds to an SD card and tries to detect when I air the room. A program on my PC uses the light sensor to set my monitor's brightness and sends game stats to the screen while I play.
 
-![The screen design in all themes (normal and game layouts)](docs/images/themes_1.png)
+![The screen in 8 of the 14 themes: normal layout on the left, game layout on the right](docs/images/themes_1.png)
+
+The other 6 themes: [themes_2.png](docs/images/themes_2.png)
+
+**One-page report:** [report.pdf](report.pdf), built from the results by `analysis/make_report.py`.
+
+**Video:** [the device in use and the analysis run](https://youtu.be/jtLm7AnT1NE)
 
 For the analysis I took one weekend of the logs and asked three questions:
 
@@ -86,7 +92,7 @@ Tables: [CO₂ drops](results/part3_co2_drops.csv), [brightness points](results/
 - Only one weekend in one room in November; other seasons and situations will give different numbers.
 - The room is not really one well-mixed box. Outdoor air can reach the sensor first, so the fastest airing rates are probably too high.
 - There was no reference device, so Part 1 shows how consistent the sensors are, not how accurate. The light sensor's dome also makes the light readings lower.
-- The thresholds in the drop search are my own choice.
+- The 60 ppm / 3 min limit for the drop search in Part 3 is my own pick; a different limit would find more or fewer drops.
 
 ## Data
 
@@ -98,7 +104,7 @@ Tables: [CO₂ drops](results/part3_co2_drops.csv), [brightness points](results/
 
 ## How to run
 
-Python 3.9 or newer. From the root of the cloned repository:
+Python 3.12 or newer (the pinned numpy needs it). From the root of the cloned repository (on a Mac, type `python3` and `pip3`):
 
 ```
 cd Denis_Goldobin
@@ -106,7 +112,7 @@ pip install -r requirements.txt
 python analysis/run_all.py
 ```
 
-This runs all three parts and saves the figures and tables to `results/`. Each part can also run on its own (`analysis/part1_data_quality.py`, `part2_room_air.py`, `part3_device_features.py`); `analysis/common.py` has the loading and cleaning. The analysis only needs pandas, numpy and matplotlib; the other packages in `requirements.txt` are for the PC program.
+This runs all three parts, saves the figures and tables to `results/` and rebuilds `report.pdf` from them. Each part can also run on its own (`analysis/part1_data_quality.py`, `part2_room_air.py`, `part3_device_features.py`); `analysis/common.py` has the loading and cleaning. The analysis only needs pandas, numpy and matplotlib; the other packages in `requirements.txt` are for the PC program.
 
 The rest of the folder needs the hardware: the firmware runs on the board, and the PC tools talk to it over USB.
 
@@ -121,6 +127,7 @@ The rest of the folder needs the hardware: the firmware runs on the board, and t
 | `tools/export_weekend.py` | Exports one weekend of the raw logs to `data/` |
 | `tools/desklink/` | Source of the small Windows launcher that runs `auto_brightness.py` in the background |
 | `tools/install_linux.sh` | Linux setup for the PC program (permissions, venv, systemd user service) |
+| `tools/make_themes.py` | Draws the 14 theme backgrounds for the SD card (`sd_card/themes/`, about 8 MB, not committed) |
 | `tools/prepare_media.py`, `tools/sd_upload.py` | GIF preparation for the screen; file upload to the SD card over serial |
 | `tools/logs/README.md` | Format of the raw logs the board writes |
 | `sd_card/config.example.txt` | Settings template (WiFi, forecast spot, time zone, location) |
@@ -131,7 +138,27 @@ The rest of the folder needs the hardware: the firmware runs on the board, and t
 
 **Firmware:** Arduino IDE or arduino-cli, board "ESP32S3 Dev Module" with OPI PSRAM and 16 MB flash. All steps are in [FLASHING.md](FLASHING.md). Copy `sd_card/config.example.txt` to the SD card as `config.txt` and fill it in.
 
-**PC program:** `python tools/auto_brightness.py COM18`, where COM18 is the board's serial port on my PC (yours will be different). It works on Windows and Linux (`bash tools/install_linux.sh` sets it up as a service).
+**PC program:** `python tools/auto_brightness.py COM18`, where COM18 is the board's serial port on my PC (yours will be different). It works on Windows and Linux (`bash tools/install_linux.sh` sets it up as a service). It changes the monitor's brightness over DDC/CI only when the target differs by more than 5 %, at most every 15 seconds, in small 2 % steps, using the median light of the last 20 seconds so a passing hand doesn't count. While the monitor is in HDR it leaves the brightness alone, and on KDE it goes through the desktop's own brightness setting so the taskbar slider stays in sync. Only one copy runs at a time, and it keeps retrying while the board is unplugged.
+
+## What the screen shows
+
+- **Air card (top right):** CO₂ in big digits (the mean of the last 2 minutes), temperature, humidity and light, and a graph of the last hours. The colours change at 1200 ppm (time to air the room) and at 2000 ppm. One line predicts when CO₂ will reach 1200 ppm at the current trend ("1200 in ~31 min"). During an airing it shows how long it has been going and how much CO₂ has dropped ("airing 6 min, -420").
+- **GIF box (top left):** plays GIFs and JPEG pictures from the `media` folder on the SD card (your own; none are included, `tools/prepare_media.py` resizes them), with the clock and date under it. A tap shows the next one; holding it for a moment switches to full screen, and holding anywhere switches back.
+- **Themes:** 14 designs; tapping the air card switches to the next one.
+- **Screen brightness:** the board dims its own backlight with the room light (15 % in the dark, full brightness from about 1,100 lux), and a blue-light filter keeps the colours slightly warm, warmer from 19:00 to 07:00. A short press on the BOOT button turns the screen off (a tap wakes it), holding it for 1 s switches the theme.
+- **Logging:** every reading, every airing and events like restarts are saved to the SD card. The PC program copies them to the PC every 12 hours, and `tools/weekly_report.py` turns them into a weekly report.
+
+## Weather forecast
+
+The bottom half of the screen shows the forecast for the spot set in `config.txt` (from Windguru). Tapping it switches between three views, and after 2 minutes it goes back to the first one:
+
+- **Next hours:** the next 6 hours with big icons, temperature, cloud cover and rain.
+- **Today:** the whole day hour by hour (after 22:00 it shows tomorrow).
+- **Next days:** the next 6 days.
+
+![The three weather views: next hours, today, next days](docs/images/weather_views.png)
+
+The board works out sunrise and sunset itself from the location in `config.txt`, so night hours get a moon icon. Snow (rain at +1 °C or colder) and fog (humidity 97 % or more without rain) are worked out from the forecast numbers. A wind badge appears when it gets windy (gusts from 35 km/h or wind from 25 km/h), and turns red for gusts from 50 km/h.
 
 ## Game mode
 
@@ -141,8 +168,8 @@ When I play, the bottom half of the screen switches from the weather forecast to
 
 - **Detecting a game:** once a second the PC program reads the frame times that RivaTuner Statistics Server (RTSS) records for the game in the foreground. On Linux, MangoHud logs every frame to a file and the program reads that instead.
 - **What it sends:** FPS, 1 % and 0.1 % lows, and how long the game has been running.
-- **What the screen shows:** a session timer instead of the clock, a big FPS number with the lows and an FPS graph, the wireless mouse's battery, and how much CO₂ and temperature changed since the game started.
-- **After the game:** the forecast comes back. After games of 5 minutes or more, a summary card is shown for 2 minutes.
+- **What the screen shows:** a session timer instead of the clock, a big FPS number with the lows and an FPS graph, the wireless mouse's battery, how much CO₂ and temperature changed since the game started, and a small bar of this week's play time.
+- **After the game:** the forecast comes back. After games of 5 minutes or more, a summary card is shown for 2 minutes (a tap closes it).
 
 ## Progress
 
@@ -161,9 +188,10 @@ When I play, the bottom half of the screen switches from the weather forecast to
 - Display driver and touch: Freenove ESP32-S3 Display examples and libraries (FNK0104N: TFT_eSPI fork with the ST77922 driver, TJpg_Decoder).
 - Libraries: AnimatedGIF (Larry Bank), Sensirion I2C SCD30, BH1750 (Christopher Laws), ArduinoJson (Benoit Blanchon). PC side: pyserial, monitorcontrol, hidapi, pandas, numpy, Pillow, matplotlib.
 - Data for the screen: weather forecast from Windguru, through the same request its website uses (not an official API); game FPS from RivaTuner Statistics Server (Windows) and MangoHud (Linux).
+- Theme backgrounds use VT323 and Share Tech Mono (`tools/fonts/`, SIL Open Font License).
 - Fonts in `fonts.h`: Jost, Barlow Condensed, Libre Baskerville, Share Tech Mono, Orbitron, Nunito, Manrope, VT323 and Inter (Google Fonts, SIL Open Font License).
 - CO₂ limits: German Environment Agency (UBA). Sensor accuracy: Sensirion SCD30 datasheet.
 
 ## AI use
 
-I used Claude (Anthropic), an AI assistant, for the firmware, the PC tools and the analysis scripts. It wrote most of the code. I decided what the device and the analysis should do, made the design choices, tested everything on the hardware and checked the results.
+I used Claude (Anthropic), an AI assistant, for the firmware, the PC tools and the analysis scripts. It wrote most of the code and helped write this README. I decided what the device and the analysis should do, made the design choices, tested everything on the hardware and checked the results.

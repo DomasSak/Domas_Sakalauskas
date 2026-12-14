@@ -1,14 +1,14 @@
 // Desk display: CO2 / temperature / humidity / light, GIFs from the SD
-// card's /media folder, game stats from the PC and today's weather.
+// card's /media folder, game stats from the PC and the weather forecast.
 // - Themed layout (default): the GIF top-left, the air card top-right and a
 //   strip below: game stats (FPS, 1% / 0.1% lows, session, mouse battery)
-//   while a game runs (tools/auto_brightness.py on the PC), otherwise today's
-//   hourly weather from Windguru (WiFi, settings in /config.txt on the SD).
-//   Themes: Death Stranding, Disco Elysium, Nothing (see theme_*.h).
+//   while a game runs (tools/auto_brightness.py on the PC), otherwise the
+//   weather forecast from Windguru (WiFi, settings in /config.txt on the SD).
+//   14 themes share one layout (theme_v3.h, themes.h).
 // - Full-screen mode: GIFs stretched to fill 480x320; /media/full/<same name>
 //   is used instead if it exists. JPEGs always fill the screen.
 // - Touch: tap the GIF = next file; tap the air card (top right) = next
-//   theme; tap the weather strip = next hours / whole day; hold the GIF
+//   theme; tap the weather strip = next weather view; hold the GIF
 //   = full screen, hold anywhere in full screen = back.
 // - BOOT button: short press = screen off / on (everything keeps running;
 //   a tap also wakes it); hold 1 s = next theme.
@@ -55,7 +55,7 @@ AnimatedGIF gif;
 uint16_t *gifBuf = nullptr;
 int gifW = 0, gifH = 0, gifX = 0, gifY = 0;
 bool gifOpen = false, splitMode = false;  // splitMode = themed layout (not full screen)
-bool fullMode = false;           // user's choice, toggled by double tap
+bool fullMode = false;           // user's choice, toggled by holding the GIF
 uint16_t *outBufs[2] = {};       // scaled + rotated frames, panel order
 uint16_t *xmap = nullptr;        // output column -> canvas column
 uint32_t *yoff = nullptr;        // output row -> canvas row offset
@@ -864,8 +864,8 @@ void handleBoot() {
   }
 }
 
-// Tap: GIF = next file, air card = next theme, weather strip = next hours /
-// whole day. Hold the GIF = full screen; hold anywhere in full screen = back.
+// Tap: GIF = next file, air card = next theme, weather strip = next weather
+// view. Hold the GIF = full screen; hold anywhere in full screen = back.
 // Returns true if the GIF changed.
 bool handleTouch() {
   handleBoot();
@@ -886,7 +886,7 @@ bool handleTouch() {
   }
   if (onAir) { nextTheme(); return false; }
   if (onStrip && reportShowing()) { reportAt = 0; drawStrip(); return false; }  // tap closes the session card
-  if (onStrip && !fpsGame) { wxView = (wxView + 1) % 3; wxViewAt = millis(); drawStrip(); return false; }  // hours -> days -> today
+  if (onStrip && !fpsGame) { wxView = (wxView + 1) % 3; wxViewAt = millis(); drawStrip(); return false; }  // next hours -> today -> next days
   if (onGif && files.size() > 1) { showFile(1); return true; }
   return false;
 }

@@ -1,4 +1,4 @@
-// WiFi, clock (NTP) and today's weather from Windguru, all on a background
+// WiFi, clock (NTP) and the weather forecast from Windguru, all on a background
 // task on core 0 so a slow download never stalls the GIF.
 //
 // Windguru has no official API; this is the request its own website makes

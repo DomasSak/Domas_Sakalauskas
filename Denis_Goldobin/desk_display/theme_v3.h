@@ -1,6 +1,6 @@
 // All themes share one layout (sized for readability) and differ in look:
 // colours, fonts, graph style, a few effects, and the background art in
-// sd_card/themes/<name>/*.raw (tools/make_themes_v3.py; panel rectangles match
+// sd_card/themes/<name>/*.raw (tools/make_themes.py; panel rectangles match
 // the coordinates below).
 //
 //   GIF frame 6,6 228x144 (GIF box 12,12 216x132) · band 6,150 228x30 (clock /

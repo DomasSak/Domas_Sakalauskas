@@ -7,7 +7,7 @@
 // longer falling: aired), which is logged, not shown. CO2 rising again for ~3 min
 // means the window was closed; each airing is then logged to
 // /log/data/airings.csv. Thresholds were tuned on the logs of 2026-10-17/18
-// (tools/logs/board).
+// (the board's raw logs, not included in this repo).
 #pragma once
 
 constexpr int AIR_OPEN_DROP = 80, AIR_OPEN_MIN = 650, AIR_FRESH = 650;

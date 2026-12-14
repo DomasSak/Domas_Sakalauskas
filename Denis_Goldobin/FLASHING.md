@@ -5,17 +5,18 @@ You do this once now, and again only when the firmware changes. Takes ~15 minute
 ## 1. Put the files in place
 
 1. Get the project folder (this repository).
-2. Put the board's **microSD card** in your PC (USB card reader).
-3. Copy to the **root** of the SD card:
-   - `themes\` (one folder per theme, 14 themes, each with `normal.raw` and `game.raw`)
+2. Make the theme backgrounds: `python tools\make_themes.py` (needs Pillow and numpy, takes about 15 s). It writes `sd_card\themes\`: one folder per theme, 14 themes, each with `normal.raw` and `game.raw`.
+3. Put the board's **microSD card** in your PC (USB card reader).
+4. Copy to the **root** of the SD card:
+   - `sd_card\themes\` (the whole `themes` folder)
    - `sd_card\config.example.txt`, renamed to `config.txt`
    Your existing `media\` and `log\` folders on the card stay as they are.
-4. Open `config.txt` **on the SD card** in Notepad and fill in:
+5. Open `config.txt` **on the SD card** in Notepad and fill in:
    - `wifi_ssid` / `wifi_password`: your WiFi. It must be **2.4 GHz** (the ESP32 can't see 5 GHz-only networks). Mind upper/lower case.
    - `windguru_spot`: the number at the end of your spot's address, e.g. `https://www.windguru.cz/201` → `201`.
    - `spot_name`: whatever you want shown next to the wind.
-5. Optional, for the sharpest GIFs: re-run `python tools\prepare_media.py` and copy its output to `media\` on the card again. The GIF box is now 216×160; older 240-wide GIFs still work, just slightly shrunk.
-6. Put the SD card back in the board.
+6. Optional, for the sharpest GIFs: re-run `python tools\prepare_media.py` and copy its output to `media\` on the card again. The GIF box is now 216×160; older 240-wide GIFs still work, just slightly shrunk.
+7. Put the SD card back in the board.
 
 ## 2. Arduino IDE (once)
 
@@ -64,16 +65,19 @@ Close the Serial Monitor before starting `auto_brightness.py` again.
 
 | Action | Does |
 |---|---|
-| Tap the GIF / lower half | next GIF |
+| Tap the GIF | next GIF or picture |
+| Tap the lower half | next weather view: next hours, today, next days (back to next hours after 2 min); closes the game summary card |
 | Tap the air card (top right) | next theme (14: ds, disco, nothing, acidwave, y2k, kdesign, dreamscape, halftone, hyperbloom, swiss, surreal, thermal, vaporwave, ascii), remembered after restarts |
-| Double tap | themed layout ⇄ full-screen GIF |
+| Hold the GIF (0.7 s) | full-screen GIF; hold anywhere to go back |
 | BOOT short press | screen off / on (everything keeps running; a tap also wakes it) |
 | BOOT hold 1 s | next theme |
 
-While a game runs (with `auto_brightness.py` running on the PC) the bottom strip shows FPS, lows, session time and mouse battery; otherwise it shows today's weather per hour. After 22:00 it shows tomorrow's.
+While a game runs (with `auto_brightness.py` running on the PC) the bottom strip shows FPS, lows, session time and mouse battery; otherwise it shows the weather forecast (the "today" view shows tomorrow after 22:00).
 
-If taps on the air card switch the GIF instead of the theme, the touch coordinates may be rotated on your board: the Serial Monitor prints `tap at x,y` for every tap. Tap the four corners and use those values to fix the mapping in the firmware. Holding BOOT for 1 s always works.
+If taps on the air card switch the GIF instead of the theme, the touch coordinates may be rotated on your board: the Serial Monitor prints `touch at x,y` for every tap. Tap the four corners and use those values to fix the mapping in the firmware. Holding BOOT for 1 s always works.
 
 ## Serial commands (Serial Monitor, then Enter)
 
-`T` next theme · `w` fetch weather now · `n` next GIF · `f` full screen · `b50` backlight 50 % (`ba` = auto) · `r` uptime / memory · `X` clear CO2 history
+`T` next theme · `K5` theme 5 · `V` next weather view · `w` fetch weather now · `n` next GIF · `f` full screen · `l` list media files · `b50` backlight 50 % (`ba` = auto) · `S` SCD30 settings · `r` uptime / memory
+
+Commands that change the sensor or delete data start with `!` so they can't be sent by accident: `!X` clear the CO2 graph history · `!c420` recalibrate the SCD30 to 420 ppm (only with the sensor in fresh outdoor air) · `!o60` temperature offset 0.60 °C · `!A120` altitude 120 m · `!m30` measurement interval 30 s. The last four are stored on the sensor.

@@ -39,7 +39,9 @@ def summary_by_day(r):
     c = r.co2_ppm
     table.loc["All"] = [c.mean(), c.median(), c.max(), (c > CO2_LIMITS[0]).mean() * 100,
                         (c > CO2_LIMITS[1]).mean() * 100, r.temp_c.mean(), r.rh_pct.mean()]
-    return table.round(1)
+    table = table.round(1)
+    table["co2_max_ppm"] = table.co2_max_ppm.astype(int)  # same text on every pandas version
+    return table
 
 
 def airing_decay(r, airings):

@@ -1,4 +1,4 @@
-"""Weekly air & play report from the board's logs (tools/logs/board).
+"""Weekly air & play report from the board's logs (tools/logs/board, not included in this repo).
 
 Run:  python tools/weekly_report.py [last | this | YYYY-MM-DD]
       -> tools/logs/reports/<year>-W<week>.html   (Monday-Sunday, local time)

@@ -3,8 +3,8 @@ what you like.
 
 Run:  python auto_brightness.py [COM18]
       python auto_brightness.py --mouse    (test: read the mouse battery once)
-Normally tools/DeskLink.exe runs it (source and build line in tools/desklink/):
-pythonw in the background under the DeskLink name and icon, started with
+On Windows, DeskLink.exe can run it (build it from tools/desklink/DeskLink.cs):
+Python in the background under the DeskLink name and icon, started with
 Windows once you say yes on its first double-click. Without a console the
 output goes to logs/desklink.log. Only one copy runs at a time; it keeps
 retrying while the board is unplugged or being flashed.
@@ -24,9 +24,9 @@ points on a log-lux scale, so a handful of adjustments over a day or two
 (dark, lamp, cloudy, sunny) is enough. Points live in brightness_points.json
 next to this file; delete it to start over.
 
-Rules (from CLAUDE.md): change only when the target differs by more than 5
-points, and at most once a minute. Lux is the median of the last minute, so
-a hand or shadow passing the sensor doesn't count.
+Rules: change only when the target differs by more than 5 points, at most
+every 15 s, fading in 2 % steps. Lux is the median of the last 20 s, so a
+hand or shadow passing the sensor doesn't count.
 Note: while this runs, nothing else (Arduino tools, my scripts) can use the port.
 """
 import json, math, re, statistics, sys, time
