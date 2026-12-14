@@ -88,22 +88,45 @@ Then open **Opposition** in the dashboard and pick the club.
 ## Project structure
 
 ```bash
-.streamlit/
-  config.toml        app theme (colours, font)
-data/raw/            original exports (only example.json is committed)
-data/processed/      CSV tables written by the importer (git-ignored)
-  opposition/        opp_matches / opp_lineups / opp_events / opp_squad / club_map .csv, cache/ (raw HTML)
-scripts/
-  game_parser.py     JSON -> tables (pure parsing)
-  import_game.py     importer / updates the season database
-  opposition_scrape.py   downloads pages politely, upserts the CSVs (the only file that touches the network)
-  opposition_parser.py   HTML -> pandas tables (pure parsing, no network)
-ui/
-  app.py             Streamlit pages
-  hub_tables.py      all table maths (pure pandas)
-  opposition_tables.py   opposition table maths (pure pandas)
-  opposition_page.py     opposition page (drawing only)
-  visuals/           theme, data helpers and one file per graph
+.
+├── README.md                          # project overview, how to run, results
+├── REPORT.md                          # short one-page report
+├── requirements.txt                   # exact package versions the project was tested with
+├── .gitignore                         # files that are not uploaded to GitHub
+├── images/                            # short video and screenshots of dashboard
+├── .streamlit/
+│   └── config.toml                    # app theme: colours and font
+├── data/
+│   ├── raw/
+│   │   └── example.json               # anonymised example match, so the app can be tried without real data
+│   └── processed/                     # tables made from the imported matches, it is ignored for privacy
+│       ├── appearances.csv            # who played in each game, with minutes and position
+│       ├── events.csv                 # every tagged event with coordinates
+│       ├── matches.csv                # one row per game: date, opponent, venue, score
+│       ├── metrics_dictionary.csv     # names and types of all metrics
+│       ├── player_stats.csv           # player statistics per game
+│       ├── players.csv                # list of players
+│       ├── sequence_events.csv        # events inside each tagged sequence
+│       ├── sequence_overview.csv      # summary of each sequence
+│       ├── sequence_players.csv       # players involved in each sequence
+│       ├── sequences.csv              # tagged possession sequences
+│       ├── substitutions.csv          # substitutions with minute and players
+│       └── team_stats.csv             # team statistics, ours and the opponent's
+├── scripts
+│   ├── game_parser.py                 # turns a match JSON export into tables
+│   ├── import_game.py                 # imports a match into the season database
+│   ├── opposition_parser.py           # turns saved lietuvosfutbolas.lt pages into tables
+│   └── opposition_scrape.py           # downloads an opponent's season politely, caches pages, stores CSVs
+└── ui
+    ├── app.py                         # the Streamlit dashboard: pages and sidebar
+    ├── hub_tables.py                  # all table calculations for our own stats
+    ├── opposition_page.py             # the Opposition page (draws tables and charts only)
+    ├── opposition_tables.py           # opposition table calculations
+    └── visuals
+        ├── __init__.py                # finds the graph files in this folder automatically
+        ├── data.py                    # loads the tables for the graphs, cleans shot data
+        ├── shot_map.py                # the shot map graph
+        └── theme.py                   # shared colours, fonts and chart settings
 ```
 
 Data flow: club export (JSON) -> `import_game.py` -> CSV tables -> dashboard. Opposition: lietuvosfutbolas.lt -> `opposition_scrape.py` (+ `opposition_parser.py`) -> CSV tables -> dashboard. The dashboard only reads the tables.
@@ -111,7 +134,7 @@ Data flow: club export (JSON) -> `import_game.py` -> CSV tables -> dashboard. Op
 ## Results
 
 What the hub gives the analyst:
- 
+
 - **Reliable season statistics** for the team and every player, matching the club system's own tables, with percentages correct over a whole season.
 - **Visuals** such as a shot map for a team or player, for one game or many, ready to download as a PNG.
 - **Opposition scouting from public data, in one command.** One call to `opposition_scrape.py` turns a club's whole season on lietuvosfutbolas.lt into CSV tables, and the dashboard then shows:
@@ -124,3 +147,18 @@ What the hub gives the analyst:
 - **One consistent view of data from different tagging versions.** The differences between versions are handled (older versions divide pass accuracy by all passes, the newest by all passes minus `ball_lost_other`) and numbers with no recoverable formula are marked with `~`.
 - **Respectful data collection.** The scraper checks `robots.txt`, waits between requests, stops if the site refuses, and never downloads a finished match twice. The data is public, but it contains player names, so it is for personal club analysis, is git-ignored, and the league (LFF) can be asked before anything is shared. This is not legal advice.
 - **A club-styled, extendable app.** One theme file controls the look, each graph is one plug-in file in `ui/visuals/`, and table maths is separated from the pages, so new graphs and tables can be added without touching the rest.
+
+Key figures:
+
+Example of team's stats tab:
+![Example of team's stats tab](images/team_stats_tab.png)
+
+Example of player's stats tab:
+![Example of player's stats tab](images/player_stats_tab.png)
+
+Shot map from the example match:
+![Shot map from the example match](images/shot_map.png)
+
+Example input: [`data/raw/example.json`](data/raw/example.json).
+
+Demo video can be found [`here`](images/demo_video.mp4)

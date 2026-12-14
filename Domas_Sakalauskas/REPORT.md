@@ -29,6 +29,8 @@ Percentages are recalculated from summed counts, never averaged. For example, 90
 - **Visuals:** a shot map for a team or a player, for one game or many, downloadable as a PNG.
 - **Opposition scouting from one command:** for a chosen opponent the dashboard shows form, home and away record, goals by minute, a colour lineup matrix game by game, the typical eleven, substitution timing (median, earliest, latest and a boxplot of every substitution), scorers, cards, and our own results against them.
 - **One dashboard in the club's colours,** updated by importing a match or re-running the scraper.
+- **Example of dashboard:**
+![Example of team's stats tab](images/team_stats_tab.png)
 
 ## Findings about the data
 

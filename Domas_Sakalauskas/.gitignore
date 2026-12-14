@@ -7,6 +7,7 @@ architecture_v2.md
 run.command
 run.bat
 scripts/anonymise_example.py
+demo_data/
 
 # ignore everything in data/, except the raw folder
 data/*
