@@ -161,4 +161,4 @@ Shot map from the example match:
 
 Example input: [`data/raw/example.json`](data/raw/example.json).
 
-Demo video can be found [`here`](images/demo_video.mp4)
+Demo video can be found [here](https://drive.google.com/file/d/1WUFL3QKCDNbMIbIf4YLohwtvHSDKBRUU/view?usp=sharing)
